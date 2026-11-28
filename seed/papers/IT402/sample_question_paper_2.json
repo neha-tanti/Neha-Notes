@@ -1,0 +1,622 @@
+{
+  "subject_code": "IT402",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7",
+      "Module 8"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "What is the primary role of abstraction in software engineering?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L3",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "To design complex hardware models"
+        },
+        {
+          "key": "b",
+          "text": "To reduce complexity by hiding irrelevant lower-level details"
+        },
+        {
+          "key": "c",
+          "text": "To automatically eliminate redundant code"
+        },
+        {
+          "key": "d",
+          "text": "To increase the runtime performance of the system"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "Which of the following is the most important distinguishing feature of the Spiral model?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Efficiency management"
+        },
+        {
+          "key": "b",
+          "text": "Time management"
+        },
+        {
+          "key": "c",
+          "text": "Risk analysis and management"
+        },
+        {
+          "key": "d",
+          "text": "Quality management"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Which of the following is NOT a software size metric?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Lines of Code (LOC)"
+        },
+        {
+          "key": "b",
+          "text": "Function Point (FP)"
+        },
+        {
+          "key": "c",
+          "text": "Program length"
+        },
+        {
+          "key": "d",
+          "text": "Cyclomatic complexity"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Which document formally records all the functional and non-functional requirements agreed for a software system?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Data Flow Diagram (DFD)"
+        },
+        {
+          "key": "b",
+          "text": "Software Requirements Specification (SRS)"
+        },
+        {
+          "key": "c",
+          "text": "Data dictionary"
+        },
+        {
+          "key": "d",
+          "text": "Structure chart"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "To achieve a good modular design, modules should have",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Low coupling and low cohesion"
+        },
+        {
+          "key": "b",
+          "text": "High coupling and high cohesion"
+        },
+        {
+          "key": "c",
+          "text": "Low coupling and high cohesion"
+        },
+        {
+          "key": "d",
+          "text": "High coupling and low cohesion"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Which form of coupling is the tightest (worst) and most undesirable?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Data coupling"
+        },
+        {
+          "key": "b",
+          "text": "Stamp coupling"
+        },
+        {
+          "key": "c",
+          "text": "Control coupling"
+        },
+        {
+          "key": "d",
+          "text": "Content coupling"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "If a test suite achieves 100% branch (decision) coverage in white-box testing, this guarantees that",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "All possible bugs have been detected"
+        },
+        {
+          "key": "b",
+          "text": "Every decision point has been exercised for both its true and false outcomes"
+        },
+        {
+          "key": "c",
+          "text": "The system meets all user requirements"
+        },
+        {
+          "key": "d",
+          "text": "No further testing is needed"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "Software debugging is best described as",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Identifying the task to be computerized"
+        },
+        {
+          "key": "b",
+          "text": "Designing the algorithm"
+        },
+        {
+          "key": "c",
+          "text": "Writing the program code"
+        },
+        {
+          "key": "d",
+          "text": "Locating and correcting defects (errors) in the program code"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "ISO 9001, as applied to software organizations, primarily focuses on",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "Coding standards"
+        },
+        {
+          "key": "b",
+          "text": "Quality management systems and processes"
+        },
+        {
+          "key": "c",
+          "text": "Network security protocols"
+        },
+        {
+          "key": "d",
+          "text": "Hardware compatibility"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "In software process improvement, 'CMM' stands for",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Company Maturity Model"
+        },
+        {
+          "key": "b",
+          "text": "Capability Maturity Model"
+        },
+        {
+          "key": "c",
+          "text": "Configuration Maturity Model"
+        },
+        {
+          "key": "d",
+          "text": "Code Maintenance Model"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "The Critical Path Method (CPM) is primarily an activity belonging to",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Coding"
+        },
+        {
+          "key": "b",
+          "text": "Project scheduling / planning"
+        },
+        {
+          "key": "c",
+          "text": "Unit testing"
+        },
+        {
+          "key": "d",
+          "text": "Requirement elicitation"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "The RAD (Rapid Application Development) model is most suitable when",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "The project is very large and safety-critical"
+        },
+        {
+          "key": "b",
+          "text": "Requirements are completely unknown"
+        },
+        {
+          "key": "c",
+          "text": "The system can be modularized and built rapidly using reusable components within a short schedule"
+        },
+        {
+          "key": "d",
+          "text": "Very high hardware-level security is the main concern"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Estimate the Function Point (FP) value for a project with the following information-domain characteristics: user inputs = 22, user outputs = 15, user enquiries = 10, internal logical files = 4, external interfaces = 2. Assume all weighting factors are *average* and all 14 complexity-adjustment factors are *moderate*.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "What is meant by the \"software crisis\"? How does the software engineering approach help to address it?",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain unit testing and integration testing. Differentiate between the top-down and bottom-up approaches to integration testing.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "What is a structure chart? Explain its main components with a small example, and state how it differs from a DFD.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Define software quality. Briefly explain McCall's software quality factors (any five).",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Define cohesion and coupling. List the different types of cohesion in increasing order of desirability. [6]\n(b) A bank adopts the following deposit-interest policy: on deposits of Rs. 5,000 and above held for three years or more, the interest is 10%; on the same deposit held for less than three years it is 8%; on deposits below Rs. 5,000 the interest is 6% regardless of period. Construct a decision tree and a decision table for this policy. [5]\n(c) Distinguish between function-oriented design and object-oriented design, with one example each. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L5",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Compare the Basic, Intermediate and Complete (Detailed) COCOMO models. [6]\n(b) A semi-detached software project is estimated at 40 KLOC. Using Basic COCOMO (semi-detached: $a = 3.0$, $b = 1.12$, $c = 2.5$, $d = 0.35$), compute the effort, development time and average staff size. [6]\n(c) What is Halstead's Software Science? State any two of its measures. [3]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain equivalence class partitioning and boundary value analysis (black-box techniques), with an example each. [6]\n(b) Compute the cyclomatic complexity of the following gcd routine and list the number of linearly independent paths:\n```\nint gcd(int x, int y) {\n    while (x != y) {\n        if (x > y)\n            x = x - y;\n        else\n            y = y - x;\n    }\n    return x;\n}\n```\n[5]\n(c) Differentiate between regression testing and smoke testing. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Explain the Prototyping model of software development with a diagram (described). State its advantages and disadvantages. [6]\n(b) What are the desirable characteristics of a good Software Requirements Specification (SRS)? [5]\n(c) Briefly explain requirement gathering & analysis, and the importance of requirement traceability. [4]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) What is Computer-Aided Software Engineering (CASE)? Describe a CASE environment and list its benefits. [6]\n(b) Compare the Function Point (FP) metric with the Lines-of-Code (LOC) metric, stating two advantages and one disadvantage of FP. [5]\n(c) Why is software documentation important? Name the main types of software documentation. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L2"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "**Abstraction** manages complexity by **focusing on the essential aspects and hiding the irrelevant lower-level details** at a given level. Together with decomposition it is a fundamental principle for tackling large software.\n\nIt is a *modelling/thinking* tool, not a performance or code-deduplication technique, so the other options are incorrect.",
+      "key_points": [
+        "Abstraction hides irrelevant detail to manage complexity",
+        "A core principle with decomposition"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "The Spiral model's defining feature is **explicit risk analysis** at the start of every cycle. Each loop includes a risk-assessment quadrant, making it well suited to large, high-risk projects.",
+      "key_points": [
+        "Spiral = risk-driven; risk analysis each cycle",
+        "Suited to large, high-risk projects"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "d",
+      "solution": "**Cyclomatic complexity** measures the *structural/logical complexity* (number of independent paths) of code, not its size. LOC, Function Points and program length are all measures of software **size**.",
+      "key_points": [
+        "LOC, FP, program length = size metrics",
+        "Cyclomatic complexity = complexity metric, not size"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "b",
+      "solution": "The **SRS (Software Requirements Specification)** is the formal document that captures and agrees upon all functional and non-functional requirements; it serves as the contract between client and developer.\n\nDFDs and structure charts are *design* models; a data dictionary defines data items, not requirements.",
+      "key_points": [
+        "SRS records all functional & non-functional requirements",
+        "Acts as the client-developer agreement"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "c",
+      "solution": "Good design requires **low coupling and high cohesion** — each module does one well-defined task (high cohesion) while depending minimally on others (low coupling). This gives module independence, easier maintenance and reuse.",
+      "key_points": [
+        "Goal: low coupling + high cohesion",
+        "Yields module independence and maintainability"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "d",
+      "solution": "**Content coupling** is the worst: one module directly accesses or modifies the *internal content* (data or code) of another. It makes modules highly interdependent and fragile. Data coupling is the loosest/best.",
+      "key_points": [
+        "Content coupling is tightest/worst",
+        "Data coupling is loosest/best"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "b",
+      "solution": "**Branch (decision) coverage** at 100% means **every decision point has taken both its true and false branches** at least once. It does *not* guarantee all bugs are found, nor that requirements are met — coverage measures only how much code logic is exercised.",
+      "key_points": [
+        "100% branch coverage = every decision tested true and false",
+        "Coverage ≠ defect-free or requirement-complete"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "d",
+      "solution": "**Debugging** is the activity of **finding the cause of a failure and correcting the defect** in the code, performed *after* testing detects an error. The other options describe analysis, design and coding activities.",
+      "key_points": [
+        "Debugging = locate and fix defects",
+        "Happens after testing reveals a failure"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "**ISO 9001** specifies requirements for a **quality management system (QMS)** — the processes an organisation uses to consistently meet customer requirements. It certifies the process, not the specific product or its security/hardware aspects.",
+      "key_points": [
+        "ISO 9001 = quality management system standard",
+        "Certifies the process, not the product"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "**CMM = Capability Maturity Model**, a framework (now CMMI) that rates the maturity of an organisation's software processes across five levels.",
+      "key_points": [
+        "CMM = Capability Maturity Model",
+        "Five-level process maturity framework"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "**CPM** is a **project scheduling/planning** technique. It models activities and dependencies to find the *critical path* — the longest dependent sequence that determines the minimum project duration.",
+      "key_points": [
+        "CPM is a scheduling/planning technique",
+        "Finds the critical path = minimum project duration"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "c",
+      "solution": "**RAD** suits projects that can be **modularized and delivered quickly** using reusable components and parallel development by multiple teams, with active user involvement and a short time-box. It is *not* suited to very large, high-risk, or safety-critical systems.",
+      "key_points": [
+        "RAD = fast delivery via reusable, modular components",
+        "Needs strong user involvement; unsuitable for very large/critical systems"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "**Step 1 — Unadjusted Function Points (UFP)** using *average* weights:\n\n| Component | Count | Avg. weight | Product |\n|-----------|-------|-------------|---------|\n| User inputs | 22 | 4 | 88 |\n| User outputs | 15 | 5 | 75 |\n| User enquiries | 10 | 4 | 40 |\n| Internal logical files | 4 | 10 | 40 |\n| External interfaces | 2 | 7 | 14 |\n| **UFP** | | | **257** |\n\n$$\\text{UFP} = 88 + 75 + 40 + 40 + 14 = 257$$\n\n**Step 2 — Value Adjustment Factor (VAF).** All 14 general system characteristics are *moderate*, so each $F_i = 3$:\n\n$$\\sum F_i = 14 \\times 3 = 42$$\n\n$$\\text{VAF} = 0.65 + 0.01 \\times \\sum F_i = 0.65 + 0.01 \\times 42 = 1.07$$\n\n**Step 3 — Function Points:**\n\n$$\\text{FP} = \\text{UFP} \\times \\text{VAF} = 257 \\times 1.07 = 274.99 \\approx 275$$\n\n**Result: Function Point value $\\approx 275$ FP.**",
+      "key_points": [
+        "UFP = 22(4)+15(5)+10(4)+4(10)+2(7) = 257",
+        "All 14 factors moderate → $\\sum F_i = 42$, VAF = $0.65 + 0.42 = 1.07$",
+        "FP $= 257 \\times 1.07 \\approx 275$"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "**Software crisis** refers to the set of chronic problems the software industry faced (and still faces) as systems grew large and complex: projects ran **over budget and behind schedule**, delivered software was **unreliable, hard to maintain, and often did not meet requirements**, and productivity could not keep pace with rising demand. In short, the cost of hardware was falling while the cost of poor-quality software was rising sharply.\n\n**Symptoms:**\n- Cost and time over-runs.\n- Poor quality / low reliability.\n- Difficult and expensive maintenance.\n- Software not matching user needs.\n\n**How software engineering addresses it:**\n- Replaces the ad-hoc *build-and-fix* style with a **systematic, phased process** (requirements → design → coding → testing → maintenance).\n- Uses **principles** such as abstraction, decomposition and modularity to manage complexity.\n- Applies **planning, estimation and project management** (e.g., COCOMO, scheduling) to control cost and schedule.\n- Emphasises **reviews, testing and quality standards** (e.g., CMMI, ISO 9001) to raise reliability and maintainability.\n\nBy bringing discipline, measurement and engineering rigour, software engineering reduces the failures that defined the crisis.",
+      "key_points": [
+        "Software crisis = chronic over-budget, late, unreliable, hard-to-maintain software",
+        "Caused by ad-hoc development of growing, complex systems",
+        "SE counters it with a systematic process, modularity, planning and quality standards"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**Unit testing** verifies the smallest testable components (individual functions/modules) **in isolation**, usually by developers. Since a module may call other not-yet-ready modules or be called by them, testing uses:\n- **Stubs** — dummy *called* modules.\n- **Drivers** — dummy *calling* modules.\n\n**Integration testing** combines unit-tested modules and tests their **interfaces and interactions** to expose data-passing and interface defects.\n\n**Top-down vs Bottom-up integration:**\n\n| Aspect | Top-down | Bottom-up |\n|--------|----------|-----------|\n| Order | Start from top (main) module, move down | Start from lowest-level modules, move up |\n| Needs | **Stubs** for lower modules not yet integrated | **Drivers** to invoke lower modules |\n| Early validation | High-level control logic verified early | Low-level utility modules verified early |\n| Drawback | Lower modules tested late; many stubs | Top-level logic tested late; user sees no working system early |\n\n*(A combination of both is called sandwich/hybrid integration.)*",
+      "key_points": [
+        "Unit testing tests modules in isolation using stubs and drivers",
+        "Integration testing checks interfaces between modules",
+        "Top-down uses stubs; bottom-up uses drivers",
+        "Hybrid/sandwich combines both directions"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "A **structure chart** is a design-phase, hierarchical diagram used in **function-oriented design**. It shows how a system is decomposed into modules, the calling hierarchy among them, and the data/flags passed between them.\n\n**Main components:**\n- **Rectangles** — modules (functions).\n- **Arrows/lines** — invocation (a parent module calling a child).\n- **Data couples** (arrow with empty circle) — data passed between modules.\n- **Control/flag couples** (arrow with filled circle) — control flags passed.\n- **Library modules**, **conditional** and **iterative** call notations.\n\n*Small example:* a `Process_Salary` module calls `Read_Data`, `Compute_Tax` and `Print_Slip`; the chart shows `Process_Salary` at the top with the three child modules below it, and `employee_record` as a data couple flowing in.\n\n**Difference from a DFD:**\n\n| Structure Chart | DFD |\n|-----------------|-----|\n| Shows module hierarchy & control (calls) | Shows data flow between processes |\n| A *design* representation | An *analysis* representation |\n| Has control information (flags) | Has no control flow, only data |",
+      "key_points": [
+        "Structure chart = hierarchical module/calling diagram (design phase)",
+        "Components: modules, calls, data couples, control couples",
+        "DFD shows data flow (analysis); structure chart shows control/hierarchy (design)"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Software quality** is the degree to which a software product conforms to its explicitly stated functional and performance requirements, documented standards, and the implicit expectations of users (e.g., ease of use, reliability).\n\n**McCall's quality model** groups quality factors into three categories. Five representative factors:\n\n1. **Correctness** — the extent to which the program satisfies its specifications and fulfils the user's objectives.\n2. **Reliability** — the extent to which the program performs its intended function with the required precision, without failure.\n3. **Usability** — the effort required to learn, operate and interpret the input/output of the program.\n4. **Maintainability** — the effort required to locate and fix a defect in an operational program.\n5. **Portability** — the effort required to transfer the program from one hardware/software environment to another.\n\n*(McCall's three categories are: Product Operation — correctness, reliability, efficiency, integrity, usability; Product Revision — maintainability, flexibility, testability; Product Transition — portability, reusability, interoperability.)*",
+      "key_points": [
+        "Software quality = conformance to requirements, standards & user expectations",
+        "McCall factors fall into Product Operation, Revision, Transition",
+        "Examples: correctness, reliability, usability, maintainability, portability"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "**(a) Cohesion and coupling**\n\n- **Cohesion** — the degree to which the elements *within* a single module are functionally related and serve one purpose.\n- **Coupling** — the degree of interdependence *between* modules.\n\n**Types of cohesion, weakest → strongest (least → most desirable):**\n1. Coincidental\n2. Logical\n3. Temporal\n4. Procedural\n5. Communicational\n6. Sequential\n7. **Functional** (most desirable)\n\n**(b) Bank deposit policy — decision tree & table**\n\n*Conditions:* C1 = amount $\\ge$ Rs. 5,000?  C2 = period $\\ge$ 3 years?\n\n*Decision tree (text form):*\n```\nDeposit\n |-- Amount >= 5000?\n |      |-- Yes -> Period >= 3 yrs?\n |      |        |-- Yes -> 10%\n |      |        |-- No  -> 8%\n |      |-- No  -> 6% (any period)\n```\n\n*Decision table:*\n\n| Rule | Amount $\\ge$ 5000 | Period $\\ge$ 3 yrs | Interest |\n|------|-------------------|--------------------|----------|\n| R1 | Y | Y | 10% |\n| R2 | Y | N | 8% |\n| R3 | N | — (don't care) | 6% |\n\n**(c) Function-oriented vs Object-oriented design**\n\n| Function-Oriented Design (FOD) | Object-Oriented Design (OOD) |\n|--------------------------------|------------------------------|\n| System decomposed into **functions/procedures** | System decomposed into **objects** (data + methods) |\n| Data and functions are separate; data is often global/shared | Data is **encapsulated** within objects |\n| Top-down; uses DFD & structure charts | Bottom-up/iterative; uses class & UML diagrams |\n| Harder to change/extend | Supports inheritance, polymorphism, easier reuse |\n| *Example:* a C program with functions `read()`, `compute()`, `print()` | *Example:* a `BankAccount` class with `deposit()`, `withdraw()` methods |",
+      "key_points": [
+        "Cohesion = intra-module unity; coupling = inter-module dependence",
+        "Cohesion order: coincidental < logical < temporal < procedural < communicational < sequential < functional",
+        "Decision table: ≥5000 & ≥3yr→10%, ≥5000 & <3yr→8%, <5000→6%",
+        "FOD decomposes into functions; OOD decomposes into encapsulated objects"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "**(a) COCOMO model comparison**\n\n| Aspect | Basic | Intermediate | Complete (Detailed) |\n|--------|-------|--------------|---------------------|\n| Input | Size (KLOC) only | Size + 15 cost drivers (EAF) | Size + cost drivers applied **phase-wise** |\n| Accuracy | Rough, quick | More accurate | Most accurate |\n| Cost drivers | None | 15 (one EAF for whole project) | 15, separately for each development phase |\n| Use | Early, rough estimate | After more detail is known | Large projects needing detailed estimates |\n\nBasic effort: $E = a \\times (\\text{KLOC})^{b}$; Intermediate: $E = a \\times (\\text{KLOC})^{b} \\times \\text{EAF}$.\n\n**(b) Semi-detached numerical**\n\n$$E = a \\times (\\text{KLOC})^{b} = 3.0 \\times (40)^{1.12} = 3.0 \\times 62.31 \\approx 186.9 \\text{ person-months}$$\n\n$$T_{\\text{dev}} = c \\times (E)^{d} = 2.5 \\times (186.9)^{0.35} = 2.5 \\times 6.24 \\approx 15.6 \\text{ months}$$\n\n$$N = \\frac{E}{T_{\\text{dev}}} = \\frac{186.9}{15.6} \\approx 12 \\text{ persons}$$\n\n**Result: Effort $\\approx 186.9$ PM, Time $\\approx 15.6$ months, Team size $\\approx 12$ persons.**\n\n**(c) Halstead's Software Science**\n\nHalstead's metrics estimate software properties from the **operators and operands** in the code. Let $n_1, n_2$ = number of *distinct* operators and operands, and $N_1, N_2$ = *total* occurrences. Two key measures:\n\n- **Program vocabulary:** $n = n_1 + n_2$\n- **Program length:** $N = N_1 + N_2$\n- **Volume:** $V = N \\times \\log_2 n$ *(another common measure)*",
+      "key_points": [
+        "Basic uses size only; Intermediate adds 15 cost drivers (EAF); Detailed applies them phase-wise",
+        "$E = 3.0 \\times 40^{1.12} \\approx 186.9$ PM",
+        "$T_{\\text{dev}} \\approx 15.6$ months, staff $\\approx 12$",
+        "Halstead: vocabulary $n=n_1+n_2$, length $N=N_1+N_2$, volume $V=N\\log_2 n$"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "**(a) Black-box test design techniques**\n\n**Equivalence Class Partitioning (ECP):** the input domain is divided into *classes* such that all values in a class are expected to behave the same; one representative value per class is tested, reducing the number of test cases.\n\n*Example:* a field accepts age 18–60. Classes: invalid-low ($<18$), **valid (18–60)**, invalid-high ($>60$). Test one value from each, e.g., 10, 35, 70.\n\n**Boundary Value Analysis (BVA):** defects cluster at the *edges* of input ranges, so test values **at and just around the boundaries**.\n\n*Example:* for the 18–60 range, test 17, 18, 19 and 59, 60, 61.\n\nECP and BVA are complementary and usually applied together.\n\n**(b) Cyclomatic complexity of `gcd`**\n\nPredicate (decision) nodes:\n- `while (x != y)` — 1\n- `if (x > y)` — 1\n\n$$P = 2 \\implies V(G) = P + 1 = 2 + 1 = 3$$\n\n**Result: $V(G) = 3$ — there are 3 linearly independent paths**, so at least 3 test cases are required for basis-path coverage (e.g., $x=y$; $x>y$; $x<y$).\n\n**(c) Regression vs Smoke testing**\n\n| Regression Testing | Smoke Testing |\n|--------------------|---------------|\n| Re-runs existing tests after a change to ensure nothing previously working has broken | A quick, shallow check that the *critical* functions of a new build work at all |\n| Detailed and broad | Broad but shallow (\"build verification\") |\n| Run after every modification/bug-fix | Run first, on each new build, before deeper testing |\n| Purpose: detect side-effects of changes | Purpose: decide whether the build is stable enough to test further |",
+      "key_points": [
+        "ECP tests one representative per equivalence class; BVA tests at/around boundaries",
+        "Example: range 18–60 → ECP {10,35,70}, BVA {17,18,19,59,60,61}",
+        "gcd: $V(G) = P + 1 = 2 + 1 = 3$ → 3 independent paths",
+        "Regression = re-test after change; Smoke = quick build-stability check"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "**(a) Prototyping model**\n\nIn the **prototyping model**, a quick, working **prototype** of the system is built early to clarify unclear requirements, then refined based on user feedback before the final product is engineered.\n\n*Cycle (diagram in text form):*\n```\nRequirements gathering -> Quick design -> Build prototype\n        ^                                      |\n        |                                      v\n   Refine prototype  <----  Customer evaluation\n        |\n        v  (when satisfied)\n   Engineer final product\n```\n\n**Advantages:**\n- Requirements are clarified early; reduces misunderstanding.\n- Active user involvement increases satisfaction.\n- Missing/ambiguous requirements are detected early.\n\n**Disadvantages:**\n- Customers may mistake the prototype for the final product.\n- Repeated changes can increase cost/time.\n- Poor documentation; throwaway prototypes waste effort if not managed.\n\n**(b) Characteristics of a good SRS**\n\nA good SRS should be:\n- **Correct** and **Complete** — every real requirement included and stated accurately.\n- **Unambiguous** — each requirement has one interpretation.\n- **Consistent** — no conflicting requirements.\n- **Verifiable/Testable** — each requirement can be checked.\n- **Modifiable** — well-structured so changes are easy.\n- **Traceable** — each requirement linked to its origin and to design/test.\n- **Ranked** for importance/stability.\n\n**(c) Requirement gathering & analysis and traceability**\n\n**Requirement gathering & analysis** is the process of *eliciting* needs from stakeholders (interviews, questionnaires, observation, study of existing systems), then *analysing* them to resolve conflicts, remove ambiguity and organise them into functional and non-functional requirements.\n\n**Requirement traceability** is the ability to follow a requirement *forward* (to design, code and test cases) and *backward* (to its source/stakeholder). It is important because it ensures every requirement is implemented and tested, supports impact analysis when requirements change, and avoids \"gold-plating\" (building features no one asked for).",
+      "key_points": [
+        "Prototyping builds a quick version to clarify unclear requirements, then refines",
+        "Risk: customer may treat prototype as final product",
+        "Good SRS: correct, complete, unambiguous, consistent, verifiable, modifiable, traceable",
+        "Traceability links requirements to source and to design/code/tests for coverage & impact analysis"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "**(a) CASE**\n\n**CASE (Computer-Aided Software Engineering)** is the use of automated software tools to support software-engineering activities across the life cycle (analysis, design, coding, testing, maintenance, project management).\n\nA **CASE environment** integrates several tools around a common repository:\n- **Upper-CASE** tools — support early phases (requirements, analysis, design, e.g., DFD/ER editors).\n- **Lower-CASE** tools — support later phases (code generation, testing, debugging).\n- **Integrated (I-CASE)** — link upper and lower tools through a shared **central repository** so all tools share consistent project data.\n\n**Benefits:** higher productivity, consistency and quality of documents/diagrams, easier maintenance, automatic consistency checking, reduced manual effort, and better project coordination.\n\n**(b) Function Point vs LOC**\n\n| Parameter | Function Point (FP) | Lines of Code (LOC) |\n|-----------|---------------------|---------------------|\n| Basis | Functionality delivered to user | Physical size of source code |\n| Language dependence | **Independent** of language | **Depends** on language |\n| Estimation timing | Can be measured early from requirements | Known only after coding |\n\n**Two advantages of FP:** (1) language-independent, allowing fair comparison across technologies; (2) can be estimated early, from the specification, before any code is written.\n**One disadvantage of FP:** it is subjective — counting and weighting components and complexity factors requires judgement and experience.\n\n**(c) Software documentation**\n\n**Importance:** documentation aids *understanding, maintenance, communication and knowledge transfer*; it lets new team members learn the system, supports debugging and enhancement, and records design decisions. Good documentation is a hallmark of an engineered (vs. ad-hoc) product.\n\n**Main types:**\n- **Internal documentation** — comments and self-explanatory code within the source.\n- **External documentation** — separate documents such as the SRS, design document, user manual and test reports.",
+      "key_points": [
+        "CASE = automated tools across the life cycle, integrated via a central repository",
+        "Upper-CASE (early phases), Lower-CASE (later phases), I-CASE (integrated)",
+        "FP is language-independent and estimable early; but counting is subjective",
+        "Documentation aids maintenance/communication; types: internal (comments) and external (SRS, manuals)"
+      ]
+    }
+  }
+}

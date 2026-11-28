@@ -1,0 +1,621 @@
+{
+  "subject_code": "MIT401",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "For a binomial distribution $B(n,p)$ with $q = 1-p$, the mean is:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "$np$"
+        },
+        {
+          "key": "b",
+          "text": "$npq$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{np}$"
+        },
+        {
+          "key": "d",
+          "text": "$p$"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "The total area enclosed under any probability density curve over its entire range is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$0.5$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$\\infty$"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "If a Poisson distribution has mean $4$, then its variance is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$4$"
+        },
+        {
+          "key": "c",
+          "text": "$8$"
+        },
+        {
+          "key": "d",
+          "text": "$16$"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "The standard normal distribution has mean and standard deviation respectively:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$ and $1$"
+        },
+        {
+          "key": "b",
+          "text": "$1$ and $0$"
+        },
+        {
+          "key": "c",
+          "text": "$1$ and $1$"
+        },
+        {
+          "key": "d",
+          "text": "$0$ and $0$"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "The order of an element $a$ in a group is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "The number of elements in the group"
+        },
+        {
+          "key": "b",
+          "text": "The smallest positive integer $n$ with $a^{n} = e$"
+        },
+        {
+          "key": "c",
+          "text": "The largest element of the group"
+        },
+        {
+          "key": "d",
+          "text": "Always equal to the order of the group"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Which of the following is always true for every group $G$?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "It is commutative"
+        },
+        {
+          "key": "b",
+          "text": "Every element has a unique inverse"
+        },
+        {
+          "key": "c",
+          "text": "It contains zero divisors"
+        },
+        {
+          "key": "d",
+          "text": "It is finite"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "A field is a commutative ring with unity in which:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Every element has an additive inverse only"
+        },
+        {
+          "key": "b",
+          "text": "Every non-zero element has a multiplicative inverse"
+        },
+        {
+          "key": "c",
+          "text": "There exist zero divisors"
+        },
+        {
+          "key": "d",
+          "text": "Multiplication is undefined"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "The order of the symmetric group $S_{3}$ is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$"
+        },
+        {
+          "key": "b",
+          "text": "$6$"
+        },
+        {
+          "key": "c",
+          "text": "$9$"
+        },
+        {
+          "key": "d",
+          "text": "$27$"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "A graph in which every pair of distinct vertices is joined by an edge is called:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "A tree"
+        },
+        {
+          "key": "b",
+          "text": "A bipartite graph"
+        },
+        {
+          "key": "c",
+          "text": "A complete graph"
+        },
+        {
+          "key": "d",
+          "text": "A regular graph"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "A connected graph possesses an Euler circuit if and only if:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "It has no cycles"
+        },
+        {
+          "key": "b",
+          "text": "Every vertex has even degree"
+        },
+        {
+          "key": "c",
+          "text": "Every vertex has odd degree"
+        },
+        {
+          "key": "d",
+          "text": "It is bipartite"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "A tree with $n$ vertices has exactly how many edges?",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$n$"
+        },
+        {
+          "key": "b",
+          "text": "$n-1$"
+        },
+        {
+          "key": "c",
+          "text": "$n+1$"
+        },
+        {
+          "key": "d",
+          "text": "$2n$"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "A graph is called *regular* if:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "It is connected"
+        },
+        {
+          "key": "b",
+          "text": "All of its vertices have the same degree"
+        },
+        {
+          "key": "c",
+          "text": "It contains no cycle"
+        },
+        {
+          "key": "d",
+          "text": "It is bipartite"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "A continuous random variable $X$ has the probability density function\n\n$$f(x) = \\begin{cases} c\\,(1 - x^{2}), & 0 \\le x \\le 1 \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nFind the constant $c$ and hence evaluate $P\\!\\left(X > \\tfrac{1}{2}\\right)$.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "It is known that $3\\%$ of the electric bulbs manufactured by a company are defective. Using the Poisson approximation, find the probability that in a sample of $100$ bulbs (i) none is defective and (ii) exactly $2$ are defective. (Take $e^{-3} = 0.0498$.)",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Prove that in any group $G$, $(ab)^{-1} = b^{-1}a^{-1}$ for all $a, b \\in G$ (the *reversal law* for inverses).",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Show that the set $\\mathbb{Z}_{5} = \\{0,1,2,3,4\\}$ forms a group under addition modulo $5$. Identify the identity element and the inverse of each element.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Define each of the following graph-theory terms and give one short example of each: (i) walk, (ii) path, (iii) circuit, (iv) Euler graph, (v) Hamiltonian circuit.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) A random variable $X$ has the probability distribution\n\n| $x$ | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| $P(X=x)$ | $k$ | $3k$ | $3k$ | $k$ |\n\nFind $k$, the mean $E(X)$ and the variance $\\operatorname{Var}(X)$. **[5]**\n\n(b) The probability that a student passes an examination is $0.8$. If $6$ students sit the exam, find the probability that (i) all pass and (ii) exactly $4$ pass. **[5]**\n\n(c) The weekly wages of workers are normally distributed with mean ₹700 and standard deviation ₹50. Find the probability that a worker's weekly wage is (i) more than ₹790 and (ii) between ₹650 and ₹750. (Area for $z=1.8$ is $0.4641$; area for $z=1.0$ is $0.3413$.) **[5]**",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Prove that the set of all $n \\times n$ non-singular real matrices forms a group under matrix multiplication (the general linear group $GL_{n}(\\mathbb{R})$). Is this group abelian? Justify with an example. **[8]**\n\n(b) Prove that the intersection of two subgroups of a group $G$ is again a subgroup of $G$. **[7]**",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) For the weighted graph with vertices $\\{S,A,B,C,D\\}$ and edges $S\\text{-}A=1,\\;S\\text{-}B=4,\\;A\\text{-}B=2,\\;A\\text{-}C=6,\\;B\\text{-}C=3,\\;B\\text{-}D=5,\\;C\\text{-}D=2$, apply **Dijkstra's algorithm** to find the shortest distance from $S$ to every other vertex. **[7]**\n\n(b) Prove by induction that a tree with $n$ vertices has exactly $n-1$ edges. Hence verify the Handshaking Lemma for a tree on $6$ vertices whose vertex degrees are $1,1,1,2,2,3$. **[8]**",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Derive the mean and variance of the Poisson distribution with parameter $\\lambda$. **[5]**\n\n(b) A continuous random variable $X$ has pdf $f(x) = \\tfrac{3}{8}x^{2}$ for $0 \\le x \\le 2$ and $0$ otherwise. Find $E(X)$ and the median of $X$. **[5]**\n\n(c) A fair coin is tossed $4$ times and the number of heads is recorded. Find the probability of getting (i) exactly $2$ heads and (ii) at least $3$ heads. **[5]**",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L3"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Define a **normal subgroup**. Prove that every subgroup of index $2$ in a group $G$ is normal. **[7]**\n\n(b) For the weighted graph with vertices $\\{1,2,3,4,5,6\\}$ and edges $1\\text{-}2=3,\\;1\\text{-}3=1,\\;2\\text{-}3=3,\\;2\\text{-}4=6,\\;3\\text{-}4=5,\\;3\\text{-}5=4,\\;4\\text{-}5=2,\\;4\\text{-}6=7,\\;5\\text{-}6=6$, apply **Kruskal's algorithm** to find a minimum spanning tree and its total weight. **[8]**",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "a",
+      "solution": "For $X \\sim B(n,p)$ the mean is\n\n$$E(X) = np.$$\n\n- **(b)** $npq$ is the *variance*.\n- **(c)** $\\sqrt{np}$ has no standard meaning here.\n- **(d)** $p$ is the single-trial success probability.",
+      "key_points": [
+        "Binomial mean $=np$",
+        "Binomial variance $=npq$",
+        "$p$ is the per-trial success probability"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "Every probability density function $f(x)$ satisfies\n\n$$\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1,$$\n\nso the total area under the curve is exactly $1$ — it represents total probability.",
+      "key_points": [
+        "Total area under a pdf $=1$",
+        "Represents total probability",
+        "$f(x)\\ge 0$ everywhere"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "For a Poisson distribution the variance equals the mean, $\\text{Var}(X) = \\lambda$. Given $\\lambda = 4$, the variance is $4$.",
+      "key_points": [
+        "Poisson variance equals mean",
+        "$\\lambda = 4 \\Rightarrow \\text{Var}=4$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "a",
+      "solution": "The **standard normal** variable $Z$ is obtained from $X \\sim N(\\mu,\\sigma^{2})$ by $Z = \\dfrac{X-\\mu}{\\sigma}$, giving\n\n$$\\mu_Z = 0, \\qquad \\sigma_Z = 1.$$",
+      "key_points": [
+        "Standard normal has mean $0$, SD $1$",
+        "Obtained by $Z=(X-\\mu)/\\sigma$"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "The **order of an element** $a$ is the least positive integer $n$ such that $a^{n} = e$ (the identity). If no such $n$ exists the element has infinite order.\n\n- **(a)** describes the *order of the group*.",
+      "key_points": [
+        "Order of $a$ = least $n>0$ with $a^n=e$",
+        "Order of the group counts its elements",
+        "Element order divides group order (finite case)"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "b",
+      "solution": "By the group axioms, **every element has an inverse**, and that inverse is **unique** (if $b,c$ both invert $a$ then $b = b(ac) = (ba)c = c$).\n\n- Not every group is commutative (e.g. $S_3$).\n- 'Zero divisors' is a ring notion, not a group property.\n- Groups may be infinite (e.g. $(\\mathbb{Z},+)$).",
+      "key_points": [
+        "Every group element has a unique inverse",
+        "Groups need not be commutative or finite",
+        "Zero divisors is a ring concept"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "b",
+      "solution": "A **field** is a commutative ring with unity ($1 \\neq 0$) in which **every non-zero element is invertible** under multiplication. Consequently a field has no zero divisors.",
+      "key_points": [
+        "Field: every non-zero element has a multiplicative inverse",
+        "Commutative ring with unity",
+        "Fields have no zero divisors"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "The symmetric group $S_{n}$ consists of all permutations of $n$ symbols, so $|S_n| = n!$. Hence\n\n$$|S_{3}| = 3! = 6.$$",
+      "key_points": [
+        "$|S_n| = n!$",
+        "$|S_3| = 3! = 6$",
+        "$S_3$ is the smallest non-abelian group"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "c",
+      "solution": "A **complete graph** $K_n$ has an edge between every pair of distinct vertices, giving $\\binom{n}{2}$ edges. Note $K_n$ is also regular (each vertex has degree $n-1$), but the *defining* property here is completeness.",
+      "key_points": [
+        "Complete graph: every pair of vertices adjacent",
+        "$K_n$ has $\\binom{n}{2}$ edges",
+        "$K_n$ is $(n-1)$-regular"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "**Euler's theorem:** a connected graph has an **Euler circuit** (a closed walk using every edge exactly once) **iff every vertex has even degree**. (It has an Euler *path* iff exactly $0$ or $2$ vertices have odd degree.)",
+      "key_points": [
+        "Euler circuit $\\iff$ connected and all degrees even",
+        "Euler path needs $0$ or $2$ odd-degree vertices",
+        "Each visit uses two edges at a vertex"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "A tree is a connected acyclic graph, and any tree on $n$ vertices has exactly $n-1$ edges. Adding one more edge would create a cycle; removing one would disconnect it.",
+      "key_points": [
+        "Tree on $n$ vertices has $n-1$ edges",
+        "Adding an edge creates a cycle",
+        "Removing an edge disconnects the tree"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "A graph is **regular** when **every vertex has the same degree** $k$ (it is then called $k$-regular). For example, the complete graph $K_n$ is $(n-1)$-regular and every cycle $C_n$ is $2$-regular.",
+      "key_points": [
+        "Regular = all vertices share one common degree",
+        "$K_n$ is $(n-1)$-regular",
+        "Cycle $C_n$ is $2$-regular"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "**Step 1 — Find $c$.**\n\n$$\\int_{0}^{1} c(1 - x^{2})\\,dx = c\\left[x - \\frac{x^{3}}{3}\\right]_{0}^{1} = c\\left(1 - \\frac{1}{3}\\right) = \\frac{2c}{3} = 1 \\;\\Rightarrow\\; c = \\frac{3}{2}$$\n\n**Step 2 — Compute $P\\!\\left(X > \\tfrac{1}{2}\\right)$.**\n\n$$P\\!\\left(X > \\tfrac{1}{2}\\right) = \\int_{1/2}^{1} \\frac{3}{2}(1 - x^{2})\\,dx = \\frac{3}{2}\\left[x - \\frac{x^{3}}{3}\\right]_{1/2}^{1}$$\n\nNow $\\left[x - \\frac{x^{3}}{3}\\right]_{1/2}^{1} = \\left(1 - \\frac{1}{3}\\right) - \\left(\\frac{1}{2} - \\frac{1}{24}\\right) = \\frac{2}{3} - \\frac{11}{24} = \\frac{16}{24} - \\frac{11}{24} = \\frac{5}{24}$.\n\n$$P\\!\\left(X > \\tfrac{1}{2}\\right) = \\frac{3}{2} \\times \\frac{5}{24} = \\frac{5}{16}$$\n\n**Result: $c = \\dfrac{3}{2}$ and $P\\!\\left(X > \\tfrac{1}{2}\\right) = \\dfrac{5}{16} = 0.3125$.**",
+      "key_points": [
+        "Normalisation gives $c=\\tfrac32$",
+        "Integrate $f$ from $\\tfrac12$ to $1$",
+        "$P(X>\\tfrac12)=\\tfrac{5}{16}$"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Here $n = 100$, $p = 0.03$, so the Poisson parameter is\n\n$$\\lambda = np = 100 \\times 0.03 = 3.$$\n\n$$P(X = r) = \\frac{e^{-3}\\,3^{r}}{r!}$$\n\n**(i) None defective:**\n\n$$P(X = 0) = e^{-3} = 0.0498$$\n\n**(ii) Exactly 2 defective:**\n\n$$P(X = 2) = \\frac{e^{-3}\\,3^{2}}{2!} = \\frac{0.0498 \\times 9}{2} = 0.2241$$\n\n**Result: $P(0) = 0.0498$ and $P(2) = 0.2241$.**",
+      "key_points": [
+        "Poisson approximation with $\\lambda=np=3$",
+        "$P(0)=e^{-3}=0.0498$",
+        "$P(2)=\\tfrac{e^{-3}3^2}{2!}=0.2241$"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "We show that $b^{-1}a^{-1}$ is the inverse of $ab$ by verifying that it multiplies with $ab$ to give the identity $e$, using associativity throughout.\n\n**Right product:**\n\n$$(ab)(b^{-1}a^{-1}) = a\\,(b\\,b^{-1})\\,a^{-1} = a\\,e\\,a^{-1} = a\\,a^{-1} = e$$\n\n**Left product:**\n\n$$(b^{-1}a^{-1})(ab) = b^{-1}(a^{-1}a)b = b^{-1}\\,e\\,b = b^{-1}b = e$$\n\nSince both products equal $e$ and inverses are unique,\n\n$$(ab)^{-1} = b^{-1}a^{-1}.$$\n\nNote the **reversal of order** — this matters because $G$ need not be commutative.",
+      "key_points": [
+        "Show $(ab)(b^{-1}a^{-1})=e$ using associativity",
+        "Inner pair cancels: $bb^{-1}=e$",
+        "Inverse reverses order: $(ab)^{-1}=b^{-1}a^{-1}$"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "We verify the group axioms for $(\\mathbb{Z}_{5}, +_{5})$.\n\n- **Closure:** for any $a,b \\in \\mathbb{Z}_5$, $a +_5 b = (a+b) \\bmod 5 \\in \\mathbb{Z}_5$. ✓\n- **Associativity:** inherited from ordinary integer addition. ✓\n- **Identity:** $0$, since $a +_5 0 = a$ for all $a$. ✓\n- **Inverses:** each $a$ has inverse $5 - a$ (taking $0$'s inverse as $0$), because the pair sums to $5 \\equiv 0 \\pmod 5$:\n\n| $a$ | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $-a \\pmod 5$ | $0$ | $4$ | $3$ | $2$ | $1$ |\n\n- **Commutativity:** $a +_5 b = b +_5 a$. ✓\n\nHence $(\\mathbb{Z}_{5}, +_{5})$ is an **abelian group of order $5$** (in fact cyclic, generated by $1$).",
+      "key_points": [
+        "Closure and associativity hold mod 5",
+        "Identity $=0$; inverse of $a$ is $5-a$",
+        "$(\\mathbb{Z}_5,+_5)$ is a cyclic abelian group of order 5"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**(i) Walk:** a finite alternating sequence of vertices and edges $v_0 e_1 v_1 e_2 \\cdots v_k$ where each edge joins consecutive vertices. Vertices and edges **may repeat**. *Example:* $A\\,B\\,A\\,C$.\n\n**(ii) Path:** a walk in which **no vertex is repeated** (hence no edge repeats). *Example:* $A\\,B\\,C\\,D$.\n\n**(iii) Circuit:** a **closed walk** (starts and ends at the same vertex) in which **no edge is repeated**. *Example:* $A\\,B\\,C\\,A$.\n\n**(iv) Euler graph:** a connected graph that contains an **Euler circuit** — a circuit using **every edge exactly once**. A connected graph is Eulerian iff every vertex has even degree. *Example:* the cycle $C_4 = A\\,B\\,C\\,D\\,A$.\n\n**(v) Hamiltonian circuit:** a closed walk that visits **every vertex exactly once** (except the repeated start/end vertex). *Example:* in $K_4$, $A\\,B\\,C\\,D\\,A$.",
+      "key_points": [
+        "Walk allows repeats; path forbids repeated vertices",
+        "Circuit = closed walk with no repeated edge",
+        "Euler circuit covers every edge once; Hamiltonian covers every vertex once"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Discrete distribution\n**Find $k$** from $\\sum P = 1$:\n\n$$k + 3k + 3k + k = 8k = 1 \\;\\Rightarrow\\; k = \\frac{1}{8}$$\n\n**Mean:**\n\n$$E(X) = \\sum x\\,P(x) = \\frac{0 + 1(3) + 2(3) + 3(1)}{8} = \\frac{12}{8} = 1.5$$\n\n**Variance:** first $E(X^{2}) = \\dfrac{0 + 1(3) + 4(3) + 9(1)}{8} = \\dfrac{24}{8} = 3$, so\n\n$$\\operatorname{Var}(X) = E(X^{2}) - \\big(E(X)\\big)^{2} = 3 - (1.5)^{2} = 3 - 2.25 = 0.75$$\n\n#### (b) Binomial, $n = 6,\\; p = 0.8,\\; q = 0.2$\n\n**(i) All pass:**\n\n$$P(X = 6) = (0.8)^{6} = 0.262144$$\n\n**(ii) Exactly 4 pass:**\n\n$$P(X = 4) = \\binom{6}{4}(0.8)^{4}(0.2)^{2} = 15 \\times 0.4096 \\times 0.04 = 0.24576$$\n\n#### (c) Normal, $\\mu = 700,\\; \\sigma = 50$\n\n**(i)** $z = \\dfrac{790 - 700}{50} = 1.8$, so\n\n$$P(X > 790) = 0.5 - 0.4641 = 0.0359$$\n\n**(ii)** $z_1 = \\dfrac{650 - 700}{50} = -1.0,\\; z_2 = \\dfrac{750 - 700}{50} = 1.0$, so\n\n$$P(650 < X < 750) = 0.3413 + 0.3413 = 0.6826$$",
+      "key_points": [
+        "$8k=1\\Rightarrow k=\\tfrac18$; $E(X)=1.5$, $\\operatorname{Var}(X)=0.75$",
+        "Binomial $B(6,0.8)$: $P(6)=0.2621$, $P(4)=0.2458$",
+        "Normal: $P(X>790)=0.0359$, $P(650<X<750)=0.6826$"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) $GL_n(\\mathbb{R})$ is a group\nLet $GL_n(\\mathbb{R})$ be the set of $n \\times n$ real matrices $A$ with $\\det A \\neq 0$ (equivalently, invertible matrices), under matrix multiplication.\n\n- **Closure:** if $\\det A \\neq 0$ and $\\det B \\neq 0$, then $\\det(AB) = \\det A \\cdot \\det B \\neq 0$, so $AB \\in GL_n(\\mathbb{R})$. ✓\n- **Associativity:** matrix multiplication is associative. ✓\n- **Identity:** the identity matrix $I$ satisfies $AI = IA = A$, and $\\det I = 1 \\neq 0$. ✓\n- **Inverse:** since $\\det A \\neq 0$, $A^{-1}$ exists and $\\det(A^{-1}) = 1/\\det A \\neq 0$, so $A^{-1} \\in GL_n(\\mathbb{R})$. ✓\n\nHence $GL_n(\\mathbb{R})$ is a group.\n\n**Non-abelian for $n \\ge 2$.** Take\n\n$$A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}, \\qquad B = \\begin{pmatrix} 1 & 0 \\\\ 1 & 1 \\end{pmatrix}.$$\n\nThen $AB = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ while $BA = \\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix}$. Since $AB \\neq BA$, the group is **not abelian**.\n\n#### (b) Intersection of subgroups\nLet $H$ and $K$ be subgroups of $G$. We show $H \\cap K$ is a subgroup using the **one-step subgroup test**.\n\n- **Non-empty:** $e \\in H$ and $e \\in K$, so $e \\in H \\cap K$.\n- **Closed under $ab^{-1}$:** let $a, b \\in H \\cap K$. Then $a, b \\in H$, and since $H$ is a subgroup, $ab^{-1} \\in H$. Likewise $a, b \\in K$ gives $ab^{-1} \\in K$. Therefore $ab^{-1} \\in H \\cap K$.\n\nBy the subgroup criterion, $H \\cap K$ is a subgroup of $G$. *(Note: the union of two subgroups is generally **not** a subgroup.)*",
+      "key_points": [
+        "$\\det(AB)=\\det A\\det B$ gives closure and inverses",
+        "$GL_n(\\mathbb{R})$ is non-abelian for $n\\ge2$ (explicit $2\\times2$ counterexample)",
+        "$H\\cap K$ passes the $ab^{-1}$ subgroup test"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Dijkstra's algorithm from $S$\n\n| Step | Visited | $S$ | $A$ | $B$ | $C$ | $D$ |\n|---|---|---|---|---|---|---|\n| Init | — | $0$ | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ |\n| 1 | $S$ | $0$ | $1$ | $4$ | $\\infty$ | $\\infty$ |\n| 2 | $A$ | $0$ | $1$ | $3$ | $7$ | $\\infty$ |\n| 3 | $B$ | $0$ | $1$ | $3$ | $6$ | $8$ |\n| 4 | $C$ | $0$ | $1$ | $3$ | $6$ | $8$ |\n| 5 | $D$ | $0$ | $1$ | $3$ | $6$ | $8$ |\n\n*Note:* through $A$, $B$ is relaxed to $1+2 = 3$; through $B$, $C$ is relaxed to $3+3 = 6$ and $D$ to $3+5 = 8$; through $C$, $D$ stays $6+2 = 8$.\n\n**Shortest distances from $S$:** $A = 1,\\; B = 3,\\; C = 6,\\; D = 8$ (paths $S\\,A$, $S\\,A\\,B$, $S\\,A\\,B\\,C$, $S\\,A\\,B\\,D$).\n\n#### (b) A tree on $n$ vertices has $n-1$ edges\n**Proof by induction on $n$.**\n- *Base case* $n = 1$: a single vertex has $0 = 1 - 1$ edges. ✓\n- *Inductive step:* assume every tree on $n-1$ vertices has $n-2$ edges. Let $T$ be a tree on $n$ vertices. Every finite tree has at least one **leaf** (a vertex of degree $1$). Remove a leaf $v$ and its single incident edge: the result $T'$ is still connected and acyclic, hence a tree, on $n-1$ vertices. By hypothesis $T'$ has $n-2$ edges, so $T$ has $(n-2) + 1 = n-1$ edges. ∎\n\n**Verification of the Handshaking Lemma** for degrees $1,1,1,2,2,3$ ($n = 6$):\n\n$$\\sum_{v} \\deg(v) = 1+1+1+2+2+3 = 10 = 2|E| \\;\\Rightarrow\\; |E| = 5 = n - 1.$$\n\nThe edge count $5$ matches $n - 1 = 5$, consistent with $T$ being a tree.",
+      "key_points": [
+        "Dijkstra from $S$: $A=1,B=3,C=6,D=8$",
+        "Induction: remove a leaf to reduce to $n-1$ vertices",
+        "Degrees sum to $10=2|E|\\Rightarrow|E|=5=n-1$"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Mean and variance of the Poisson distribution\nFor $P(X = x) = \\dfrac{e^{-\\lambda}\\lambda^{x}}{x!}$:\n\n**Mean:**\n\n$$E(X) = \\sum_{x=0}^{\\infty} x\\,\\frac{e^{-\\lambda}\\lambda^{x}}{x!} = \\lambda\\,e^{-\\lambda}\\sum_{x=1}^{\\infty}\\frac{\\lambda^{x-1}}{(x-1)!} = \\lambda\\,e^{-\\lambda}e^{\\lambda} = \\lambda$$\n\n**Variance:** using $E\\big(X(X-1)\\big) = \\lambda^{2}$,\n\n$$\\operatorname{Var}(X) = E\\big(X(X-1)\\big) + E(X) - \\big(E(X)\\big)^{2} = \\lambda^{2} + \\lambda - \\lambda^{2} = \\lambda$$\n\n**Result: mean $= \\lambda$, variance $= \\lambda$.**\n\n#### (b) Continuous distribution\nCheck: $\\int_{0}^{2}\\tfrac{3}{8}x^{2}\\,dx = \\tfrac{3}{8}\\cdot\\tfrac{8}{3} = 1$. ✓\n\n**Mean:**\n\n$$E(X) = \\int_{0}^{2} x\\cdot\\frac{3}{8}x^{2}\\,dx = \\frac{3}{8}\\left[\\frac{x^{4}}{4}\\right]_{0}^{2} = \\frac{3}{8}\\times 4 = 1.5$$\n\n**Median** $m$ solves $\\int_{0}^{m}\\tfrac{3}{8}x^{2}\\,dx = \\tfrac{1}{2}$:\n\n$$\\frac{3}{8}\\cdot\\frac{m^{3}}{3} = \\frac{1}{2} \\;\\Rightarrow\\; \\frac{m^{3}}{8} = \\frac{1}{2} \\;\\Rightarrow\\; m^{3} = 4 \\;\\Rightarrow\\; m = 4^{1/3} \\approx 1.587$$\n\n#### (c) Fair coin, $n = 4,\\; p = \\tfrac{1}{2}$\n\n**(i)** $P(X = 2) = \\binom{4}{2}\\left(\\tfrac{1}{2}\\right)^{4} = \\dfrac{6}{16} = \\dfrac{3}{8} = 0.375$.\n\n**(ii)** $P(X \\ge 3) = P(3) + P(4) = \\dfrac{\\binom{4}{3} + \\binom{4}{4}}{16} = \\dfrac{4 + 1}{16} = \\dfrac{5}{16} = 0.3125$.",
+      "key_points": [
+        "Poisson mean $=$ variance $= \\lambda$",
+        "$E(X)=1.5$; median $m=4^{1/3}\\approx1.587$",
+        "Fair coin: $P(2\\text{ heads})=\\tfrac38$, $P(\\ge3)=\\tfrac{5}{16}$"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Normal subgroup; index-2 subgroups are normal\n**Definition:** a subgroup $H \\le G$ is **normal** (written $H \\trianglelefteq G$) if $gH = Hg$ for every $g \\in G$ — equivalently $gHg^{-1} = H$, i.e. its left and right cosets coincide.\n\n**Claim:** if $[G : H] = 2$, then $H \\trianglelefteq G$.\n\n**Proof:** Index $2$ means there are exactly **two** left cosets and **two** right cosets.\n\n- For $g \\in H$: $gH = H = Hg$ trivially.\n- For $g \\notin H$: the two left cosets are $H$ and $G \\setminus H$, so $gH = G \\setminus H$. Similarly the two right cosets are $H$ and $G \\setminus H$, so $Hg = G \\setminus H$. Hence $gH = G\\setminus H = Hg$.\n\nThus $gH = Hg$ for **all** $g \\in G$, so $H$ is normal. ∎\n\n#### (b) Kruskal's algorithm\nSort the edges by weight and add each if it joins two different components, until $n - 1 = 5$ edges are selected.\n\n| Edge | Weight | Action |\n|---|---|---|\n| $1\\text{-}3$ | $1$ | add — $\\{1,3\\}$ |\n| $4\\text{-}5$ | $2$ | add — $\\{4,5\\}$ |\n| $1\\text{-}2$ | $3$ | add — $\\{1,2,3\\}$ |\n| $2\\text{-}3$ | $3$ | reject — cycle |\n| $3\\text{-}5$ | $4$ | add — merges to $\\{1,2,3,4,5\\}$ |\n| $3\\text{-}4$ | $5$ | reject — cycle |\n| $2\\text{-}4$ | $6$ | reject — cycle |\n| $5\\text{-}6$ | $6$ | add — brings in $6$ |\n\n**MST edges:** $1\\text{-}3,\\; 4\\text{-}5,\\; 1\\text{-}2,\\; 3\\text{-}5,\\; 5\\text{-}6$.\n\n$$\\text{Total weight} = 1 + 2 + 3 + 4 + 6 = 16$$",
+      "key_points": [
+        "Normal subgroup: $gH=Hg$ for all $g$",
+        "Index 2 forces $gH=G\\setminus H=Hg$, so $H$ is normal",
+        "Kruskal MST weight $=16$ on 5 edges"
+      ]
+    }
+  }
+}

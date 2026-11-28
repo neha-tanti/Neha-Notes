@@ -1,0 +1,619 @@
+{
+  "subject_code": "HU401",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Price elasticity of demand measures the:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "Change in consumer income"
+        },
+        {
+          "key": "b",
+          "text": "Responsiveness of quantity demanded to a change in price"
+        },
+        {
+          "key": "c",
+          "text": "Change in market supply"
+        },
+        {
+          "key": "d",
+          "text": "Total cost of production"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "Managerial economics is mainly concerned with:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Political decision-making"
+        },
+        {
+          "key": "b",
+          "text": "Business decision-making"
+        },
+        {
+          "key": "c",
+          "text": "Public welfare administration"
+        },
+        {
+          "key": "d",
+          "text": "Religious studies"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "The break-even point is the level of output at which:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Profit is maximum"
+        },
+        {
+          "key": "b",
+          "text": "Total revenue equals total cost (profit is zero)"
+        },
+        {
+          "key": "c",
+          "text": "Total cost is zero"
+        },
+        {
+          "key": "d",
+          "text": "Total revenue is zero"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Average cost (AC) is defined as:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$TC \\times Q$"
+        },
+        {
+          "key": "b",
+          "text": "$TC - Q$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{TC}{Q}$"
+        },
+        {
+          "key": "d",
+          "text": "$TC + Q$"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Inflation refers to a sustained:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Fall in the general price level"
+        },
+        {
+          "key": "b",
+          "text": "Rise in the general price level"
+        },
+        {
+          "key": "c",
+          "text": "Stability in the price level"
+        },
+        {
+          "key": "d",
+          "text": "Rise in employment only"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "In financial accounting, the journal is known as the:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Book of final entry"
+        },
+        {
+          "key": "b",
+          "text": "Book of original entry"
+        },
+        {
+          "key": "c",
+          "text": "Cash account"
+        },
+        {
+          "key": "d",
+          "text": "Balance sheet"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The Net Present Value (NPV) method is primarily used in:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Cost accounting"
+        },
+        {
+          "key": "b",
+          "text": "Trial balance preparation"
+        },
+        {
+          "key": "c",
+          "text": "Capital budgeting"
+        },
+        {
+          "key": "d",
+          "text": "Inventory valuation"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "A perfectly competitive market is characterised by:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "A single seller"
+        },
+        {
+          "key": "b",
+          "text": "A large number of buyers and sellers"
+        },
+        {
+          "key": "c",
+          "text": "A few dominant firms"
+        },
+        {
+          "key": "d",
+          "text": "No buyers in the market"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Price discrimination is most commonly associated with:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Perfect competition"
+        },
+        {
+          "key": "b",
+          "text": "Monopoly"
+        },
+        {
+          "key": "c",
+          "text": "Monopsony"
+        },
+        {
+          "key": "d",
+          "text": "Duopsony"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "Microeconomics deals primarily with:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "The economy as a whole"
+        },
+        {
+          "key": "b",
+          "text": "Individual economic units such as a firm or consumer"
+        },
+        {
+          "key": "c",
+          "text": "National income aggregates"
+        },
+        {
+          "key": "d",
+          "text": "General price level"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "The kinked demand curve model is used to explain price rigidity under:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Perfect competition"
+        },
+        {
+          "key": "b",
+          "text": "Monopoly"
+        },
+        {
+          "key": "c",
+          "text": "Oligopoly"
+        },
+        {
+          "key": "d",
+          "text": "Monopsony"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "IRR stands for:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Internal Rate of Return"
+        },
+        {
+          "key": "b",
+          "text": "Interest Rate Rule"
+        },
+        {
+          "key": "c",
+          "text": "Income Return Ratio"
+        },
+        {
+          "key": "d",
+          "text": "Investment Risk Rate"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "State the condition for market equilibrium and show that the equilibrium is stable.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Distinguish between demand-pull inflation and cost-push inflation.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L4"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Show that Average Cost (AC) is the sum of Average Fixed Cost (AFC) and Average Variable Cost (AVC), i.e. $AC = AFC + AVC$.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Distinguish between Gross Domestic Product (GDP) and Gross National Product (GNP).",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Given the demand and supply functions $Q_d = 10 - 2P$ and $Q_s = -5 + 3P$, find the equilibrium price and quantity, and determine the price elasticity of demand at the equilibrium.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Explain the concept, nature and scope of managerial economics. [7]\n(b) Discuss its relationship with other disciplines (economics, mathematics, statistics and accounting) and its importance in business decision-making with suitable examples. [8]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) The total cost function of a firm is $TC = 100 + 10q^{4} + 5q^{3} + 2q^{2} + q$. Find the Average Cost, Average Variable Cost, Average Fixed Cost and Marginal Cost at $q = 3$. [10]\n(b) Explain the relationship between Average Cost and Marginal Cost. [5]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain the concept of national income and discuss the different methods of measuring it. [10]\n(b) Explain the circular flow of income in a closed economy. [5]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Compare perfect competition, monopoly and monopolistic competition with suitable examples. [9]\n(b) Explain price discrimination under monopoly and the conditions necessary for it. [6]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) A sum of $\\textsf{Rs.}\\,5{,}00{,}000$ is invested for 5 years at a nominal annual interest rate of 12%. Calculate the amount accumulated at the end of 5 years under (i) simple interest and (ii) compound interest (compounded annually). [8]\n(b) Explain the present worth, annual worth and future worth methods of capital budgeting. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "Price elasticity of demand measures how strongly the **quantity demanded** of a good responds to a change in its **own price**:\n\n$$E_d = \\frac{\\%\\ \\text{change in quantity demanded}}{\\%\\ \\text{change in price}}$$\n\n- **(b)** is correct — it captures this responsiveness.\n- (a) describes *income* elasticity, (c) relates to *supply*, and (d) is a cost concept, so all are incorrect.",
+      "key_points": [
+        "$E_d = \\dfrac{\\%\\Delta Q_d}{\\%\\Delta P}$",
+        "It measures responsiveness of demand to a change in the good's own price"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "Managerial economics applies economic theory and analytical tools to **business decision-making** under conditions of scarcity and uncertainty.\n\n- **(b)** is correct.\n- (a), (c) and (d) lie outside the scope of managerial economics, which is firm-centric.",
+      "key_points": [
+        "Managerial economics = economics applied to business/managerial decisions",
+        "It bridges economic theory and decision sciences within the firm"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "The break-even point (BEP) is the output at which the firm makes **no profit and no loss**:\n\n$$\\text{TR} = \\text{TC} \\quad\\Rightarrow\\quad \\text{Profit} = 0$$\n\nIn units, $\\text{BEP} = \\dfrac{\\text{Fixed Cost}}{\\text{Price} - \\text{AVC}}$.\n\n- **(b)** is correct. Profit is *not* maximum here (a), and costs/revenue are not zero (c, d).",
+      "key_points": [
+        "At BEP, $TR = TC$ so profit is zero",
+        "$\\text{BEP (units)} = \\dfrac{FC}{P - AVC}$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "c",
+      "solution": "Average cost is total cost spread over the units produced:\n\n$$AC = \\frac{TC}{Q}$$\n\n- **(c)** is correct. The other expressions ($TC \\times Q$, $TC - Q$, $TC + Q$) have no economic meaning as per-unit cost.",
+      "key_points": [
+        "$AC = \\dfrac{TC}{Q}$ (per-unit cost)",
+        "$AC = AFC + AVC$"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "Inflation is a **sustained rise in the general price level**, which reduces the purchasing power of money.\n\n- **(b)** is correct.\n- A sustained *fall* (a) is deflation; (c) is price stability; (d) confuses inflation with an employment outcome.",
+      "key_points": [
+        "Inflation = sustained rise in the general price level",
+        "It erodes the purchasing power of money"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "b",
+      "solution": "The journal is the **book of original entry**, where transactions are first recorded chronologically before being posted to the ledger.\n\n- **(b)** is correct.\n- Final accounts and the balance sheet are prepared later (a, d); the cash account (c) is just one ledger account.",
+      "key_points": [
+        "Journal = book of original (prime) entry",
+        "Transactions are journalised first, then posted to the ledger"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "NPV discounts a project's future cash flows to the present and subtracts the initial outlay; it is a core **capital budgeting** technique:\n\n$$NPV = \\sum_{t=1}^{n} \\frac{C_t}{(1+r)^{t}} - C_0$$\n\nA project is accepted if $NPV > 0$.\n\n- **(c)** is correct.",
+      "key_points": [
+        "$NPV = \\sum \\dfrac{C_t}{(1+r)^t} - C_0$",
+        "Used in capital budgeting; accept if $NPV > 0$"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "Perfect competition assumes a **large number of buyers and sellers**, a homogeneous product, free entry and exit, and perfect information, making each firm a price-taker.\n\n- **(b)** is correct.\n- A single seller (a) is monopoly; a few firms (c) is oligopoly.",
+      "key_points": [
+        "Many buyers and sellers, homogeneous product, free entry/exit",
+        "Each firm is a price-taker"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "Price discrimination — charging different prices to different buyers for the same good — requires **market power** and an ability to prevent resale, which is characteristic of a **monopoly**.\n\n- **(b)** is correct. A perfectly competitive firm (a) is a price-taker and cannot discriminate.",
+      "key_points": [
+        "Price discrimination requires market power + no resale",
+        "Most associated with monopoly"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "Microeconomics studies the behaviour of **individual economic units** — consumers, firms and individual markets — and how they allocate scarce resources.\n\n- **(b)** is correct.\n- The economy as a whole and aggregates such as national income and the general price level (a, c, d) are the domain of macroeconomics.",
+      "key_points": [
+        "Microeconomics: individual units (consumer, firm, market)",
+        "Macroeconomics: economy-wide aggregates"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "The kinked demand curve (Sweezy model) explains **price rigidity in oligopoly**: rivals match price cuts but not price rises, so each firm faces a demand curve with a kink at the prevailing price.\n\n- **(c)** is correct.",
+      "key_points": [
+        "Kinked demand curve explains price rigidity under oligopoly",
+        "Rivals match price cuts but ignore price rises"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "a",
+      "solution": "IRR is the **Internal Rate of Return** — the discount rate at which a project's $NPV = 0$:\n\n$$\\sum_{t=1}^{n} \\frac{C_t}{(1+IRR)^{t}} - C_0 = 0$$\n\nA project is accepted if $IRR >$ the required rate of return.\n\n- **(a)** is correct.",
+      "key_points": [
+        "IRR = Internal Rate of Return, the rate where $NPV = 0$",
+        "Accept project if $IRR >$ cost of capital"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### Market Equilibrium Condition\n\nMarket equilibrium occurs where the **quantity demanded equals the quantity supplied**, determining the equilibrium price $P^{*}$ and quantity $Q^{*}$:\n\n$$Q_d(P) = Q_s(P)$$\n\nAt this price there is **no excess demand and no excess supply**, so there is no tendency for the price to change.\n\n#### Stability of Equilibrium\n\nEquilibrium is **stable** if, whenever price is disturbed away from $P^{*}$, market forces push it back.\n\n- **If $P > P^{*}$:** quantity supplied exceeds quantity demanded $\\Rightarrow$ a **surplus** $\\Rightarrow$ sellers cut price $\\Rightarrow$ price falls back toward $P^{*}$.\n- **If $P < P^{*}$:** quantity demanded exceeds quantity supplied $\\Rightarrow$ a **shortage** $\\Rightarrow$ buyers bid the price up $\\Rightarrow$ price rises back toward $P^{*}$.\n\nSince deviations in either direction set up forces that restore $P^{*}$, the equilibrium is **stable** (Walrasian stability).\n\nThe standard condition is that the demand curve is downward-sloping and the supply curve upward-sloping, so they intersect once and the excess-demand function $E(P) = Q_d - Q_s$ is **decreasing** in price:\n\n$$\\frac{dE}{dP} = \\frac{dQ_d}{dP} - \\frac{dQ_s}{dP} < 0$$\n\n**Result: At $E(P^{*}) = 0$ with $\\dfrac{dE}{dP} < 0$, the equilibrium is stable.**",
+      "key_points": [
+        "Equilibrium: $Q_d = Q_s$ at $(P^{*}, Q^{*})$",
+        "Surplus above $P^{*}$ pushes price down; shortage below pushes it up",
+        "Stable when $\\dfrac{dE}{dP} < 0$ (downward demand, upward supply)"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Both are types of inflation but differ in their **cause**.\n\n| Basis | Demand-Pull Inflation | Cost-Push Inflation |\n|---|---|---|\n| Cause | Aggregate **demand** exceeds aggregate supply | Rise in **costs** of production (wages, raw materials) |\n| Origin | Demand side of the economy | Supply side of the economy |\n| Trigger | More money chasing fewer goods; rising income, credit, govt. spending | Higher input prices, wage hikes, supply shocks (e.g. oil) |\n| Output effect | Usually rising output and employment | Output may **fall** (stagflation possible) |\n| Curve shift | Aggregate demand (AD) curve shifts **right** | Aggregate supply (AS) curve shifts **left** |\n| Remedy | Contractionary monetary/fiscal policy to curb demand | Supply-side measures, productivity gains, cost control |\n\n**In short:** demand-pull is *\"too much money chasing too few goods,\"* while cost-push arises when *\"the cost of producing goods rises.\"*",
+      "key_points": [
+        "Demand-pull: excess aggregate demand pulls prices up (AD shifts right)",
+        "Cost-push: rising production costs push prices up (AS shifts left)",
+        "Cost-push can cause stagflation (inflation + falling output)"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "Total cost is the sum of total fixed cost and total variable cost:\n\n$$TC = TFC + TVC$$\n\nDividing throughout by the level of output $Q$:\n\n$$\\frac{TC}{Q} = \\frac{TFC}{Q} + \\frac{TVC}{Q}$$\n\nBy definition:\n\n- $AC = \\dfrac{TC}{Q}$ (Average Cost)\n- $AFC = \\dfrac{TFC}{Q}$ (Average Fixed Cost)\n- $AVC = \\dfrac{TVC}{Q}$ (Average Variable Cost)\n\nSubstituting:\n\n$$AC = AFC + AVC$$\n\n**Behaviour:** AFC falls continuously as output rises (fixed cost spread over more units), while AVC is U-shaped. Hence AC is also **U-shaped**, lying above AVC, with the vertical gap between AC and AVC equal to AFC and narrowing as output increases.\n\n**Result: $AC = AFC + AVC$ — proved.**",
+      "key_points": [
+        "$TC = TFC + TVC$; divide by $Q$ to get $AC = AFC + AVC$",
+        "AFC falls continuously; AVC is U-shaped; hence AC is U-shaped",
+        "Gap between AC and AVC equals AFC and narrows as $Q$ rises"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "GDP and GNP are both measures of national output but differ in the treatment of **net factor income from abroad (NFIA)**.\n\n| Basis | GDP | GNP |\n|---|---|---|\n| Full form | Gross Domestic Product | Gross National Product |\n| Definition | Value of final goods and services produced **within the domestic territory** | Value of final goods and services produced by **nationals** (residents) |\n| Boundary | Geographical (within the country) | Ownership (by citizens, anywhere) |\n| Relation | — | $GNP = GDP + \\text{NFIA}$ |\n| Includes | Output of foreigners inside the country | Output of nationals abroad |\n\nThe key relationship is:\n\n$$GNP = GDP + \\text{Net Factor Income from Abroad}$$\n\nwhere $\\text{NFIA} = \\text{income earned by residents abroad} - \\text{income earned by foreigners domestically}$.\n\n**Result:** GDP is **location-based**, GNP is **ownership-based**; they differ by NFIA.",
+      "key_points": [
+        "GDP = output within domestic territory (location-based)",
+        "GNP = output by nationals (ownership-based)",
+        "$GNP = GDP + \\text{NFIA}$"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Given:** $Q_d = 10 - 2P$ and $Q_s = -5 + 3P$.\n\n#### Step 1 — Equilibrium\n\nSet $Q_d = Q_s$:\n\n$$10 - 2P = -5 + 3P$$\n$$15 = 5P \\quad\\Rightarrow\\quad P^{*} = 3$$\n\nSubstitute into the demand function:\n\n$$Q^{*} = 10 - 2(3) = 4$$\n\n**Equilibrium price $P^{*} = 3$, equilibrium quantity $Q^{*} = 4$.**\n\n#### Step 2 — Price Elasticity of Demand at Equilibrium\n\n$$E_d = \\frac{dQ_d}{dP}\\cdot\\frac{P}{Q}$$\n\nHere $\\dfrac{dQ_d}{dP} = -2$, so at $(P, Q) = (3, 4)$:\n\n$$E_d = (-2)\\cdot\\frac{3}{4} = -1.5$$\n\nThe magnitude $|E_d| = 1.5 > 1$, so demand is **elastic** at the equilibrium point.\n\n**Result: $P^{*} = 3$, $Q^{*} = 4$, $E_d = -1.5$ (elastic).**",
+      "key_points": [
+        "Equilibrium from $Q_d = Q_s$: $P^{*} = 3$, $Q^{*} = 4$",
+        "$E_d = \\dfrac{dQ_d}{dP}\\cdot\\dfrac{P}{Q} = -1.5$",
+        "$|E_d| > 1 \\Rightarrow$ demand is elastic at equilibrium"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Concept, Nature and Scope of Managerial Economics\n\n**Concept:** Managerial economics is the application of economic theory and the tools of decision science to **business decision-making** and forward planning. It uses economic concepts (demand, cost, production, market structure) to solve practical problems faced by managers.\n\nA widely used definition: *managerial economics is concerned with the application of economic principles and methodologies to the decision-making process within the firm under conditions of uncertainty.*\n\n**Nature:**\n- It is **microeconomic** in character — it focuses on the individual firm rather than the whole economy.\n- It is **normative (prescriptive)** as well as positive — it not only explains *what is* but prescribes *what should be done* to achieve objectives.\n- It is **pragmatic** — it deals with real, practical problems rather than abstract theory.\n- It is **goal-oriented**, typically toward profit maximisation, cost minimisation or value maximisation.\n- It is **interdisciplinary**, drawing on mathematics, statistics and accounting.\n\n**Scope:** The main areas include:\n1. **Demand analysis and forecasting** — estimating and predicting demand.\n2. **Production and cost analysis** — least-cost combinations of inputs.\n3. **Pricing decisions** — pricing under different market structures.\n4. **Profit management** — profit planning and break-even analysis.\n5. **Capital management (capital budgeting)** — investment appraisal using NPV, IRR, etc.\n6. **Market structure analysis** — behaviour under competition, monopoly and oligopoly.\n\n#### (b) Relationship with Other Disciplines and Importance in Decision-Making\n\n| Discipline | How managerial economics uses it |\n|---|---|\n| **Economics** | Provides the core theory — demand, supply, cost, production and market structure |\n| **Mathematics** | Supplies optimisation tools (calculus, marginal analysis) to find maxima/minima |\n| **Statistics** | Provides estimation, forecasting and regression techniques for demand and cost |\n| **Accounting** | Supplies cost and revenue data for analysis and control |\n\n**Importance in business decision-making (with examples):**\n- **Demand forecasting** — a smartphone firm estimates next quarter's demand before scheduling production.\n- **Pricing** — using elasticity, a firm with inelastic demand can raise price to increase revenue.\n- **Make-or-buy / investment** — a manager uses NPV to decide whether to buy a new machine.\n- **Cost control** — break-even analysis tells a startup the minimum sales needed to avoid loss.\n\n**Conclusion:** Managerial economics integrates economic theory with quantitative tools, enabling managers to take **rational, optimal decisions** under scarcity and uncertainty.",
+      "key_points": [
+        "Managerial economics = economic theory + decision tools applied to the firm",
+        "Nature: microeconomic, normative, pragmatic, goal-oriented, interdisciplinary",
+        "Scope: demand, production/cost, pricing, profit, capital budgeting, market analysis",
+        "Links to economics, mathematics, statistics and accounting"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Cost Computations at $q = 3$\n\n**Given:** $TC = 100 + 10q^{4} + 5q^{3} + 2q^{2} + q$\n\n**Step 1 — Separate fixed and variable cost.**\nThe constant term is the **Total Fixed Cost**; the rest is **Total Variable Cost**:\n\n$$TFC = 100, \\qquad TVC = 10q^{4} + 5q^{3} + 2q^{2} + q$$\n\n**Step 2 — Evaluate at $q = 3$** (using $q^{2}=9$, $q^{3}=27$, $q^{4}=81$):\n\n$$TVC = 10(81) + 5(27) + 2(9) + 3 = 810 + 135 + 18 + 3 = 966$$\n$$TC = 100 + 966 = 1066$$\n\n**Step 3 — Average costs.**\n\n$$AC = \\frac{TC}{q} = \\frac{1066}{3} \\approx 355.33$$\n$$AVC = \\frac{TVC}{q} = \\frac{966}{3} = 322$$\n$$AFC = \\frac{TFC}{q} = \\frac{100}{3} \\approx 33.33$$\n\n*(Check: $AFC + AVC = 33.33 + 322 = 355.33 = AC$.)*\n\n**Step 4 — Marginal cost.**\n\n$$MC = \\frac{d(TC)}{dq} = 40q^{3} + 15q^{2} + 4q + 1$$\n\nAt $q = 3$:\n\n$$MC = 40(27) + 15(9) + 4(3) + 1 = 1080 + 135 + 12 + 1 = 1228$$\n\n**Result: $AC \\approx 355.33$, $AVC = 322$, $AFC \\approx 33.33$, $MC = 1228$.**\n\n#### (b) Relationship between AC and MC\n\n- When $MC < AC$, the average cost is **falling**.\n- When $MC > AC$, the average cost is **rising**.\n- When $MC = AC$, the average cost is at its **minimum**.\n\nTherefore the **MC curve cuts the AC curve at its lowest point** from below. This follows from the fact that a marginal value pulls the average toward itself: an additional unit cheaper than the current average drags the average down, and vice-versa.\n\n*(In this problem $MC = 1228 > AC \\approx 355.33$, so at $q = 3$ average cost is in its rising region.)*",
+      "key_points": [
+        "$TFC = 100$, $TVC = 966$, $TC = 1066$ at $q=3$",
+        "$AC \\approx 355.33$, $AVC = 322$, $AFC \\approx 33.33$",
+        "$MC = 40q^{3}+15q^{2}+4q+1 = 1228$ at $q=3$",
+        "MC cuts AC at its minimum; MC<AC falling, MC>AC rising"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Concept of National Income and Methods of Measurement\n\n**Concept:** National income is the **total money value of all final goods and services produced by the normal residents of a country during an accounting year**. It is a flow concept and a key indicator of economic performance. Common aggregates include GDP, GNP, NNP and National Income (NNP at factor cost).\n\n**Three methods of measurement:**\n\n**1. Product (Value-Added) Method**\nNational income is measured as the sum of the **value added** by all producing units, avoiding double counting:\n\n$$\\text{National Income} = \\sum (\\text{Value of output} - \\text{Intermediate consumption})$$\n\n**2. Income Method**\nNational income is the sum of **factor incomes** earned by the factors of production:\n\n$$\\text{NI} = \\text{Wages} + \\text{Rent} + \\text{Interest} + \\text{Profit} + \\text{Mixed income}$$\n\nThis gives Net Domestic Product at factor cost, to which NFIA is added.\n\n**3. Expenditure Method**\nNational income is the total expenditure on final goods and services:\n\n$$\\text{GDP} = C + I + G + (X - M)$$\n\nwhere $C$ = consumption, $I$ = investment, $G$ = government spending, $(X-M)$ = net exports.\n\n**Note:** In a closed economy with no statistical error, all three methods give the **same figure** (the \"triple identity\"). Adjustments for depreciation, net indirect taxes and NFIA convert one aggregate into another.\n\n#### (b) Circular Flow of Income (Closed Economy, Two Sectors)\n\nIn a simple two-sector closed economy (households and firms):\n\n- **Households** own the factors of production and supply land, labour, capital and enterprise to firms.\n- **Firms** use these factors to produce goods and services.\n\nThere are two interlinked flows:\n1. **Real flow** — factor services flow from households to firms, and goods/services flow back from firms to households.\n2. **Money flow** — firms pay **factor incomes** (wages, rent, interest, profit) to households; households spend this income on goods, returning it to firms as **consumption expenditure**.\n\nThus income flows in a continuous circle: **production generates income, income generates expenditure, and expenditure generates production**. Adding saving–investment, government and the foreign sector introduces leakages (saving, taxes, imports) and injections (investment, government spending, exports) that keep the flow in balance.",
+      "key_points": [
+        "National income = money value of all final goods/services by residents in a year",
+        "Three methods: Product (value-added), Income, Expenditure",
+        "Expenditure method: $GDP = C + I + G + (X-M)$",
+        "Circular flow: real flow (factors/goods) and money flow (incomes/spending)"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Comparison of Market Structures\n\n| Feature | Perfect Competition | Monopoly | Monopolistic Competition |\n|---|---|---|---|\n| Number of firms | Very large | Single firm | Many |\n| Nature of product | Homogeneous | Unique, no close substitute | Differentiated |\n| Entry/exit | Free | Blocked | Fairly free |\n| Price control | None (price-taker) | High (price-maker) | Some (limited) |\n| Demand curve | Perfectly elastic (horizontal) | Downward-sloping, inelastic | Downward-sloping, highly elastic |\n| Selling cost | Nil | Little | High (advertising) |\n| Example | Agricultural produce (e.g. wheat) | Public utility / Indian Railways | Toothpaste, soap, restaurants |\n\n**Key points:**\n- A perfectly competitive firm is a **price-taker** earning only normal profit in the long run ($P = MC = $ minimum $AC$).\n- A monopolist is a **price-maker** that can earn super-normal profit even in the long run because entry is blocked.\n- A monopolistically competitive firm faces a highly elastic demand curve due to **product differentiation**; it earns super-normal profit in the short run but only normal profit in the long run as new firms enter.\n\n#### (b) Price Discrimination under Monopoly\n\n**Price discrimination** is the practice of charging **different prices to different buyers** for the same product, where the price difference is not justified by cost differences.\n\n**Degrees of price discrimination:**\n1. **First degree (perfect):** a different price for each unit, extracting the entire consumer surplus.\n2. **Second degree:** different prices for different blocks/quantities (e.g. slab tariffs).\n3. **Third degree:** different prices in separable markets (e.g. student vs. regular pricing).\n\n**Conditions necessary for price discrimination:**\n- The seller must have **monopoly (market) power** over price.\n- The markets must be **separable** and **resale must not be possible** (otherwise arbitrage destroys the price gap).\n- The markets must have **different price elasticities of demand** — a higher price is charged in the market with the more inelastic demand.\n\n**Profit-maximising rule across markets:** equalise marginal revenue:\n\n$$MR_1 = MR_2 = MC$$\n\nThe market with the more inelastic demand is charged the higher price.",
+      "key_points": [
+        "PC: many firms, homogeneous product, price-taker, normal profit long run",
+        "Monopoly: single firm, blocked entry, price-maker, super-normal profit",
+        "Monopolistic competition: many firms, differentiated product, advertising",
+        "Price discrimination needs market power, separable markets, no resale; $MR_1 = MR_2 = MC$"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Interest Computation\n\n**Given:** Principal $P = \\textsf{Rs.}\\,5{,}00{,}000$, time $n = 5$ years, rate $r = 12\\% = 0.12$ per annum.\n\n**(i) Simple Interest**\n\n$$SI = P \\times r \\times n = 5{,}00{,}000 \\times 0.12 \\times 5 = 3{,}00{,}000$$\n\n$$\\text{Amount} = P + SI = 5{,}00{,}000 + 3{,}00{,}000 = \\textsf{Rs.}\\,8{,}00{,}000$$\n\n**(ii) Compound Interest (compounded annually)**\n\n$$A = P\\,(1 + r)^{n} = 5{,}00{,}000 \\times (1.12)^{5}$$\n\nSince $(1.12)^{5} \\approx 1.76234$:\n\n$$A = 5{,}00{,}000 \\times 1.76234 \\approx \\textsf{Rs.}\\,8{,}81{,}171$$\n\n$$CI = A - P \\approx 8{,}81{,}171 - 5{,}00{,}000 = \\textsf{Rs.}\\,3{,}81{,}171$$\n\n**Result:** Simple interest amount $= \\textsf{Rs.}\\,8{,}00{,}000$; compound interest amount $\\approx \\textsf{Rs.}\\,8{,}81{,}171$. Compounding earns about **Rs. 81,171 more** because interest itself earns interest.\n\n#### (b) Capital Budgeting Methods (Time Value of Money)\n\nThe time value of money recognises that a rupee today is worth more than a rupee in the future because it can earn interest. Three equivalence methods are used:\n\n**1. Present Worth (PW) Method**\nAll future cash flows are discounted to the present at the interest rate $i$:\n\n$$PW = \\sum_{t=0}^{n} \\frac{C_t}{(1+i)^{t}}$$\n\nA project is accepted if its present worth (net of cost) is **positive**; among alternatives, the one with the highest PW is chosen.\n\n**2. Annual Worth (AW) Method**\nCash flows are converted into a uniform **equivalent annual amount** using the capital-recovery factor:\n\n$$AW = PW \\times \\frac{i(1+i)^{n}}{(1+i)^{n} - 1}$$\n\nIt is convenient when comparing alternatives with different lives; the project with the highest (positive) AW is preferred.\n\n**3. Future Worth (FW) Method**\nAll cash flows are compounded forward to the end of the planning horizon:\n\n$$FW = \\sum_{t=0}^{n} C_t (1+i)^{\\,n-t}$$\n\nA project is accepted if its future worth is positive. The three methods are **consistent** — they lead to the same accept/reject decision because they are equivalent restatements of the same cash flows at different points in time.",
+      "key_points": [
+        "Simple interest amount $= P(1+rn) = \\textsf{Rs.}\\,8{,}00{,}000$",
+        "Compound amount $= P(1+r)^{n} \\approx \\textsf{Rs.}\\,8{,}81{,}171$",
+        "PW discounts to present; AW gives equivalent uniform annual amount; FW compounds to the future",
+        "All three methods give a consistent accept/reject decision"
+      ]
+    }
+  }
+}

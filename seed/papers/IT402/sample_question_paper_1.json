@@ -1,0 +1,624 @@
+{
+  "subject_code": "IT402",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7",
+      "Module 8"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Which of the following best defines software engineering?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "Programming in high-level languages"
+        },
+        {
+          "key": "b",
+          "text": "The application of systematic, disciplined and quantifiable engineering principles to the development, operation and maintenance of software"
+        },
+        {
+          "key": "c",
+          "text": "Using software tools for project management"
+        },
+        {
+          "key": "d",
+          "text": "Writing code using object-oriented techniques"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "A startup wants to quickly demonstrate a basic working version of their product to investors before requirements are finalized. Which SDLC model is most appropriate?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "Waterfall model"
+        },
+        {
+          "key": "b",
+          "text": "V-model"
+        },
+        {
+          "key": "c",
+          "text": "Prototyping model"
+        },
+        {
+          "key": "d",
+          "text": "Big-bang model"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "The most desirable form of cohesion in a well-designed module is",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Coincidental cohesion"
+        },
+        {
+          "key": "b",
+          "text": "Logical cohesion"
+        },
+        {
+          "key": "c",
+          "text": "Temporal cohesion"
+        },
+        {
+          "key": "d",
+          "text": "Functional cohesion"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Which type of module coupling is considered the best (loosest)?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Content coupling"
+        },
+        {
+          "key": "b",
+          "text": "Common coupling"
+        },
+        {
+          "key": "c",
+          "text": "Control coupling"
+        },
+        {
+          "key": "d",
+          "text": "Data coupling"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Beta testing is carried out by",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "The developers at the development site"
+        },
+        {
+          "key": "b",
+          "text": "A selected group of end-users in their own environment"
+        },
+        {
+          "key": "c",
+          "text": "The internal QA / test team only"
+        },
+        {
+          "key": "d",
+          "text": "The system analyst"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "The Intermediate COCOMO model uses how many cost-driver attributes?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "10"
+        },
+        {
+          "key": "b",
+          "text": "14"
+        },
+        {
+          "key": "c",
+          "text": "15"
+        },
+        {
+          "key": "d",
+          "text": "20"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "For a program whose control-flow graph has $E$ edges and $N$ nodes, the cyclomatic complexity $V(G)$ is given by",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$E - N$"
+        },
+        {
+          "key": "b",
+          "text": "$E - N + 1$"
+        },
+        {
+          "key": "c",
+          "text": "$E - N + 2$"
+        },
+        {
+          "key": "d",
+          "text": "$N - E + 2$"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "In software estimation models, development effort is most commonly measured in",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Persons"
+        },
+        {
+          "key": "b",
+          "text": "Rupees"
+        },
+        {
+          "key": "c",
+          "text": "Person-months"
+        },
+        {
+          "key": "d",
+          "text": "Months"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "In software reliability, MTTF stands for",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Maximum Time To Failure"
+        },
+        {
+          "key": "b",
+          "text": "Mean Time To Failure"
+        },
+        {
+          "key": "c",
+          "text": "Mean Time For Testing"
+        },
+        {
+          "key": "d",
+          "text": "Minimum Threshold of Faults"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "Capability Maturity Model Integration (CMMI) is primarily used to",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Test the security of software"
+        },
+        {
+          "key": "b",
+          "text": "Assess and improve the maturity of an organization's software processes"
+        },
+        {
+          "key": "c",
+          "text": "Generate prototypes automatically"
+        },
+        {
+          "key": "d",
+          "text": "Write the requirements specification"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "Which of the following is a non-functional requirement?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "The user login process"
+        },
+        {
+          "key": "b",
+          "text": "Generating an invoice"
+        },
+        {
+          "key": "c",
+          "text": "System availability of 99.9%"
+        },
+        {
+          "key": "d",
+          "text": "Adding a record to the database"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which life-cycle model is best suited when all requirements are clearly known and remain stable throughout the project?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Spiral model"
+        },
+        {
+          "key": "b",
+          "text": "Prototyping model"
+        },
+        {
+          "key": "c",
+          "text": "Waterfall model"
+        },
+        {
+          "key": "d",
+          "text": "RAD model"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Distinguish between functional and non-functional requirements with suitable examples. Why is it important to specify non-functional requirements clearly?",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "An organic-mode software project is estimated to be 30 KLOC (30,000 lines of code). Using the Basic COCOMO model (organic coefficients $a = 2.4$, $b = 1.05$, $c = 2.5$, $d = 0.38$), estimate the development effort (person-months), the development time, and the average staff size required.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain the V-model (verification and validation model) of software development. How does it relate each development phase to a corresponding testing phase?",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Distinguish between white-box testing and black-box testing. Give one technique and one example for each.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Define cohesion and coupling. Justify the statement: \"A good software design should aim for high cohesion and low coupling.\"",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Design the context (Level-0) diagram and a Level-1 DFD for a **Student Result Processing System**. The system accepts students' marks, computes their results, generates an individual report card for each student, and sends a consolidated result to the Controller of Examinations. [7]\n(b) Distinguish between a physical DFD and a logical DFD, with one example each. [4]\n(c) What is a data dictionary? Why is it used? Give one sample entry. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L5",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Construct a Gantt chart for the following project and state the total project duration: Task A (3 weeks, no dependency), Task B (2 weeks, depends on A), Task C (4 weeks, depends on B). [6]\n(b) Compare PERT and CPM with respect to their approach to scheduling. [5]\n(c) What is risk management in software projects? Name the major categories of software risk. [4]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L5"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain the four levels of testing — unit, integration, system and acceptance testing. [6]\n(b) Compute the cyclomatic complexity of the following code fragment and state the number of independent paths:\n```\nfor (i = 0; i < n; i++) {\n    if (a[i] > 0)\n        pos++;\n    else if (a[i] < 0)\n        neg++;\n}\n```\n[5]\n(c) What is debugging? Briefly describe any two debugging approaches. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Compare the Waterfall, Incremental and Spiral process models in terms of risk handling, requirement stability and customer involvement. [6]\n(b) Differentiate between verification and validation, with two examples each. [5]\n(c) How does the \"exploratory style\" of program development differ from the software engineering approach? [4]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Explain the software reliability metrics MTTF, MTBF and MTTR. Show the relationship between them with a real-world example. [6]\n(b) Describe the five maturity levels of the Capability Maturity Model (CMM/CMMI). [5]\n(c) Write short notes on ISO 9001 and Six Sigma in the context of software quality. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L2"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "Software engineering is the **application of engineering principles** (systematic, disciplined, quantifiable methods) to all phases of software development, operation and maintenance.\n\n- *(a)* and *(d)* describe mere coding activities, which are only one phase.\n- *(c)* describes tool usage, a supporting activity, not the discipline itself.\n- *(b)* captures the IEEE definition correctly.",
+      "key_points": [
+        "Software engineering applies engineering principles to software, not just coding",
+        "Covers development, operation and maintenance"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "The **Prototyping model** builds a quick, throwaway/evolutionary working version to elicit feedback when requirements are unclear — ideal for an investor demo.\n\n- Waterfall and V-model need stable, fully known requirements up front.\n- Big-bang has no planning and is unsuitable for a controlled demo.",
+      "key_points": [
+        "Prototyping suits unclear/evolving requirements",
+        "Lets stakeholders see and refine an early version"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "d",
+      "solution": "**Functional cohesion** is the strongest and most desirable form: every element of the module contributes to a single, well-defined task.\n\nThe spectrum, weakest to strongest, is: coincidental < logical < temporal < procedural < communicational < sequential < **functional**.",
+      "key_points": [
+        "Functional cohesion is strongest/most desirable",
+        "Coincidental cohesion is weakest"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "d",
+      "solution": "**Data coupling** is the loosest and most desirable form — modules communicate only by passing simple data parameters.\n\nCoupling strength (worst to best): content > common > control > stamp > **data**. Content coupling (one module altering another's internals) is the worst.",
+      "key_points": [
+        "Data coupling is loosest/best",
+        "Content coupling is tightest/worst"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "**Beta testing** is performed by real end-users at *their own site* (the deployment environment), after alpha testing. It uncovers issues that appear only under real usage conditions before general release.\n\nAlpha testing, by contrast, is done by users/testers at the developer's site.",
+      "key_points": [
+        "Beta testing = real users in their own environment",
+        "Comes after alpha testing"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "Intermediate COCOMO refines the basic effort estimate using **15 cost drivers** (product, hardware, personnel and project attributes), each rated on a scale that yields an Effort Adjustment Factor (EAF).\n\n$$E = a \\times (\\text{KLOC})^{b} \\times \\text{EAF}$$",
+      "key_points": [
+        "Intermediate COCOMO has 15 cost drivers",
+        "Cost drivers produce the EAF multiplier"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "McCabe's cyclomatic complexity for a connected control-flow graph is:\n\n$$V(G) = E - N + 2$$\n\nEquivalently $V(G) = P + 1$ (where $P$ is the number of predicate/decision nodes), and it equals the number of enclosed regions. It gives the count of linearly independent paths.",
+      "key_points": [
+        "$V(G) = E - N + 2$",
+        "Also $V(G) = P + 1$",
+        "Equals number of independent paths"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "c",
+      "solution": "Effort is expressed in **person-months (PM)** — the amount of work one person does in one month. COCOMO and similar models output effort in PM, which is then divided by development time to get the average team size.",
+      "key_points": [
+        "Effort is measured in person-months",
+        "PM is independent of calendar schedule"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "**MTTF = Mean Time To Failure** — the average operating time before a (typically non-repairable) system fails. A higher MTTF indicates more reliable software.",
+      "key_points": [
+        "MTTF = Mean Time To Failure",
+        "Higher MTTF = higher reliability"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "**CMMI** is a process-improvement framework that **assesses the maturity** of an organization's software processes across five levels (Initial → Managed → Defined → Quantitatively Managed → Optimizing). It rates processes, not products or security.",
+      "key_points": [
+        "CMMI assesses/improves process maturity",
+        "Five maturity levels"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "A **non-functional requirement (NFR)** specifies a *quality attribute* — how well the system performs — rather than a specific behaviour. **System availability of 99.9%** is an NFR.\n\nThe other options describe *functional* requirements (what the system does).",
+      "key_points": [
+        "NFRs describe quality attributes (availability, performance, security)",
+        "Functional requirements describe behaviour/features"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "c",
+      "solution": "The **Waterfall model** is a linear, sequential model that works best when requirements are fully understood and stable from the start, because it does not easily accommodate changes once a phase is complete.",
+      "key_points": [
+        "Waterfall suits stable, fully-known requirements",
+        "Linear & sequential; poor at handling change"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "**Functional requirements (FRs)** describe *what* the system must do — the services, behaviours and functions it provides in response to inputs.\n\n**Non-functional requirements (NFRs)** describe *how well* the system performs — quality attributes and constraints such as performance, reliability, security and usability.\n\n| Aspect | Functional Requirement | Non-Functional Requirement |\n|--------|------------------------|----------------------------|\n| Focus | System behaviour / features | Quality attributes / constraints |\n| Question answered | *What* does it do? | *How well* does it do it? |\n| Example | \"The system shall let a user transfer funds between accounts.\" | \"Every transaction shall complete within 2 seconds.\" |\n| Verification | Test the function's output | Measure performance/availability/etc. |\n\n**More examples:**\n- *Functional:* user registration, generating a report, search, login authentication.\n- *Non-functional:* availability of 99.9%, response time under 2 s, support for 10,000 concurrent users, data encrypted with AES-256.\n\n**Why NFRs matter:** they often determine the *architecture* and acceptance of the product. A system that is functionally complete but slow, insecure or unreliable will be rejected by users. NFRs are also harder to retrofit later, so specifying them early (measurably, e.g. \"≤ 2 s\" not \"fast\") guides design decisions and gives objective acceptance criteria.",
+      "key_points": [
+        "FRs = what the system does; NFRs = how well it does it",
+        "Examples: fund transfer (FR) vs. 99.9% availability (NFR)",
+        "NFRs shape the architecture and are hard to add later",
+        "NFRs must be measurable to be testable"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "**Basic COCOMO formulae:**\n\n$$E = a \\times (\\text{KLOC})^{b} \\quad\\text{(effort in person-months)}$$\n\n$$T_{\\text{dev}} = c \\times (E)^{d} \\quad\\text{(development time in months)}$$\n\n**Given:** organic mode, $\\text{KLOC} = 30$, $a = 2.4$, $b = 1.05$, $c = 2.5$, $d = 0.38$.\n\n**Step 1 — Effort:**\n\n$$E = 2.4 \\times (30)^{1.05} = 2.4 \\times 35.56 \\approx 85.3 \\text{ person-months}$$\n\n**Step 2 — Development time:**\n\n$$T_{\\text{dev}} = 2.5 \\times (85.3)^{0.38} = 2.5 \\times 5.42 \\approx 13.5 \\text{ months}$$\n\n**Step 3 — Average staff size:**\n\n$$N = \\frac{E}{T_{\\text{dev}}} = \\frac{85.3}{13.5} \\approx 6.3 \\approx 7 \\text{ persons}$$\n\n**Result: Effort $\\approx 85.3$ PM, Development time $\\approx 13.5$ months, Average team size $\\approx 7$ persons.**",
+      "key_points": [
+        "$E = a(\\text{KLOC})^b = 2.4 \\times 30^{1.05} \\approx 85.3$ PM",
+        "$T_{\\text{dev}} = 2.5 \\times 85.3^{0.38} \\approx 13.5$ months",
+        "Average staff $= E/T_{\\text{dev}} \\approx 7$ persons"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "The **V-model** is an extension of the waterfall model in which, instead of moving linearly downwards, the process bends upward after coding to form a **V** shape. The left arm holds the *development/verification* phases and the right arm holds the matching *validation/testing* phases. Each development phase has a corresponding test phase planned **at the same time** as that phase is defined.\n\n**Phase mapping:**\n\n| Development phase (left arm) | Corresponding test phase (right arm) |\n|------------------------------|--------------------------------------|\n| Requirements analysis | Acceptance testing |\n| System / high-level design | System testing |\n| Architectural design | Integration testing |\n| Module / detailed design | Unit testing |\n| Coding | (vertex of the V) |\n\n**Key idea:** test plans are written *early*, in parallel with the corresponding design phase, so defects are caught sooner.\n\n**Advantages:** disciplined, easy to manage, testing emphasised throughout, defects found early.\n**Disadvantages:** rigid like waterfall, poor at handling changing requirements, no early prototypes.",
+      "key_points": [
+        "V-model maps each development phase to a test phase",
+        "Requirements↔Acceptance, System design↔System test, Architecture↔Integration, Module design↔Unit test",
+        "Test planning happens early, in parallel with design",
+        "Rigid and weak for changing requirements"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "**Black-box testing** validates functionality from the *outside* without knowledge of internal code; **white-box (structural) testing** examines the *internal* logic, paths and code structure.\n\n| Parameter | Black-box Testing | White-box Testing |\n|-----------|-------------------|-------------------|\n| Basis | Requirements / specifications | Internal code & logic |\n| Tester's knowledge | No code knowledge needed | Requires source-code knowledge |\n| Focus | *What* the system does (inputs → outputs) | *How* it does it (paths, branches) |\n| Sample technique | Equivalence partitioning, boundary value analysis | Statement / branch coverage, cyclomatic complexity |\n| Example | Test a login form with valid & invalid passwords | Design test cases to cover every branch of an `if-else` |\n| Done by | Usually testers / end-users | Usually developers |\n\n**Summary:** black-box checks external behaviour against requirements; white-box checks internal correctness and coverage of code.",
+      "key_points": [
+        "Black-box: tests behaviour from specs, no code knowledge",
+        "White-box: tests internal logic/paths, needs code access",
+        "Techniques: BVA/ECP (black-box) vs. branch coverage (white-box)"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Cohesion** is the degree to which the elements *within* a single module belong together and work toward one well-defined purpose. **Coupling** is the degree of interdependence *between* separate modules.\n\n**Why high cohesion is good:** a highly cohesive module does one thing well, so it is easier to understand, test, reuse and maintain. Functional cohesion is the ideal.\n\n**Why low coupling is good:** loosely coupled modules interact through minimal, well-defined interfaces (e.g., simple data parameters). A change in one module then has little ripple effect on others.\n\n**Justification of the statement:** together, high cohesion + low coupling give *module independence*. This yields:\n- **Easier maintenance** — changes stay local.\n- **Better reusability** — self-contained modules can be reused elsewhere.\n- **Higher reliability & testability** — modules can be developed and tested in isolation.\n- **Reduced complexity** — fewer cross-dependencies to reason about.\n\nHence a good modular design maximises cohesion and minimises coupling.",
+      "key_points": [
+        "Cohesion = intra-module unity; coupling = inter-module dependence",
+        "High cohesion + low coupling = module independence",
+        "Benefits: maintainability, reusability, testability, fewer ripple effects"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "**(a) Result Processing System — DFD**\n\n*Context (Level-0) diagram:* a single process **\"Result Processing System\"** with the surrounding external entities and data flows.\n\n- **External entities:** *Examiner/Teacher* (supplies marks), *Student* (receives report card), *Controller of Examinations* (receives consolidated result).\n- **Data flows:** Marks $\\rightarrow$ System; System $\\rightarrow$ Report Card (to Student); System $\\rightarrow$ Consolidated Result (to Controller).\n\n```\n[Examiner] --marks--> ( 0  Result Processing System ) --report card--> [Student]\n                                  |\n                          consolidated result\n                                  v\n                       [Controller of Examinations]\n```\n\n*Level-1 DFD:* the single bubble is exploded into sub-processes:\n\n1. **1.0 Validate & Store Marks** — checks marks, writes to data store **D1: Marks**.\n2. **2.0 Compute Result** — reads D1, applies grading rules, writes **D2: Results**.\n3. **3.0 Generate Report Card** — reads D2, produces each student's report card.\n4. **4.0 Generate Consolidated Result** — reads D2, compiles the consolidated statement for the Controller.\n\n```\n[Examiner]->1.0->|D1 Marks|->2.0->|D2 Results|->3.0->[Student]\n                                         |->4.0->[Controller]\n```\n\nThe Level-1 DFD must be **balanced** with the context diagram (same external inputs/outputs).\n\n**(b) Physical vs Logical DFD**\n\n| Logical DFD | Physical DFD |\n|-------------|--------------|\n| Shows *what* the system does, independent of implementation | Shows *how* the system is (or will be) implemented |\n| Business-oriented, technology-free | Implementation-oriented (files, programs, people) |\n| Example: process \"Compute Result\" | Example: \"`result_calc.exe` reads `marks.db`\" |\n\n**(c) Data dictionary**\n\nA **data dictionary** is an organized repository that defines all the data items (data flows, data stores, data elements) appearing in the DFD — their names, structure, type, and meaning. It removes ambiguity, ensures consistency across analysts, and supports maintenance.\n\n*Sample entry:*\n```\nMarks = student_id + subject_code + marks_obtained\nstudent_id  : integer, 8 digits, unique\nmarks_obtained : integer, range 0..100\n```",
+      "key_points": [
+        "Context diagram = one process + external entities (Examiner, Student, Controller)",
+        "Level-1 explodes into validate, compute, report-card, consolidated-result processes",
+        "Logical DFD = what; Physical DFD = how (implementation)",
+        "Data dictionary defines every data item to ensure consistency"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "**(a) Gantt chart**\n\nThe tasks are strictly sequential (A → B → C), so they cannot overlap.\n\n| Task | Duration | Weeks 1-3 | Weeks 4-5 | Weeks 6-9 |\n|------|----------|-----------|-----------|-----------|\n| A | 3 wks | ████ | | |\n| B | 2 wks | | ███ | |\n| C | 4 wks | | | █████ |\n\n- A: weeks 1–3, B: weeks 4–5, C: weeks 6–9.\n\n$$\\text{Total duration} = 3 + 2 + 4 = 9 \\text{ weeks}$$\n\n**(b) PERT vs CPM**\n\n| Parameter | PERT | CPM |\n|-----------|------|-----|\n| Full form | Program Evaluation & Review Technique | Critical Path Method |\n| Orientation | Event-oriented, probabilistic | Activity-oriented, deterministic |\n| Time estimate | Three estimates (optimistic, most likely, pessimistic) | Single, known estimate |\n| Best for | R&D / new projects with uncertainty | Routine projects with known durations |\n| Cost | Does not emphasise cost-time trade-off | Allows time-cost trade-off (crashing) |\n\n**(c) Risk management**\n\n**Risk management** is the systematic process of *identifying, analysing, prioritising and controlling* potential problems (risks) that could harm a software project, before they occur. The classic activities are **R-M-M-M**: Risk identification, Monitoring, Mitigation and Management.\n\n**Major categories of software risk:**\n- **Project risks** — schedule slips, budget overrun, staffing/resource problems.\n- **Technical risks** — design, implementation or technology problems; ambiguous requirements.\n- **Business risks** — building a product no one wants, losing management support, market changes.",
+      "key_points": [
+        "Sequential A→B→C gives total duration = 9 weeks",
+        "PERT = probabilistic/event-oriented; CPM = deterministic/activity-oriented with cost trade-off",
+        "Risk management = identify, analyse, prioritise, control risks (RMMM)",
+        "Risk categories: project, technical, business"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "**(a) Levels of testing**\n\n1. **Unit testing** — tests the smallest testable units (functions/modules) in isolation, usually by developers using *drivers* and *stubs*. Goal: verify each module's internal logic.\n2. **Integration testing** — tests the interfaces and interactions when modules are combined (top-down, bottom-up or sandwich). Goal: expose interface and data-passing defects.\n3. **System testing** — tests the complete, integrated system against the specified requirements (functional and non-functional: performance, security, etc.). Goal: validate end-to-end behaviour.\n4. **Acceptance testing** — performed by the customer/end-user (alpha then beta) to confirm the system meets business needs and is ready for delivery.\n\n**(b) Cyclomatic complexity**\n\nCount the predicate (decision) nodes:\n- `for (i < n)` — 1 predicate\n- `if (a[i] > 0)` — 1 predicate\n- `else if (a[i] < 0)` — 1 predicate\n\n$$P = 3 \\implies V(G) = P + 1 = 3 + 1 = 4$$\n\n**Result: $V(G) = 4$, so there are 4 linearly independent paths**, meaning at least 4 test cases are needed for full basis-path coverage.\n\n**(c) Debugging**\n\n**Debugging** is the process of *locating, diagnosing and correcting* the cause of a defect after testing has revealed a failure. Two common approaches:\n\n- **Brute-force method** — insert print statements / use memory dumps and run-time traces to observe program state; simple but tedious.\n- **Backtracking** — start at the point where the symptom appears and trace the source code *backwards* until the cause is found; effective for small programs.\n- *(Also: cause-elimination — form hypotheses about the cause and rule them out one by one.)*",
+      "key_points": [
+        "Four levels: unit → integration → system → acceptance",
+        "Unit uses stubs/drivers; integration tests interfaces; system tests whole product; acceptance by customer",
+        "$V(G) = P + 1 = 3 + 1 = 4$ → 4 independent paths",
+        "Debugging approaches: brute-force, backtracking, cause-elimination"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "**(a) Comparison of process models**\n\n| Criterion | Waterfall | Incremental | Spiral |\n|-----------|-----------|-------------|--------|\n| Risk handling | Poor — risks surface late | Moderate — reduced per increment | **Explicit** — risk analysis each cycle |\n| Requirement stability | Needs fully stable requirements | Core requirements known, rest can evolve | Handles evolving/unclear requirements |\n| Customer involvement | Mainly at start and end | After each increment | At the end of every spiral cycle |\n| Delivery | One final release | Working increments delivered progressively | Prototypes refined over cycles |\n| Best for | Small, well-understood projects | Projects needing early partial delivery | Large, high-risk, complex projects |\n\n**(b) Verification vs Validation**\n\n| Verification | Validation |\n|--------------|------------|\n| \"Are we building the product **right**?\" | \"Are we building the **right** product?\" |\n| Checks conformance to specifications | Checks satisfaction of user needs |\n| Static + dynamic, done during development | Mostly dynamic, done after a build |\n| *Examples:* reviews, walkthroughs, inspections of design/code | *Examples:* system testing, user acceptance testing |\n\n**(c) Exploratory style vs software engineering**\n\nIn the **exploratory (build-and-fix) style**, the programmer starts coding immediately with only an informal idea, then patches the program repeatedly. It works only for tiny programs and leads to poor structure, undocumented code and unmaintainable software as size grows.\n\nThe **software engineering approach** is *systematic and phased*: requirements analysis, design, coding, testing and maintenance, with documentation and reviews at each stage. It scales to large systems, produces reliable, maintainable products and controls cost and schedule — overcoming the limitations of the exploratory style.",
+      "key_points": [
+        "Spiral handles risk explicitly each cycle; waterfall handles it poorly",
+        "Verification = building right; Validation = building the right product",
+        "Verification: reviews/inspections; Validation: system/acceptance testing",
+        "Exploratory build-and-fix fails to scale; SE is systematic & phased"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "**(a) Reliability metrics**\n\n- **MTTF (Mean Time To Failure)** — average operating time *until* a failure occurs.\n- **MTTR (Mean Time To Repair)** — average time taken to *fix* the system after a failure.\n- **MTBF (Mean Time Between Failures)** — average time between two consecutive failures of a repairable system.\n\n**Relationship:**\n\n$$\\text{MTBF} = \\text{MTTF} + \\text{MTTR}$$\n\n**Availability:**\n\n$$A = \\frac{\\text{MTTF}}{\\text{MTTF} + \\text{MTTR}} = \\frac{\\text{MTTF}}{\\text{MTBF}}$$\n\n*Example:* a server runs **300 hours** on average before failing (MTTF = 300 h) and takes **10 hours** to repair (MTTR = 10 h). Then $\\text{MTBF} = 310$ h and availability $A = 300/310 \\approx 0.968$ (96.8%).\n\n**(b) CMM / CMMI maturity levels**\n\n1. **Initial** — ad-hoc, chaotic; success depends on individuals.\n2. **Managed (Repeatable)** — basic project management; processes can be repeated.\n3. **Defined** — processes documented and standardised across the organisation.\n4. **Quantitatively Managed** — processes measured and controlled using metrics.\n5. **Optimizing** — continuous process improvement via quantitative feedback and innovation.\n\n**(c) Short notes**\n\n- **ISO 9001:** an international standard for **quality management systems**. It specifies requirements for an organisation's processes (document control, reviews, corrective action) to consistently meet customer and regulatory requirements. It certifies the *process*, not the product.\n- **Six Sigma:** a data-driven quality methodology aiming to reduce defects to **3.4 per million opportunities**. It uses the **DMAIC** cycle (Define, Measure, Analyze, Improve, Control) to systematically remove the causes of defects and reduce process variation.",
+      "key_points": [
+        "MTBF = MTTF + MTTR; Availability = MTTF / MTBF",
+        "Example: MTTF 300 h, MTTR 10 h → 96.8% availability",
+        "CMM levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing",
+        "ISO 9001 = QMS standard; Six Sigma = DMAIC, 3.4 defects per million"
+      ]
+    }
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "subject_code": "IT403",
+  "title": "Sample Question Paper 1 - End Semester",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Which of the following is the central component of an operating system that manages system resources and acts as the bridge between hardware and application software?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "Shell"
+        },
+        {
+          "key": "b",
+          "text": "Kernel"
+        },
+        {
+          "key": "c",
+          "text": "Compiler"
+        },
+        {
+          "key": "d",
+          "text": "Device driver"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "A process is best defined as:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "A program stored on secondary storage"
+        },
+        {
+          "key": "b",
+          "text": "A program in execution"
+        },
+        {
+          "key": "c",
+          "text": "A program residing in cache memory"
+        },
+        {
+          "key": "d",
+          "text": "A set of instructions stored in ROM"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Which CPU-scheduling policy can lead to indefinite blocking (starvation) of low-priority processes?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "First-Come First-Served (FCFS)"
+        },
+        {
+          "key": "b",
+          "text": "Round Robin"
+        },
+        {
+          "key": "c",
+          "text": "Priority scheduling"
+        },
+        {
+          "key": "d",
+          "text": "Multilevel queue with aging"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "In Dijkstra's semaphore notation, the wait() operation is also historically denoted by:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "V"
+        },
+        {
+          "key": "b",
+          "text": "P"
+        },
+        {
+          "key": "c",
+          "text": "signal"
+        },
+        {
+          "key": "d",
+          "text": "release"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Run-time mapping from a logical (virtual) address to a physical address is carried out by the:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "CPU instruction decoder"
+        },
+        {
+          "key": "b",
+          "text": "Memory Management Unit (MMU)"
+        },
+        {
+          "key": "c",
+          "text": "Program counter"
+        },
+        {
+          "key": "d",
+          "text": "Compiler"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Belady's anomaly — where increasing the number of frames can increase the number of page faults — is observed in which page-replacement algorithm?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "LRU"
+        },
+        {
+          "key": "b",
+          "text": "Optimal (OPT)"
+        },
+        {
+          "key": "c",
+          "text": "FIFO"
+        },
+        {
+          "key": "d",
+          "text": "Least Frequently Used"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The Banker's algorithm is a technique used for:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Deadlock detection"
+        },
+        {
+          "key": "b",
+          "text": "Deadlock prevention"
+        },
+        {
+          "key": "c",
+          "text": "Deadlock avoidance"
+        },
+        {
+          "key": "d",
+          "text": "Deadlock recovery"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "In SSTF (Shortest Seek Time First) disk scheduling, the request selected for service next is the one that is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "The earliest to arrive in the queue"
+        },
+        {
+          "key": "b",
+          "text": "Closest to the current head position"
+        },
+        {
+          "key": "c",
+          "text": "At the highest cylinder number"
+        },
+        {
+          "key": "d",
+          "text": "At the end of the disk"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "In the many-to-one multithreading model:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Each user thread maps to exactly one kernel thread"
+        },
+        {
+          "key": "b",
+          "text": "Many user-level threads are mapped to a single kernel thread"
+        },
+        {
+          "key": "c",
+          "text": "Many user threads are mapped to many kernel threads"
+        },
+        {
+          "key": "d",
+          "text": "A single user thread is mapped to many kernel threads"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "The Translation Lookaside Buffer (TLB) is used to:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Increase the amount of physical memory"
+        },
+        {
+          "key": "b",
+          "text": "Speed up logical-to-physical address translation by caching recent page-table entries"
+        },
+        {
+          "key": "c",
+          "text": "Store the complete page table of every process"
+        },
+        {
+          "key": "d",
+          "text": "Replace the Memory Management Unit"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "Which free-space management technique represents the status of each disk block using a single bit (1 = free, 0 = allocated)?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Linked list"
+        },
+        {
+          "key": "b",
+          "text": "Grouping"
+        },
+        {
+          "key": "c",
+          "text": "Bit vector (bitmap)"
+        },
+        {
+          "key": "d",
+          "text": "Counting"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which of the following is NOT a function of an operating system?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Process management"
+        },
+        {
+          "key": "b",
+          "text": "Memory management"
+        },
+        {
+          "key": "c",
+          "text": "Compiling high-level source code into machine code"
+        },
+        {
+          "key": "d",
+          "text": "File management"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Consider the following set of processes. Calculate the average waiting time and average turnaround time using **First-Come First-Served (FCFS)** scheduling.\n\n| Process | Arrival Time | Burst Time |\n|---------|-------------|-----------|\n| P1 | 0 | 4 |\n| P2 | 1 | 3 |\n| P3 | 2 | 5 |\n| P4 | 3 | 2 |",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Compare paging and segmentation as memory-management schemes.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "State and briefly explain the four necessary conditions for a deadlock to occur.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "A disk has the following I/O request queue (cylinder numbers):\n\n$$82,\\ 170,\\ 43,\\ 140,\\ 24,\\ 16,\\ 190$$\n\nThe disk head is initially at cylinder **50**. Using the **SSTF (Shortest Seek Time First)** algorithm, compute the total head movement (in cylinders).",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "What is a Process Control Block (PCB)? List and explain the main pieces of information it stores.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Define the major **CPU-scheduling criteria** used to evaluate a scheduling algorithm. [5]\n\n(b) Consider the following processes. Compute the average waiting time and average turnaround time using **(i) non-preemptive Shortest Job First (SJF)** and **(ii) Round Robin (time quantum = 2)**. [10]\n\n| Process | Arrival Time | Burst Time |\n|---------|-------------|-----------|\n| P1 | 0 | 5 |\n| P2 | 1 | 3 |\n| P3 | 2 | 8 |\n| P4 | 3 | 6 |",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) What is **demand paging**? Explain how a **page fault** is handled, with reference to the steps the OS performs. [6]\n\n(b) For the reference string\n\n$$7,\\ 0,\\ 1,\\ 2,\\ 0,\\ 3,\\ 0,\\ 4,\\ 2,\\ 3,\\ 0,\\ 3,\\ 2$$\n\nand **3 frames**, find the number of page faults using **(i) FIFO** and **(ii) LRU** page replacement. Compare the two. [9]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Define **safe state** and **safe sequence**. [3]\n\n(b) Consider the following snapshot of a system with resources A = 9, B = 6, C = 8 (total instances). Compute the **Need** matrix and determine whether the system is in a **safe state**; if so, give a safe sequence. [8]\n\n| Process | Alloc (A B C) | Max (A B C) |\n|---------|---------------|-------------|\n| P0 | 1 0 2 | 3 2 2 |\n| P1 | 2 1 1 | 3 2 2 |\n| P2 | 1 2 1 | 4 3 3 |\n| P3 | 0 1 2 | 2 2 4 |\n| P4 | 2 0 0 | 5 2 2 |\n\n(c) If process **P1** now requests **(1, 1, 0)**, can the request be granted immediately? Justify using the Banker's algorithm. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Draw and explain the **process state-transition diagram**, describing each state and the transitions between them. [7]\n\n(b) Differentiate between a **process** and a **thread**. [4]\n\n(c) Briefly explain **batch**, **time-sharing**, and **real-time** operating systems. [4]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) State the **critical-section problem** and the **three requirements** any valid solution must satisfy. [5]\n\n(b) Explain **semaphores** and the **wait()** and **signal()** operations. Show how a counting semaphore is used to solve the **producer-consumer (bounded-buffer)** problem. [10]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "The **kernel** is the core of an operating system. It runs in privileged (kernel) mode, manages CPU scheduling, memory, devices and system calls, and mediates every access to hardware.\n\n- **(a) Shell** is only a command interpreter — a user interface layer that sits *above* the kernel.\n- **(c) Compiler** is application software that translates source code; it is not part of the OS core.\n- **(d) Device driver** controls a *specific* device; it runs under the kernel rather than being the OS core itself.",
+      "key_points": [
+        "The **kernel** is the core of the OS, running in privileged mode",
+        "Shell, compiler and drivers all sit above or under the kernel",
+        "The kernel mediates all hardware access via system calls"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "A **process is a program in execution** — an active entity with a program counter, registers, stack, data section and an associated Process Control Block (PCB).\n\n- **(a)** A program on disk is a *passive* entity, not a process.\n- **(c)** and **(d)** describe storage locations, not the active execution state that defines a process.",
+      "key_points": [
+        "A process is an **active** program in execution",
+        "A program on disk is a **passive** entity",
+        "Each process has a PC, registers, stack and a PCB"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "c",
+      "solution": "In **priority scheduling**, the CPU is always given to the highest-priority ready process. If high-priority processes keep arriving, a low-priority process may *never* execute — this is **starvation (indefinite blocking)**.\n\n- **(a) FCFS** serves strictly by arrival order, so no process is starved.\n- **(b) Round Robin** gives every process a time quantum in turn, preventing starvation.\n- **(d)** *Aging* gradually raises the priority of waiting processes, which specifically *cures* starvation.\n\nThe standard remedy for starvation in priority scheduling is **aging**.",
+      "key_points": [
+        "**Priority scheduling** can starve low-priority processes",
+        "**Aging** (increasing priority with waiting time) prevents starvation",
+        "FCFS and Round Robin do not cause starvation"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "b",
+      "solution": "Dijkstra used the Dutch terms *proberen* (to test) and *verhogen* (to increment):\n\n- **wait()** $\\equiv$ **P** $\\equiv$ down — decrements the semaphore; blocks if the value becomes negative.\n- **signal()** $\\equiv$ **V** $\\equiv$ up — increments the semaphore; may wake a blocked process.\n\nSo **P** corresponds to wait(). Options (a) *V* and (c) *signal* both denote the increment operation, and (d) *release* is not Dijkstra's notation.",
+      "key_points": [
+        "**wait() = P = down** (decrement)",
+        "**signal() = V = up** (increment)",
+        "Named from Dutch *proberen* and *verhogen*"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "The **Memory Management Unit (MMU)** is the hardware that translates every logical address generated by the CPU into a physical address *at run time* (e.g. by adding a relocation/base register or by walking the page table).\n\n- **(a)** and **(c)** are CPU components that generate logical addresses, not translate them.\n- **(d)** The *compiler* and *loader* handle compile-time and load-time binding, but **run-time** binding is done by the MMU.",
+      "key_points": [
+        "The **MMU** performs run-time logical-to-physical translation",
+        "The CPU generates logical addresses; the MMU maps them",
+        "Compile/load-time binding is done by compiler/loader, not at run time"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "**Belady's anomaly** is exhibited by **FIFO** page replacement: for certain reference strings, allocating *more* frames produces *more* page faults.\n\n- **(a) LRU** and **(b) Optimal** are *stack algorithms* — the set of pages with $n$ frames is always a subset of the set with $n+1$ frames, so they can never suffer Belady's anomaly.\n- FIFO is not a stack algorithm, which is exactly why the anomaly can appear.",
+      "key_points": [
+        "**FIFO** can show Belady's anomaly",
+        "Stack algorithms (LRU, Optimal) are immune to it",
+        "More frames should normally reduce — not increase — faults"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "The **Banker's algorithm** (Dijkstra) is a **deadlock-avoidance** scheme. Before granting a resource request it checks, using *Max*, *Allocation* and *Available*, whether the resulting state is **safe** (a safe sequence exists). The request is granted only if the state remains safe.\n\n- **(a) Detection** allows deadlock to occur and then finds it.\n- **(b) Prevention** structurally negates one of the four necessary conditions.\n- **(d) Recovery** acts *after* a deadlock has already happened.",
+      "key_points": [
+        "Banker's algorithm = **deadlock avoidance**",
+        "It grants a request only if the resulting state is **safe**",
+        "Uses Max, Allocation and Available to find a safe sequence"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "**SSTF** always serves the request whose cylinder is **closest to the current head position**, minimising seek time at each step.\n\n- **(a)** describes *FCFS*.\n- **(c)** / **(d)** describe one-directional sweeps used in *SCAN/C-SCAN*-type policies.\n\nSSTF improves average seek time over FCFS but can cause **starvation** of requests far from the head.",
+      "key_points": [
+        "SSTF picks the request **nearest the current head**",
+        "FCFS serves by arrival order instead",
+        "SSTF can **starve** far-away requests"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "The **many-to-one** model maps **many user threads onto a single kernel thread**. Thread management is done in user space, so it is efficient, **but** a single blocking system call blocks the *entire* process, and threads cannot run in parallel on multiple cores.\n\n- **(a)** is the **one-to-one** model.\n- **(c)** is the **many-to-many** model.\n- **(d)** is not a standard model.",
+      "key_points": [
+        "Many-to-one: many user threads -> one kernel thread",
+        "One blocking call blocks the whole process",
+        "No true parallelism on multiprocessors"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "The **TLB** is a small, fast, fully-associative cache that holds **recently used page-table entries**. On a TLB *hit*, the frame number is obtained without a memory access to the page table, greatly reducing effective access time.\n\n- **(a)** The TLB does not add to physical memory.\n- **(c)** It holds only a *few* recent entries, not the whole table.\n- **(d)** It *assists* the MMU; it does not replace it.",
+      "key_points": [
+        "TLB caches recent page-table entries",
+        "A TLB hit avoids an extra page-table memory access",
+        "It reduces the effective memory-access time"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "A **bit vector (bitmap)** uses one bit per disk block: typically **1 = free** and **0 = allocated**. It is simple and makes finding the first free block (or $n$ contiguous free blocks) easy, but the bitmap itself must be kept in memory for efficiency.\n\n- **(b) Grouping** and **(d) Counting** are optimisations built on top of the free-list idea.\n- **(a) Linked list** chains free blocks together but does not use a per-block bit.",
+      "key_points": [
+        "**Bit vector / bitmap**: one bit per block (1 = free)",
+        "Simple and good for finding contiguous free blocks",
+        "Linked list, grouping and counting are list-based methods"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "c",
+      "solution": "**Compiling source code is the job of a compiler**, which is application/system software that runs *on top of* the OS — it is not an OS function.\n\nThe operating system's core responsibilities include **process management** (a), **memory management** (b) and **file management** (d), along with device/I-O management, protection and security.",
+      "key_points": [
+        "Compilation is done by a **compiler**, not the OS",
+        "OS functions: process, memory, file, device, protection management",
+        "The OS provides services that applications (like compilers) use"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "**FCFS** schedules processes strictly in order of arrival: P1 -> P2 -> P3 -> P4.\n\n**Gantt chart:**\n\n`| P1 (0-4) | P2 (4-7) | P3 (7-12) | P4 (12-14) |`\n\nUsing $\\text{TAT} = \\text{CT} - \\text{AT}$ and $\\text{WT} = \\text{TAT} - \\text{BT}$:\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 4 | 4  | 4  | 0 |\n| P2 | 1 | 3 | 7  | 6  | 3 |\n| P3 | 2 | 5 | 12 | 10 | 5 |\n| P4 | 3 | 2 | 14 | 11 | 9 |\n\n**Average turnaround time:**\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{4 + 6 + 10 + 11}{4} = \\frac{31}{4} = 7.75 \\text{ units}$$\n\n**Average waiting time:**\n\n$$\\text{WT}_{\\text{avg}} = \\frac{0 + 3 + 5 + 9}{4} = \\frac{17}{4} = 4.25 \\text{ units}$$\n\n**Result: Average WT = $4.25$ units, Average TAT = $7.75$ units.**",
+      "key_points": [
+        "FCFS order: P1, P2, P3, P4",
+        "$\\text{TAT} = \\text{CT} - \\text{AT}$, $\\text{WT} = \\text{TAT} - \\text{BT}$",
+        "Average WT $= 4.25$ units, Average TAT $= 7.75$ units",
+        "FCFS suffers from the convoy effect when a long job arrives first"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Both **paging** and **segmentation** are non-contiguous memory-allocation schemes, but they divide memory differently.\n\n| Parameter | Paging | Segmentation |\n|-----------|--------|--------------|\n| Division basis | Fixed-size **pages** (physical view) | Variable-size **segments** (logical view) |\n| Block size | Equal, fixed | Unequal, depends on the logical unit |\n| User visibility | Invisible to the programmer | Visible (code, stack, data segments) |\n| Address | (page number, offset) | (segment number, offset) |\n| Mapping table | Page table | Segment table (base + limit) |\n| Fragmentation | **Internal** fragmentation | **External** fragmentation |\n| Protection | Per page | Naturally per logical segment |\n\n**Key idea:** Paging eliminates external fragmentation but can waste space inside the last page (internal fragmentation). Segmentation matches the program's logical structure but reintroduces external fragmentation. Modern systems often combine both as **segmented paging**.",
+      "key_points": [
+        "Paging = fixed-size pages; segmentation = variable-size logical segments",
+        "Paging causes **internal** fragmentation; segmentation causes **external**",
+        "Paging is invisible to the user; segments are user-visible logical units",
+        "Both use a mapping table (page table vs segment table)"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "A deadlock can arise **only if all four** of the following conditions (Coffman conditions) hold *simultaneously*:\n\n1. **Mutual exclusion** — at least one resource is held in a non-sharable mode; only one process can use it at a time.\n2. **Hold and wait** — a process holding at least one resource is waiting to acquire additional resources currently held by other processes.\n3. **No preemption** — a resource cannot be forcibly taken away; it is released only voluntarily by the holding process.\n4. **Circular wait** — a set of processes $\\{P_0, P_1, \\dots, P_n\\}$ exists such that $P_0$ waits for a resource held by $P_1$, $P_1$ for one held by $P_2$, ..., and $P_n$ for one held by $P_0$, forming a cycle.\n\n**Note:** These conditions are *necessary*. Breaking **any one** of them (the basis of deadlock prevention) guarantees that deadlock cannot occur.",
+      "key_points": [
+        "Four conditions: mutual exclusion, hold-and-wait, no preemption, circular wait",
+        "**All four** must hold at once for deadlock",
+        "Breaking any one condition prevents deadlock"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "**SSTF** always moves to the *nearest* pending request. Starting at head position **50**:\n\n| Step | Head at | Nearest request | Distance moved |\n|------|---------|-----------------|----------------|\n| 1 | 50  | 43  | 7  |\n| 2 | 43  | 24  | 19 |\n| 3 | 24  | 16  | 8  |\n| 4 | 16  | 82  | 66 |\n| 5 | 82  | 140 | 58 |\n| 6 | 140 | 170 | 30 |\n| 7 | 170 | 190 | 20 |\n\n**Total head movement:**\n\n$$7 + 19 + 8 + 66 + 58 + 30 + 20 = 208 \\text{ cylinders}$$\n\n**Result: Total head movement = $208$ cylinders.**\n\nNote how SSTF first cleans up the nearby lower cylinders (43, 24, 16) before jumping up to service 82 and the higher requests.",
+      "key_points": [
+        "SSTF repeatedly serves the request nearest the current head",
+        "Service order: 43, 24, 16, 82, 140, 170, 190",
+        "Total head movement $= 208$ cylinders",
+        "SSTF reduces seek time vs FCFS but may starve far requests"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "A **Process Control Block (PCB)** is the data structure the operating system maintains for **every** process. It is the kernel's representation of a process and stores all information needed to manage and resume that process.\n\n**Key fields of a PCB:**\n\n- **Process state** — new, ready, running, waiting or terminated.\n- **Process ID (PID)** — unique identifier of the process.\n- **Program counter** — address of the next instruction to execute.\n- **CPU registers** — accumulators, index registers, stack pointers, general-purpose registers (saved on a context switch).\n- **CPU-scheduling information** — priority, pointers to scheduling queues.\n- **Memory-management information** — base/limit registers, page tables or segment tables.\n- **Accounting information** — CPU time used, time limits, process numbers.\n- **I/O status information** — list of open files and allocated I/O devices.\n\n**Role:** During a **context switch**, the OS saves the running process's state into its PCB and loads the next process's state from *its* PCB — this is what makes multiprogramming possible.",
+      "key_points": [
+        "The PCB is the OS data structure that represents a process",
+        "Stores state, PID, program counter, registers, scheduling and memory info",
+        "Used to save/restore process state during a **context switch**",
+        "Also holds I/O status and accounting information"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) CPU-Scheduling Criteria\n\n- **CPU utilisation** — fraction of time the CPU is kept busy; we want it as high as possible.\n- **Throughput** — number of processes completed per unit time.\n- **Turnaround time (TAT)** — total time from submission to completion: $\\text{TAT} = \\text{CT} - \\text{AT}$.\n- **Waiting time (WT)** — total time a process spends in the ready queue: $\\text{WT} = \\text{TAT} - \\text{BT}$.\n- **Response time** — time from submission until the *first* response is produced (important for interactive systems).\n\nA good scheduler **maximises** CPU utilisation and throughput while **minimising** turnaround, waiting and response times.\n\n#### (b)(i) Non-preemptive SJF\n\nAt each decision point the shortest available job is chosen and runs to completion.\n\n- $t=0$: only P1 is present -> run P1 (0-5).\n- $t=5$: P2(3), P3(8), P4(6) available -> shortest P2 (5-8).\n- $t=8$: P3(8), P4(6) -> shortest P4 (8-14).\n- $t=14$: P3 runs (14-22).\n\n`| P1 (0-5) | P2 (5-8) | P4 (8-14) | P3 (14-22) |`\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 5 | 5  | 5  | 0  |\n| P2 | 1 | 3 | 8  | 7  | 4  |\n| P3 | 2 | 8 | 22 | 20 | 12 |\n| P4 | 3 | 6 | 14 | 11 | 5  |\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{5+7+20+11}{4} = \\frac{43}{4} = 10.75 \\text{ units}$$\n\n$$\\text{WT}_{\\text{avg}} = \\frac{0+4+12+5}{4} = \\frac{21}{4} = 5.25 \\text{ units}$$\n\n#### (b)(ii) Round Robin (quantum = 2)\n\nSimulating the ready queue (newly arrived processes are enqueued before a preempted one):\n\n`P1 P2 P3 P1 P4 P2 P3 P1 P4 P3 P4 P3`\n\n`|P1 0-2|P2 2-4|P3 4-6|P1 6-8|P4 8-10|P2 10-11|P3 11-13|P1 13-14|P4 14-16|P3 16-18|P4 18-20|P3 20-22|`\n\nCompletion times: P1 = 14, P2 = 11, P3 = 22, P4 = 20.\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 5 | 14 | 14 | 9  |\n| P2 | 1 | 3 | 11 | 10 | 7  |\n| P3 | 2 | 8 | 22 | 20 | 12 |\n| P4 | 3 | 6 | 20 | 17 | 11 |\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{14+10+20+17}{4} = \\frac{61}{4} = 15.25 \\text{ units}$$\n\n$$\\text{WT}_{\\text{avg}} = \\frac{9+7+12+11}{4} = \\frac{39}{4} = 9.75 \\text{ units}$$\n\n**Comparison:** SJF gives much lower average waiting time ($5.25$ vs $9.75$) because it is optimal for minimising average WT, but it requires knowledge of burst times and can starve long jobs. Round Robin is fair and responsive but incurs higher waiting time due to frequent context switches.",
+      "key_points": [
+        "Scheduling criteria: utilisation, throughput, turnaround, waiting, response",
+        "SJF: Avg WT $= 5.25$, Avg TAT $= 10.75$ units",
+        "Round Robin (q=2): Avg WT $= 9.75$, Avg TAT $= 15.25$ units",
+        "SJF is optimal for average WT; RR is fairer and more responsive"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Demand Paging\n\n**Demand paging** loads a page into memory **only when it is referenced**, not in advance. Pages are brought in lazily, so the system never wastes memory or I/O on pages a process does not actually use. A **valid-invalid bit** in each page-table entry indicates whether the page is currently in memory.\n\n**Page-fault handling steps:**\n\n1. The CPU references a page; the MMU finds the **invalid bit** set -> trap to the OS (a *page fault*).\n2. The OS checks an internal table to confirm the reference is **legal** (otherwise the process is terminated).\n3. A **free frame** is located (or a victim is chosen by page replacement if none is free).\n4. The required page is **read from disk** (backing store) into the frame.\n5. The **page table** is updated: frame number set, valid bit set.\n6. The faulting instruction is **restarted**, and the reference now succeeds.\n\nA high page-fault rate severely degrades performance, so the **effective access time** depends heavily on the fault probability.\n\n#### (b) Reference string with 3 frames\n\n**(i) FIFO** (evict the oldest-loaded page):\n\n| Ref | 7 | 0 | 1 | 2 | 0 | 3 | 0 | 4 | 2 | 3 | 0 | 3 | 2 |\n|-----|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Fault? | F | F | F | F | H | F | F | F | F | F | F | H | H |\n\nFaults occur on: 7, 0, 1, 2, 3, 0, 4, 2, 3, 0 -> **10 page faults**.\n\n**(ii) LRU** (evict the least-recently-used page):\n\n| Ref | 7 | 0 | 1 | 2 | 0 | 3 | 0 | 4 | 2 | 3 | 0 | 3 | 2 |\n|-----|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Fault? | F | F | F | F | H | F | H | F | F | F | F | H | H |\n\nFaults occur on: 7, 0, 1, 2, 3, 4, 2, 3, 0 -> **9 page faults**.\n\n#### Comparison\n\n| Algorithm | Page faults | Hit ratio |\n|-----------|-------------|-----------|\n| FIFO | 10 | $3/13 \\approx 0.23$ |\n| LRU  | 9  | $4/13 \\approx 0.31$ |\n\n**Result: FIFO = 10 faults, LRU = 9 faults.** LRU performs better here because it keeps the pages that are actually being reused (0 and 2), whereas FIFO blindly evicts the oldest page even if it is heavily used. LRU is a *stack algorithm* and is also immune to Belady's anomaly.",
+      "key_points": [
+        "Demand paging loads a page only on first reference (lazy loading)",
+        "Page-fault handling: trap -> validate -> find frame -> load from disk -> update table -> restart",
+        "FIFO = 10 page faults; LRU = 9 page faults",
+        "LRU outperforms FIFO and is immune to Belady's anomaly"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Definitions\n\n- **Safe state:** a state in which the system can allocate resources to each process (in *some* order) up to its maximum need and still avoid deadlock — i.e. at least one safe sequence exists.\n- **Safe sequence:** an ordering $\\langle P_0, P_1, \\dots, P_n \\rangle$ of all processes such that, for each $P_i$, its remaining need can be satisfied by the currently available resources **plus** the resources held by all processes that precede it in the sequence.\n\n#### (b) Need matrix and safety check\n\nFirst compute **Available** = Total − sum of Allocation.\n\nSum of allocation $= (6, 4, 6)$, so $\\text{Available} = (9{-}6,\\ 6{-}4,\\ 8{-}6) = (3, 2, 2)$.\n\n$\\text{Need} = \\text{Max} - \\text{Allocation}$:\n\n| Process | Need (A B C) |\n|---------|--------------|\n| P0 | 2 2 0 |\n| P1 | 1 1 1 |\n| P2 | 3 1 2 |\n| P3 | 2 1 2 |\n| P4 | 3 2 2 |\n\n**Safety algorithm**, starting with $\\text{Work} = (3, 2, 2)$:\n\n| Step | Process | Need $\\le$ Work? | New Work = Work + Alloc |\n|------|---------|------------------|--------------------------|\n| 1 | P0 | $(2,2,0)\\le(3,2,2)$ yes | $(4,2,4)$ |\n| 2 | P1 | $(1,1,1)\\le(4,2,4)$ yes | $(6,3,5)$ |\n| 3 | P2 | $(3,1,2)\\le(6,3,5)$ yes | $(7,5,6)$ |\n| 4 | P3 | $(2,1,2)\\le(7,5,6)$ yes | $(7,6,8)$ |\n| 5 | P4 | $(3,2,2)\\le(7,6,8)$ yes | $(9,6,8)$ |\n\nAll processes finish, so the system **is in a safe state**.\n\n**Safe sequence: $\\langle P0, P1, P2, P3, P4 \\rangle$.**\n\n#### (c) Request from P1 = (1, 1, 0)\n\n**Step 1 — Request $\\le$ Need(P1)?** $(1,1,0) \\le (1,1,1)$ — **yes**.\n\n**Step 2 — Request $\\le$ Available?** $(1,1,0) \\le (3,2,2)$ — **yes**.\n\n**Step 3 — Pretend to allocate:**\n\n$$\\text{Available} = (3,2,2) - (1,1,0) = (2,1,2)$$\n$$\\text{Alloc}(P1) = (3,2,1), \\quad \\text{Need}(P1) = (0,0,1)$$\n\n**Run the safety check** with $\\text{Work} = (2,1,2)$:\n\n- P1: $(0,0,1)\\le(2,1,2)$ -> Work $=(5,3,3)$\n- P0: $(2,2,0)\\le(5,3,3)$ -> Work $=(6,3,5)$\n- P2: $(3,1,2)\\le(6,3,5)$ -> Work $=(7,5,6)$\n- P3: $(2,1,2)\\le(7,5,6)$ -> Work $=(7,6,8)$\n- P4: $(3,2,2)\\le(7,6,8)$ -> Work $=(9,6,8)$\n\nA safe sequence $\\langle P1, P0, P2, P3, P4 \\rangle$ exists, so the resulting state is safe.\n\n**Result: The request can be granted immediately.**",
+      "key_points": [
+        "Safe state = a safe sequence exists; safe sequence orders processes so each can finish",
+        "Available $=(3,2,2)$; system is **safe** with sequence $\\langle P0,P1,P2,P3,P4\\rangle$",
+        "P1's request $(1,1,0)$ passes both Need and Available checks",
+        "Resulting state is safe -> **request granted immediately**"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Process State-Transition Diagram\n\nA process moves through five principal states:\n\n- **New** — the process is being created.\n- **Ready** — the process is loaded in memory and waiting to be assigned to the CPU.\n- **Running** — instructions are being executed on the CPU.\n- **Waiting (Blocked)** — the process is waiting for an event (e.g. I/O completion).\n- **Terminated** — the process has finished execution.\n\n**Transitions:**\n\n`New --admit--> Ready --dispatch--> Running --exit--> Terminated`\n\n- **Running -> Ready** (*interrupt / time-out*): the scheduler preempts the process when its quantum expires.\n- **Running -> Waiting** (*I/O or event wait*): the process requests I/O or waits for an event.\n- **Waiting -> Ready** (*I/O completion*): the awaited event occurs; the process becomes ready again.\n\nOnly **one** process can be in the *Running* state per CPU at any instant. The OS uses the PCB to save and restore state across these transitions.\n\n#### (b) Process vs Thread\n\n| Parameter | Process | Thread |\n|-----------|---------|--------|\n| Definition | A program in execution | A lightweight unit of execution within a process |\n| Address space | Has its own separate address space | Shares the parent process's address space |\n| Creation cost | Heavy (more time/resources) | Light (fast to create and switch) |\n| Communication | Needs IPC (slower) | Shares memory directly (fast) |\n| Isolation | One crash does not affect other processes | A faulty thread can crash the whole process |\n\n#### (c) Types of Operating Systems\n\n- **Batch OS:** Jobs with similar needs are grouped into batches and executed without user interaction. There is no direct interaction between the user and the running job; throughput is high but turnaround can be long.\n- **Time-sharing (multitasking) OS:** The CPU is switched rapidly among multiple interactive users/processes via time slices, giving each the illusion of a dedicated machine. The goal is **minimum response time**.\n- **Real-time OS (RTOS):** Computation must complete within strict **time deadlines**. *Hard* real-time systems guarantee deadlines (e.g. flight control); *soft* real-time systems prioritise but do not guarantee them (e.g. multimedia streaming).",
+      "key_points": [
+        "Five process states: new, ready, running, waiting, terminated",
+        "Key transitions: admit, dispatch, interrupt, I/O wait, I/O completion, exit",
+        "Process = own address space; thread = lightweight, shares address space",
+        "OS types: batch (no interaction), time-sharing (response time), real-time (deadlines)"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) The Critical-Section Problem\n\nEach of $n$ cooperating processes has a segment of code, called its **critical section**, in which it accesses shared data. The **critical-section problem** is to design a protocol the processes can use to cooperate so that **no two processes execute in their critical sections at the same time**.\n\nAny valid solution must satisfy three requirements:\n\n1. **Mutual exclusion** — if a process is executing in its critical section, no other process may execute in its own critical section.\n2. **Progress** — if no process is in its critical section and some processes wish to enter, only those not in their remainder section participate in deciding which enters next, and this decision cannot be postponed indefinitely.\n3. **Bounded waiting** — there is a limit on the number of times other processes can enter their critical sections after a process has requested entry and before that request is granted (no starvation).\n\n#### (b) Semaphores\n\nA **semaphore** $S$ is an integer variable accessed only through two atomic operations:\n\n$$\\text{wait}(S):\\quad \\text{while } S \\le 0 \\text{ do nothing}; \\quad S \\leftarrow S - 1$$\n\n$$\\text{signal}(S):\\quad S \\leftarrow S + 1$$\n\n- A **binary semaphore** (mutex) takes values 0/1 and enforces mutual exclusion.\n- A **counting semaphore** can take any non-negative value and is used to control access to a resource with multiple instances.\n\n**Producer-Consumer (bounded buffer of size $n$):** three semaphores are used —\n\n- `mutex` = 1 (binary) — mutual exclusion on the buffer\n- `empty` = $n$ (counting) — number of empty slots\n- `full` = 0 (counting) — number of filled slots\n\n**Producer:**\n\n`wait(empty); wait(mutex); /* add item to buffer */ signal(mutex); signal(full);`\n\n**Consumer:**\n\n`wait(full); wait(mutex); /* remove item from buffer */ signal(mutex); signal(empty);`\n\n**How it works:** A producer first does `wait(empty)`, which blocks if the buffer is full; the consumer does `wait(full)`, which blocks if the buffer is empty. `mutex` guarantees that producer and consumer never manipulate the buffer simultaneously. The `empty`/`full` pair guarantees the buffer never overflows or underflows, achieving correct synchronisation.",
+      "key_points": [
+        "Critical section = code accessing shared data; only one process inside at a time",
+        "Three requirements: mutual exclusion, progress, bounded waiting",
+        "Semaphore: atomic wait() (P, decrement) and signal() (V, increment)",
+        "Producer-consumer uses mutex (=1), empty (=n) and full (=0) semaphores"
+      ]
+    }
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "subject_code": "HU401",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Marginal cost is defined as the:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "Total cost of production"
+        },
+        {
+          "key": "b",
+          "text": "Change in total cost due to a one-unit change in output"
+        },
+        {
+          "key": "c",
+          "text": "Average cost per unit"
+        },
+        {
+          "key": "d",
+          "text": "Selling price of the product"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "A production function shows the relationship between:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Cost and revenue"
+        },
+        {
+          "key": "b",
+          "text": "Inputs and output"
+        },
+        {
+          "key": "c",
+          "text": "Demand and supply"
+        },
+        {
+          "key": "d",
+          "text": "Price and profit"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Opportunity cost refers to the:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Money cost of production"
+        },
+        {
+          "key": "b",
+          "text": "Value of the next best alternative foregone"
+        },
+        {
+          "key": "c",
+          "text": "Fixed cost of a firm"
+        },
+        {
+          "key": "d",
+          "text": "Accounting cost recorded in books"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "National income is essentially the sum of:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Total taxes collected"
+        },
+        {
+          "key": "b",
+          "text": "Total factor incomes earned by residents"
+        },
+        {
+          "key": "c",
+          "text": "Total population of the country"
+        },
+        {
+          "key": "d",
+          "text": "Total exports"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Fiscal policy relates to:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Money supply and interest rates"
+        },
+        {
+          "key": "b",
+          "text": "Government expenditure and taxation"
+        },
+        {
+          "key": "c",
+          "text": "Banking regulation only"
+        },
+        {
+          "key": "d",
+          "text": "Foreign exchange reserves"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "A Balance Sheet shows the:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Income of the business only"
+        },
+        {
+          "key": "b",
+          "text": "Expenses of the business only"
+        },
+        {
+          "key": "c",
+          "text": "Financial position of the business at a point in time"
+        },
+        {
+          "key": "d",
+          "text": "Sales of the business only"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The time value of money signifies that:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Money has a different value depending on its time of receipt"
+        },
+        {
+          "key": "b",
+          "text": "Money never changes in value"
+        },
+        {
+          "key": "c",
+          "text": "Inflation has no effect on money"
+        },
+        {
+          "key": "d",
+          "text": "Investment decisions are independent of time"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "In a monopoly, entry of new firms into the industry is:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Completely free"
+        },
+        {
+          "key": "b",
+          "text": "Restricted or blocked"
+        },
+        {
+          "key": "c",
+          "text": "Subsidised by the government"
+        },
+        {
+          "key": "d",
+          "text": "Unlimited"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Cross elasticity of demand measures the responsiveness of demand for a good to a change in the:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Consumer's income"
+        },
+        {
+          "key": "b",
+          "text": "Price of a related good"
+        },
+        {
+          "key": "c",
+          "text": "Price of the same good"
+        },
+        {
+          "key": "d",
+          "text": "Supply of the good"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "The law of variable proportions operates in the:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Short run"
+        },
+        {
+          "key": "b",
+          "text": "Long run"
+        },
+        {
+          "key": "c",
+          "text": "Market period only"
+        },
+        {
+          "key": "d",
+          "text": "Very long run only"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "An indifference curve normally:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Slopes upward to the right"
+        },
+        {
+          "key": "b",
+          "text": "Slopes downward to the right"
+        },
+        {
+          "key": "c",
+          "text": "Is horizontal"
+        },
+        {
+          "key": "d",
+          "text": "Is vertical"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Marginal revenue is the:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Total revenue divided by total cost"
+        },
+        {
+          "key": "b",
+          "text": "Additional revenue from selling one more unit of output"
+        },
+        {
+          "key": "c",
+          "text": "Revenue earned from fixed assets"
+        },
+        {
+          "key": "d",
+          "text": "Cost saved by outsourcing production"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Explain the law of variable proportions and its three stages of production.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Discuss the major causes and effects of inflation.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L2"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain break-even analysis and its importance in business decision-making.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Differentiate between microeconomics and macroeconomics with suitable examples.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "If the price of a commodity rises from Rs. 10 to Rs. 20, the quantity supplied increases from 10 units to 20 units. Find the price elasticity of supply and state its nature.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Explain returns to scale and distinguish between increasing, constant and decreasing returns to scale. [8]\n(b) Explain the concept of an isoquant and discuss its main properties. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Discuss inflation and deflation — their causes, effects and measures of control. [10]\n(b) Distinguish between fiscal policy and monetary policy. [5]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L2"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain the oligopoly market structure and discuss the kinked demand curve model. [9]\n(b) Discuss the characteristics of oligopoly and explain why firms under oligopoly are interdependent. [6]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Explain the basic accounting principles and the accounting cycle. [8]\n(b) From the following balances, prepare a Trial Balance as on 31/03/2024: Capital Rs. 1,10,000; Drawings Rs. 10,000; Purchases Rs. 52,000; Return outward Rs. 2,000; Sales Rs. 81,000; Sales return Rs. 1,000; Wages Rs. 5,000; Opening stock Rs. 10,000; Salary Rs. 4,000; Sundry debtors Rs. 40,000; Sundry creditors Rs. 12,000; Furniture Rs. 50,000; Cash in hand Rs. 33,000. [7]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) The total revenue and total cost functions of a firm are $TR = 100Q - 2Q^{2}$ and $TC = 20Q + 50$. Find (i) Marginal Revenue, (ii) Marginal Cost, and (iii) the profit-maximising level of output. [10]\n(b) State the relationship between Average Revenue, Marginal Revenue and price elasticity of demand. [5]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L3"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "Marginal cost is the addition to total cost when output is increased by one unit:\n\n$$MC = \\frac{\\Delta TC}{\\Delta Q} = \\frac{d(TC)}{dQ}$$\n\n- **(b)** is correct. (a) is total cost, (c) is average cost, and (d) is price — none of these is the *change* in cost.",
+      "key_points": [
+        "$MC = \\dfrac{\\Delta TC}{\\Delta Q}$",
+        "MC is the extra cost of producing one more unit"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "A production function expresses the technical relationship between **physical inputs and output**:\n\n$$Q = f(L, K)$$\n\nwhere $L$ is labour and $K$ is capital.\n\n- **(b)** is correct; the other pairings (cost-revenue, demand-supply, price-profit) are not what a production function describes.",
+      "key_points": [
+        "$Q = f(L, K)$ relates inputs to output",
+        "It is a technical, not a monetary, relationship"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "Opportunity cost is the value of the **next best alternative foregone** when a choice is made. For example, the opportunity cost of using land for a factory is the rent it could have earned.\n\n- **(b)** is correct. It is an economic (not merely accounting) cost, so (a), (c) and (d) are incorrect.",
+      "key_points": [
+        "Opportunity cost = value of next best alternative given up",
+        "It is an economic cost central to decision-making"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "b",
+      "solution": "National income is the sum of **factor incomes** (rent, wages, interest and profit) earned by the normal residents of a country in a year.\n\n- **(b)** is correct. Taxes (a), population (c) and exports (d) are not the definition of national income.",
+      "key_points": [
+        "National income = sum of factor incomes of residents",
+        "Comprises rent + wages + interest + profit (+ mixed income)"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "Fiscal policy is the government's use of **public expenditure and taxation** to influence the economy.\n\n- **(b)** is correct.\n- Money supply and interest rates (a) are the domain of *monetary* policy operated by the central bank.",
+      "key_points": [
+        "Fiscal policy = government spending + taxation",
+        "Monetary policy (central bank) deals with money supply and interest rates"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "A Balance Sheet is a statement of **assets, liabilities and capital** that shows the **financial position** of a business at a particular point in time.\n\n- **(c)** is correct. Income and expenses appear in the Profit & Loss account, not the balance sheet (a, b, d).",
+      "key_points": [
+        "Balance sheet shows financial position on a given date",
+        "It follows: Assets = Liabilities + Capital"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "a",
+      "solution": "The time value of money is the principle that a rupee available **today is worth more** than the same rupee in the future, because it can be invested to earn interest. Hence money has a **different value depending on when it is received**.\n\n- **(a)** is correct.",
+      "key_points": [
+        "A rupee today > a rupee tomorrow (it can earn interest)",
+        "Basis of discounting: $PV = \\dfrac{FV}{(1+i)^{n}}$"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "A monopoly is a single-seller market protected by strong **barriers to entry** (legal, technological, or control over a key resource). Entry of rivals is therefore **restricted or blocked**, which lets the monopolist earn super-normal profit even in the long run.\n\n- **(b)** is correct.",
+      "key_points": [
+        "Monopoly has a single seller and blocked entry",
+        "Barriers allow long-run super-normal profit"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "Cross elasticity of demand measures the responsiveness of demand for good X to a change in the **price of a related good Y**:\n\n$$E_{xy} = \\frac{\\%\\Delta Q_x}{\\%\\Delta P_y}$$\n\nIt is **positive** for substitutes and **negative** for complements.\n\n- **(b)** is correct.",
+      "key_points": [
+        "$E_{xy} = \\dfrac{\\%\\Delta Q_x}{\\%\\Delta P_y}$",
+        "Positive for substitutes, negative for complements"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "a",
+      "solution": "The law of variable proportions applies in the **short run**, when at least one factor (e.g. capital) is fixed and only the variable factor (e.g. labour) is changed. It describes how marginal product first rises, then falls.\n\n- **(a)** is correct. In the long run all factors vary, which is the domain of returns to scale.",
+      "key_points": [
+        "Law of variable proportions is a short-run law (one factor fixed)",
+        "Long-run analysis uses returns to scale instead"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "An indifference curve slopes **downward to the right** because to keep total satisfaction constant, more of one good must be compensated by less of the other (a negative marginal rate of substitution). It is also convex to the origin.\n\n- **(b)** is correct.",
+      "key_points": [
+        "Indifference curve is downward-sloping (negative MRS)",
+        "It is convex to the origin (diminishing MRS)"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "Marginal revenue is the addition to total revenue from selling **one more unit** of output:\n\n$$MR = \\frac{\\Delta TR}{\\Delta Q} = \\frac{d(TR)}{dQ}$$\n\n- **(b)** is correct. Option (a) describes a ratio unrelated to MR; (c) and (d) are not revenue concepts.",
+      "key_points": [
+        "$MR = \\dfrac{\\Delta TR}{\\Delta Q}$",
+        "MR is the extra revenue from one additional unit sold"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### Law of Variable Proportions\n\nThe law states that as more units of a **variable factor** (e.g. labour) are combined with a **fixed factor** (e.g. land/capital) in the short run, the **marginal product** of the variable factor first **rises**, then **falls**, and may eventually become **negative**. It is also called the law of diminishing returns.\n\n**Assumptions:** the short run (at least one fixed factor), a constant state of technology, and homogeneous units of the variable factor.\n\n#### Three Stages of Production\n\n| Stage | Total Product (TP) | Marginal Product (MP) | Description |\n|---|---|---|---|\n| **I – Increasing returns** | Rises at an increasing rate | Rises, reaches maximum | Better utilisation of the fixed factor; MP > AP, AP rising |\n| **II – Diminishing returns** | Rises at a decreasing rate | Falls but stays positive | Fixed factor becomes scarce per worker; ends where MP = 0 |\n| **III – Negative returns** | Falls | Becomes negative | Too much variable factor crowds the fixed factor |\n\n**Operating stage:** A rational producer operates in **Stage II**, because in Stage I the fixed factor is under-utilised and in Stage III adding more of the variable factor actually **reduces** total output. Within Stage II, the exact point is chosen by comparing the input price with the value of marginal product.",
+      "key_points": [
+        "Variable factor added to a fixed factor: MP rises, then falls (diminishing returns)",
+        "Stage I: increasing returns; Stage II: diminishing returns; Stage III: negative returns",
+        "Rational producer operates in Stage II"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "#### Causes of Inflation\n\n**Demand-side causes (demand-pull):**\n- Increase in money supply and easy credit.\n- Rising government expenditure / deficit financing.\n- Higher disposable income and consumer spending.\n\n**Supply-side causes (cost-push):**\n- Rise in wages and raw-material/input costs.\n- Supply shocks (e.g. fuel price rise, crop failure).\n- Higher indirect taxes and hoarding/black-marketing.\n\n#### Effects of Inflation\n\n- **On distribution:** hurts fixed-income groups (pensioners, salaried) and creditors; benefits debtors and those with real assets.\n- **On production:** moderate inflation can encourage investment, but high inflation creates uncertainty and discourages it.\n- **On savings and exports:** discourages saving (money loses value) and makes exports less competitive.\n- **Social:** widens inequality and can cause unrest.\n\n#### Measures to Control Inflation\n\n| Type | Measures |\n|---|---|\n| **Monetary** | Raise repo rate, increase CRR/SLR, open-market sale of securities to reduce money supply |\n| **Fiscal** | Reduce government spending, raise taxes, run a surplus budget |\n| **Supply-side** | Increase output, improve distribution, import scarce goods, curb hoarding |\n\nA combination of monetary tightening and supply-side measures is usually most effective.",
+      "key_points": [
+        "Causes: demand-pull (excess demand, money supply) and cost-push (rising input costs)",
+        "Effects: hurts fixed-income groups and creditors, benefits debtors, creates uncertainty",
+        "Control: monetary (raise rates, CRR/SLR), fiscal (cut spending, raise taxes), supply-side measures"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Break-Even Analysis\n\nBreak-even analysis studies the relationship between costs, volume and profit to find the **break-even point (BEP)** — the level of output or sales at which **total revenue equals total cost**, so the firm makes neither profit nor loss.\n\n$$\\text{BEP (units)} = \\frac{\\text{Total Fixed Cost}}{\\text{Selling Price per unit} - \\text{Variable Cost per unit}} = \\frac{FC}{P - AVC}$$\n\nThe denominator $(P - AVC)$ is the **contribution per unit**. In value terms:\n\n$$\\text{BEP (Rs.)} = \\frac{FC}{\\text{P/V ratio}}, \\qquad \\text{P/V ratio} = \\frac{P - AVC}{P}$$\n\nBeyond the BEP every additional unit's contribution becomes **profit**; below it, the firm makes a loss.\n\n#### Importance in Decision-Making\n\n- **Profit planning** — shows the sales needed to reach a target profit.\n- **Pricing decisions** — reveals how price changes shift the BEP.\n- **Margin of safety** — the excess of actual sales over BEP measures the firm's cushion.\n- **Make-or-buy and shut-down decisions** — helps assess viability of products and operations.\n- **Cost control** — highlights the impact of changes in fixed and variable costs.\n\nA diagram plotting TR and TC against output shows the BEP at their intersection, with the profit area to the right and the loss area to the left.",
+      "key_points": [
+        "BEP is where $TR = TC$; $\\text{BEP} = \\dfrac{FC}{P - AVC}$",
+        "Contribution per unit = selling price − variable cost",
+        "Used for profit planning, pricing, margin of safety, and shut-down decisions"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "Microeconomics and macroeconomics are the two main branches of economics, differing in their **scope of study**.\n\n| Basis | Microeconomics | Macroeconomics |\n|---|---|---|\n| Scope | Individual units — a consumer, firm or single market | The economy as a whole (aggregates) |\n| Central problem | Price determination and resource allocation | Determination of income, output and employment |\n| Method | \"Slicing\" — studies parts | \"Lumping\" — studies the whole |\n| Key tools | Demand, supply, elasticity, cost | National income, AD–AS, inflation, growth |\n| Example | How the price of wheat is set; a firm's output decision | How a country's GDP, inflation or unemployment is determined |\n\n**Examples:**\n- *Micro:* analysing how a sugar factory decides its price and output, or how a consumer allocates income between goods.\n- *Macro:* analysing India's overall inflation rate, total national income, or aggregate employment.\n\nThe two are **complementary**: aggregate (macro) outcomes are built up from individual (micro) decisions, and individual choices are influenced by the macro environment.",
+      "key_points": [
+        "Micro studies individual units (consumer, firm, market); macro studies the whole economy",
+        "Micro: price & allocation; Macro: income, output, employment, inflation",
+        "Example — a firm's pricing (micro) vs. national GDP/inflation (macro)"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Given:** Price rises from $P_0 = \\textsf{Rs.}\\,10$ to $P_1 = \\textsf{Rs.}\\,20$; quantity supplied rises from $Q_0 = 10$ to $Q_1 = 20$ units.\n\n#### Step 1 — Formula for Elasticity of Supply\n\n$$E_s = \\frac{\\%\\ \\text{change in quantity supplied}}{\\%\\ \\text{change in price}} = \\frac{\\Delta Q}{\\Delta P}\\times\\frac{P_0}{Q_0}$$\n\n#### Step 2 — Substitute the Values\n\n$$\\Delta Q = 20 - 10 = 10, \\qquad \\Delta P = 20 - 10 = 10$$\n\n$$E_s = \\frac{10}{10}\\times\\frac{10}{10} = 1$$\n\n#### Step 3 — Interpretation\n\n$$E_s = 1$$\n\nThe elasticity of supply equals **one**, so supply is **unit elastic** — the percentage change in quantity supplied (100%) exactly equals the percentage change in price (100%).\n\n**Result: $E_s = 1$ (unit/unitary elastic supply).**",
+      "key_points": [
+        "$E_s = \\dfrac{\\Delta Q}{\\Delta P}\\times\\dfrac{P}{Q}$",
+        "$E_s = \\dfrac{10}{10}\\times\\dfrac{10}{10} = 1$",
+        "Supply is unit (unitary) elastic"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Returns to Scale\n\nReturns to scale describe how **output responds when all inputs are increased in the same proportion** in the **long run** (no fixed factor). If all inputs are scaled up by a factor $t$ and output changes by a factor $z$:\n\n| Type | Condition | Meaning |\n|---|---|---|\n| **Increasing returns to scale (IRS)** | $z > t$ | Output rises more than proportionately to inputs |\n| **Constant returns to scale (CRS)** | $z = t$ | Output rises exactly in proportion to inputs |\n| **Decreasing returns to scale (DRS)** | $z < t$ | Output rises less than proportionately to inputs |\n\n**Causes:**\n- *IRS* arises from indivisibilities, specialisation/division of labour and the economies of large scale (technical, managerial, financial).\n- *CRS* occurs when these economies are exhausted and the firm simply replicates its optimal plant.\n- *DRS* sets in due to managerial diseconomies, coordination difficulties and limits to entrepreneurship.\n\nA typical long-run path moves through IRS → CRS → DRS as the firm expands.\n\n#### (b) Isoquant and its Properties\n\nAn **isoquant** (iso = equal, quant = quantity) is a curve showing all the different **combinations of two inputs** (say labour $L$ and capital $K$) that yield the **same level of output**. It is the producer's counterpart of the consumer's indifference curve.\n\n**Main properties:**\n1. **Downward sloping (negative slope):** to keep output constant, using more of one input requires using less of the other.\n2. **Convex to the origin:** because of a **diminishing marginal rate of technical substitution (MRTS)** — as more labour is used, less capital can be given up per extra unit of labour. $MRTS_{LK} = \\dfrac{MP_L}{MP_K}$.\n3. **Higher isoquants mean higher output:** an isoquant farther from the origin represents a larger output level.\n4. **Two isoquants never intersect:** each represents a unique output, and intersection would imply two outputs from one input combination — a contradiction.\n5. **Isoquants do not touch either axis:** production usually needs some positive amount of both inputs.\n\nThe producer's equilibrium (least-cost input combination) occurs where an isoquant is **tangent to the isocost line**, i.e. $MRTS_{LK} = \\dfrac{w}{r}$ (ratio of input prices).",
+      "key_points": [
+        "Returns to scale (long run): IRS ($z>t$), CRS ($z=t$), DRS ($z<t$)",
+        "Path typically IRS → CRS → DRS as the firm expands",
+        "Isoquant = input combinations giving the same output; downward-sloping, convex, non-intersecting",
+        "Producer equilibrium: $MRTS_{LK} = \\dfrac{w}{r}$ (isoquant tangent to isocost)"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Inflation and Deflation\n\n**Inflation** is a sustained rise in the general price level; **deflation** is a sustained fall in the general price level. Both, in excess, harm the economy.\n\n**Causes of Inflation:**\n- *Demand-pull:* excess money supply, rising government spending, easy credit, higher consumer demand.\n- *Cost-push:* higher wages and input costs, supply shocks, higher indirect taxes.\n\n**Effects of Inflation:**\n- Erodes purchasing power; hurts fixed-income earners and creditors; benefits debtors.\n- Creates uncertainty, discourages saving, and reduces export competitiveness.\n\n**Measures to Control Inflation:**\n- *Monetary:* raise repo rate, increase CRR/SLR, open-market sale of securities.\n- *Fiscal:* cut public spending, raise taxes, surplus budgeting.\n- *Supply-side:* increase output, curb hoarding, ease imports.\n\n**Causes of Deflation:**\n- Fall in aggregate demand, tight money supply, over-production, falling wages and a downturn in the business cycle.\n\n**Effects of Deflation:**\n- Falling prices and profits, reduced investment and output, rising unemployment; the real burden of debt rises. A deflationary spiral can deepen a recession.\n\n**Measures to Control Deflation:**\n- *Monetary:* cut interest rates, reduce CRR/SLR, open-market purchase of securities (expand money supply).\n- *Fiscal:* increase public expenditure, cut taxes, deficit financing to boost demand.\n\n#### (b) Fiscal Policy vs. Monetary Policy\n\n| Basis | Fiscal Policy | Monetary Policy |\n|---|---|---|\n| Authority | Government (Ministry of Finance) | Central bank (RBI) |\n| Instruments | Public expenditure and taxation | Repo rate, CRR, SLR, open-market operations |\n| Objective | Influence aggregate demand, output and employment | Control money supply, credit and inflation |\n| To curb inflation | Cut spending, raise taxes | Raise rates, increase CRR/SLR |\n| To curb deflation/recession | Raise spending, cut taxes | Cut rates, reduce CRR/SLR |\n| Speed/flexibility | Slower (needs budget/legislation) | Faster and more flexible |\n\nBoth policies are used together to achieve **price stability, growth and full employment**.",
+      "key_points": [
+        "Inflation = sustained price rise; deflation = sustained price fall",
+        "Inflation control: monetary tightening + fiscal restraint + supply-side measures",
+        "Deflation control: monetary easing + expansionary fiscal policy",
+        "Fiscal policy = govt spending & taxes; monetary policy = central bank money/credit"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Oligopoly and the Kinked Demand Curve\n\n**Oligopoly** is a market structure dominated by a **few large firms**, each large enough that its decisions on price and output significantly affect rivals. Because of this **mutual interdependence**, each firm must anticipate rivals' reactions before acting. Examples: telecom, cement, automobiles, aviation.\n\n**Kinked Demand Curve Model (Sweezy):**\nThis model explains why prices in an oligopoly tend to be **rigid (sticky)**. It assumes an asymmetric reaction by rivals:\n\n- **If a firm raises its price**, rivals do **not** follow, so the firm loses many customers — demand is **highly elastic** for price increases (the upper segment is flat).\n- **If a firm lowers its price**, rivals **match** the cut to protect their share, so the firm gains few extra customers — demand is **inelastic** for price decreases (the lower segment is steep).\n\nThis produces a **kink** in the demand curve at the prevailing price $P^{*}$. The corresponding **marginal revenue curve has a vertical gap (discontinuity)** at the output below the kink. As a result, even if marginal cost changes within this gap, the profit-maximising price and output ($MR = MC$) **do not change** — explaining price rigidity in oligopoly.\n\n#### (b) Characteristics of Oligopoly and Interdependence\n\n**Characteristics:**\n1. **Few dominant firms** controlling the bulk of the market.\n2. **Mutual interdependence** in decision-making.\n3. **Barriers to entry** (capital, patents, scale economies).\n4. **Indeterminate demand curve** — a firm cannot know its demand without knowing rivals' reactions.\n5. **Price rigidity** and emphasis on **non-price competition** (advertising, branding, after-sales service).\n6. Possibility of **collusion** or cartels (e.g. price agreements).\n\n**Why firms are interdependent:** Since there are only a few sellers, any one firm's change in price, output, or product is **large enough to affect the others' sales and profits**. Rivals therefore react, and the first firm's outcome depends on those reactions. Each firm must consider rivals' likely responses, making decisions strategically interdependent — unlike perfect competition or monopoly, where rival reactions can be ignored.",
+      "key_points": [
+        "Oligopoly: few large interdependent firms, barriers to entry, non-price competition",
+        "Kinked demand: rivals match price cuts but not price rises → price rigidity",
+        "MR curve has a vertical gap, so price/output stay fixed despite MC changes within the gap",
+        "Interdependence arises because each firm is large enough to affect rivals"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Accounting Principles and the Accounting Cycle\n\n**Accounting principles** are the rules and conventions followed to record and report transactions consistently. The main ones include:\n\n- **Business entity concept** — the business is separate from its owner.\n- **Money measurement concept** — only transactions measurable in money are recorded.\n- **Going concern concept** — the business is assumed to continue indefinitely.\n- **Cost concept** — assets are recorded at their acquisition cost.\n- **Dual aspect concept** — every transaction has two effects: $\\text{Assets} = \\text{Liabilities} + \\text{Capital}$.\n- **Accrual concept** — revenues and expenses are recognised when they occur, not when cash is received/paid.\n- **Conservatism (prudence)** — anticipate no profit but provide for all possible losses.\n- **Consistency** and **matching** concepts.\n\n**The accounting cycle** is the sequence of steps in processing transactions:\n1. **Identify and record** transactions in the **journal** (book of original entry).\n2. **Post** entries to the **ledger** accounts.\n3. Prepare a **Trial Balance** to check arithmetical accuracy.\n4. Pass **adjusting entries** (outstanding/prepaid items, depreciation).\n5. Prepare **final accounts** — Trading and Profit & Loss account and the **Balance Sheet**.\n6. **Close** the books and carry balances forward to the next period.\n\n#### (b) Trial Balance as on 31/03/2024\n\nA trial balance lists ledger balances with **debit balances** (assets, expenses, drawings, losses) on one side and **credit balances** (liabilities, capital, incomes, gains) on the other.\n\n| Particulars | Debit (Rs.) | Credit (Rs.) |\n|---|---:|---:|\n| Capital | | 1,10,000 |\n| Drawings | 10,000 | |\n| Purchases | 52,000 | |\n| Return outward | | 2,000 |\n| Sales | | 81,000 |\n| Sales return | 1,000 | |\n| Wages | 5,000 | |\n| Opening stock | 10,000 | |\n| Salary | 4,000 | |\n| Sundry debtors | 40,000 | |\n| Sundry creditors | | 12,000 |\n| Furniture | 50,000 | |\n| Cash in hand | 33,000 | |\n| **Total** | **2,05,000** | **2,05,000** |\n\nBoth columns total **Rs. 2,05,000**, so the trial balance **agrees** (tallies), confirming arithmetical accuracy of the ledger postings.\n\n**Result: Trial Balance totals = Rs. 2,05,000 on each side (balanced).**",
+      "key_points": [
+        "Key concepts: business entity, going concern, cost, dual aspect, accrual, conservatism",
+        "Dual aspect: $\\text{Assets} = \\text{Liabilities} + \\text{Capital}$",
+        "Accounting cycle: journal → ledger → trial balance → adjustments → final accounts",
+        "Trial balance tallies at Rs. 2,05,000 on both debit and credit sides"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Marginal Revenue, Marginal Cost and Profit-Maximising Output\n\n**Given:** $TR = 100Q - 2Q^{2}$ and $TC = 20Q + 50$.\n\n**(i) Marginal Revenue** — differentiate TR with respect to $Q$:\n\n$$MR = \\frac{d(TR)}{dQ} = 100 - 4Q$$\n\n**(ii) Marginal Cost** — differentiate TC with respect to $Q$:\n\n$$MC = \\frac{d(TC)}{dQ} = 20$$\n\n**(iii) Profit-Maximising Output** — set $MR = MC$:\n\n$$100 - 4Q = 20$$\n$$4Q = 80 \\quad\\Rightarrow\\quad Q^{*} = 20$$\n\n*(Second-order check: the slope of MR ($-4$) is less than the slope of MC ($0$), so the profit is maximised, not minimised.)*\n\n**Verification of profit:**\n\n$$TR = 100(20) - 2(20)^{2} = 2000 - 800 = 1800$$\n$$TC = 20(20) + 50 = 450$$\n$$\\text{Profit} = TR - TC = 1800 - 450 = \\textsf{Rs.}\\,1350$$\n\n**Result: $MR = 100 - 4Q$, $MC = 20$, profit-maximising output $Q^{*} = 20$ units (maximum profit = Rs. 1350).**\n\n#### (b) Relationship between AR, MR and Elasticity of Demand\n\nFor a firm facing a downward-sloping demand curve, average revenue equals price ($AR = P$). The relationship between marginal revenue, average revenue and the price elasticity of demand $e$ is:\n\n$$MR = AR\\left(1 - \\frac{1}{e}\\right)$$\n\nwhere $e$ is the (absolute) price elasticity of demand. This gives three important cases:\n\n- If $e > 1$ (elastic): $MR > 0$ — total revenue rises as output increases.\n- If $e = 1$ (unit elastic): $MR = 0$ — total revenue is at its maximum.\n- If $e < 1$ (inelastic): $MR < 0$ — total revenue falls as output increases.\n\nThus a profit-maximising firm always operates on the **elastic** portion of its demand curve, where $MR$ is positive. Under perfect competition $e \\to \\infty$, so $MR = AR = P$.",
+      "key_points": [
+        "$MR = 100 - 4Q$, $MC = 20$",
+        "Profit max at $MR = MC \\Rightarrow Q^{*} = 20$ units (profit = Rs. 1350)",
+        "$MR = AR\\left(1 - \\dfrac{1}{e}\\right)$ links MR, AR and elasticity",
+        "Firms produce where demand is elastic ($e>1$, $MR>0$)"
+      ]
+    }
+  }
+}

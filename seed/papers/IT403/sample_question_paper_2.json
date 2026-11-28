@@ -1,0 +1,635 @@
+{
+  "subject_code": "IT403",
+  "title": "Sample Question Paper 2 - End Semester",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "The number of processes that complete their execution per unit time is known as:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "Throughput"
+        },
+        {
+          "key": "b",
+          "text": "Turnaround time"
+        },
+        {
+          "key": "c",
+          "text": "Response time"
+        },
+        {
+          "key": "d",
+          "text": "CPU utilisation"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "The operating-system kernel executes in:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "User mode"
+        },
+        {
+          "key": "b",
+          "text": "Kernel (supervisor / privileged) mode"
+        },
+        {
+          "key": "c",
+          "text": "Compatibility mode"
+        },
+        {
+          "key": "d",
+          "text": "Real mode only"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Round-Robin (RR) CPU scheduling is most suitable for:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Batch processing systems"
+        },
+        {
+          "key": "b",
+          "text": "Hard real-time systems"
+        },
+        {
+          "key": "c",
+          "text": "Time-sharing (interactive) systems"
+        },
+        {
+          "key": "d",
+          "text": "Single-job systems"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Mutual exclusion over a shared resource is most directly enforced using a:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Program counter"
+        },
+        {
+          "key": "b",
+          "text": "Mutex lock / binary semaphore"
+        },
+        {
+          "key": "c",
+          "text": "Page table"
+        },
+        {
+          "key": "d",
+          "text": "Device driver"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Internal fragmentation arises when:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Free memory is scattered as many small external holes"
+        },
+        {
+          "key": "b",
+          "text": "Allocated memory is slightly larger than requested, leaving unused space inside the allocated block"
+        },
+        {
+          "key": "c",
+          "text": "A process is swapped out to disk"
+        },
+        {
+          "key": "d",
+          "text": "The page table grows too large"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Which page-replacement algorithm yields the lowest possible page-fault rate but cannot be implemented in practice?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "FIFO"
+        },
+        {
+          "key": "b",
+          "text": "LRU"
+        },
+        {
+          "key": "c",
+          "text": "Optimal (OPT / MIN)"
+        },
+        {
+          "key": "d",
+          "text": "Second-chance (Clock)"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "In a resource-allocation graph (RAG) where every resource type has exactly one instance, the presence of a cycle indicates:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "A safe state"
+        },
+        {
+          "key": "b",
+          "text": "Deadlock"
+        },
+        {
+          "key": "c",
+          "text": "Starvation only"
+        },
+        {
+          "key": "d",
+          "text": "Nothing can be concluded"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "The disk-scheduling algorithm in which the head moves in one direction servicing all requests until it reaches the end of the disk, then reverses direction, is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "FCFS"
+        },
+        {
+          "key": "b",
+          "text": "SSTF"
+        },
+        {
+          "key": "c",
+          "text": "SCAN (elevator)"
+        },
+        {
+          "key": "d",
+          "text": "FCFS with priority"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "The time spent saving the state of one process and loading the state of another (a context switch) is considered:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Useful CPU work"
+        },
+        {
+          "key": "b",
+          "text": "Pure overhead"
+        },
+        {
+          "key": "c",
+          "text": "Throughput"
+        },
+        {
+          "key": "d",
+          "text": "Response time"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "A system uses 32-bit logical addresses and a page size of 4 KB. The number of bits used for the page offset is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "8"
+        },
+        {
+          "key": "b",
+          "text": "10"
+        },
+        {
+          "key": "c",
+          "text": "12"
+        },
+        {
+          "key": "d",
+          "text": "16"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "Which file-allocation method suffers from external fragmentation and may require periodic compaction?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Linked allocation"
+        },
+        {
+          "key": "b",
+          "text": "Indexed allocation"
+        },
+        {
+          "key": "c",
+          "text": "Contiguous allocation"
+        },
+        {
+          "key": "d",
+          "text": "File allocation table (FAT)"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "A system call provides:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "An interface between a user program and operating-system services"
+        },
+        {
+          "key": "b",
+          "text": "A hardware interrupt generated by a device"
+        },
+        {
+          "key": "c",
+          "text": "A compiler optimisation directive"
+        },
+        {
+          "key": "d",
+          "text": "A physical memory address"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Consider the following set of processes. Calculate the average waiting time and average turnaround time using **non-preemptive Shortest Job First (SJF)** scheduling.\n\n| Process | Arrival Time | Burst Time |\n|---------|-------------|-----------|\n| P1 | 0 | 6 |\n| P2 | 1 | 4 |\n| P3 | 2 | 2 |\n| P4 | 3 | 5 |",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Compare preemptive and non-preemptive scheduling.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain Belady's anomaly with a suitable example.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "A disk has the following I/O request queue (cylinder numbers):\n\n$$95,\\ 180,\\ 34,\\ 119,\\ 11,\\ 123,\\ 62,\\ 64$$\n\nThe head starts at cylinder **50** and is moving toward the higher-numbered cylinders. The disk has cylinders 0-199. Using the **SCAN** algorithm, compute the total head movement.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Explain inter-process communication (IPC). Compare the shared-memory and message-passing models.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Define **turnaround time**, **waiting time**, **response time**, and **throughput**. [4]\n\n(b) Consider the following processes. Compute the average waiting time and average turnaround time using **(i) FCFS** and **(ii) preemptive SJF (Shortest Remaining Time First)**. [11]\n\n| Process | Arrival Time | Burst Time |\n|---------|-------------|-----------|\n| P1 | 0 | 8 |\n| P2 | 1 | 4 |\n| P3 | 2 | 9 |\n| P4 | 3 | 5 |",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Explain **contiguous memory allocation** and compare the **first-fit, best-fit, and worst-fit** placement strategies. [6]\n\n(b) Given memory partitions (in order) of **150 K, 400 K, 250 K, 600 K, 350 K**, show how **first-fit, best-fit, and worst-fit** would place processes of size **320 K, 220 K, 180 K, 420 K** (in order). Which algorithm makes the most efficient use of memory? [9]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain the **Resource-Allocation Graph (RAG)** and how it is used to detect deadlock for single-instance and multiple-instance resource types. [8]\n\n(b) Explain the methods of **recovery from deadlock** — process termination and resource preemption. [7]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Explain the major **disk-scheduling algorithms**: FCFS, SSTF, SCAN, C-SCAN, LOOK, and C-LOOK. [9]\n\n(b) Explain the **free-space management** techniques used by a file system: bit vector, linked list, grouping, and counting. [6]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Explain the major **services provided by an operating system**. [8]\n\n(b) Differentiate between **multiprogramming**, **multitasking**, and **multiprocessing** systems. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L2"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "a",
+      "solution": "**Throughput** is defined as the number of processes completed per unit of time — a measure of how much work the system finishes.\n\n- **(b) Turnaround time** is the total time from submission to completion of *one* process.\n- **(c) Response time** is the time to first response in an interactive system.\n- **(d) CPU utilisation** is the percentage of time the CPU is busy.",
+      "key_points": [
+        "**Throughput** = processes completed per unit time",
+        "Turnaround = completion − arrival for one process",
+        "Response time matters for interactive systems"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "The kernel runs in **kernel mode** (also called *supervisor* or *privileged* mode), in which privileged instructions (I/O, interrupt handling, changing the MMU, etc.) are allowed. User applications run in **user mode**; a system call triggers a controlled switch to kernel mode.\n\nThis **dual-mode** operation protects the OS and hardware from buggy or malicious user programs.",
+      "key_points": [
+        "Kernel executes in **kernel/supervisor (privileged) mode**",
+        "User programs run in user mode",
+        "Dual-mode operation protects the system; mode switch via system call"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "c",
+      "solution": "**Round Robin** allocates a fixed time quantum to each process in turn, giving every process frequent, fair access to the CPU. This responsiveness is exactly what **time-sharing / interactive** systems need.\n\n- **(a)** Batch systems favour throughput-oriented policies (e.g. SJF).\n- **(b)** Hard real-time systems need deadline-driven scheduling, not simple time slicing.\n- **(d)** Round Robin's benefit only appears with multiple competing processes.",
+      "key_points": [
+        "Round Robin is designed for **time-sharing** systems",
+        "Fixed time quantum gives fair, responsive CPU sharing",
+        "Batch favours throughput policies; RTOS needs deadline-driven scheduling"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "b",
+      "solution": "A **mutex lock** (or equivalently a **binary semaphore**) provides mutual exclusion: a process must *acquire* the lock before entering its critical section and *release* it afterward, so only one process can be inside the critical section at a time.\n\n- **(a)**, **(c)** and **(d)** are unrelated to enforcing mutual exclusion over shared data.",
+      "key_points": [
+        "A **mutex / binary semaphore** enforces mutual exclusion",
+        "acquire() before, release() after the critical section",
+        "Guarantees only one process is in the critical section at a time"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "**Internal fragmentation** is the memory wasted **inside** an allocated region — it occurs when the allocated block (e.g. a fixed-size partition or the last page of a process) is larger than what the process actually needs.\n\n- **(a)** describes **external** fragmentation.\n- **(c)** and **(d)** are unrelated concepts (swapping and page-table size).\n\nPaging causes internal fragmentation (in the final page); contiguous variable allocation causes external fragmentation.",
+      "key_points": [
+        "Internal fragmentation = wasted space **inside** an allocated block",
+        "External fragmentation = scattered small free holes **between** blocks",
+        "Paging -> internal; contiguous variable allocation -> external"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "The **Optimal (OPT / MIN)** algorithm replaces the page that **will not be used for the longest time in the future**. It provably gives the minimum number of page faults — but it requires *future knowledge* of the reference string, so it cannot be implemented; it is used only as a benchmark.\n\n- **(a) FIFO** and **(b) LRU** and **(d) Second-chance** are all practical approximations that perform worse than Optimal.",
+      "key_points": [
+        "**Optimal** gives the minimum possible page faults",
+        "It needs future knowledge -> not implementable, used as a benchmark",
+        "LRU is the best practical approximation of Optimal"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "b",
+      "solution": "When **each resource type has a single instance**, a **cycle** in the resource-allocation graph is a **necessary and sufficient** condition for **deadlock**.\n\nIf resource types have *multiple* instances, a cycle is only a *necessary* (not sufficient) condition — so option **(d)** would apply there, but the question specifies single instances, making **(b)** correct.",
+      "key_points": [
+        "Single instance per resource: cycle <=> deadlock",
+        "Multiple instances: cycle is necessary but not sufficient",
+        "RAG models processes (circles) and resources (squares)"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "c",
+      "solution": "**SCAN** (the *elevator* algorithm) moves the head from one end of the disk to the other, servicing requests along the way; on reaching the end it **reverses** and services requests in the opposite direction.\n\n- **(a) FCFS** serves by arrival order.\n- **(b) SSTF** serves the nearest request, regardless of direction.\n- A variant, **LOOK**, is like SCAN but reverses at the *last request* rather than the physical end of the disk.",
+      "key_points": [
+        "SCAN = elevator algorithm; sweeps to the disk end, then reverses",
+        "LOOK reverses at the last request, not the disk end",
+        "SSTF serves the nearest request; FCFS by arrival"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "During a **context switch** no user work is done — the CPU is busy only saving the current process's state to its PCB and loading the next process's state. This is therefore **pure overhead**; minimising it (e.g. by choosing a sensible time quantum) improves efficiency.",
+      "key_points": [
+        "A context switch does no useful user work -> **overhead**",
+        "It saves/restores process state via the PCB",
+        "Too-frequent switching (tiny quantum) wastes CPU time"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "c",
+      "solution": "The page offset must address **every byte within one page**. With a page size of\n\n$$4\\ \\text{KB} = 2^{12} \\text{ bytes}$$\n\nthe offset needs $\\log_2(2^{12}) = \\mathbf{12}$ bits. The remaining $32 - 12 = 20$ bits form the **page number**, giving $2^{20}$ pages in the logical address space.",
+      "key_points": [
+        "Page size $4\\text{ KB} = 2^{12}$ bytes -> **12 offset bits**",
+        "Page number bits $= 32 - 12 = 20$",
+        "Logical address space has $2^{20}$ pages"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "**Contiguous allocation** stores each file in a set of consecutive disk blocks. Over time, as files are created and deleted, free space breaks into small scattered holes -> **external fragmentation**, sometimes requiring **compaction**.\n\n- **(a) Linked** and **(b) Indexed** allocation place blocks anywhere, avoiding external fragmentation.\n- Contiguous allocation does give the best sequential-access performance, which is its main advantage.",
+      "key_points": [
+        "Contiguous allocation -> **external fragmentation**, needs compaction",
+        "Linked and indexed allocation avoid external fragmentation",
+        "Contiguous gives the fastest sequential access"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "a",
+      "solution": "A **system call** is the programming interface through which a user program requests a service from the operating system (e.g. file I/O, process creation, memory allocation). It causes a controlled transition from **user mode to kernel mode**.\n\n- **(b)** A hardware interrupt comes from a device, not a program request.\n- **(c)** and **(d)** are unrelated to the OS service interface.",
+      "key_points": [
+        "A system call is the interface between user programs and OS services",
+        "It triggers a user-mode -> kernel-mode switch",
+        "Examples: file I/O, process control, memory allocation"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "In **non-preemptive SJF**, when the CPU is free the shortest *available* job is chosen and runs to completion.\n\n- $t=0$: only P1 is present -> run P1 (0-6).\n- $t=6$: P2(4), P3(2), P4(5) available -> shortest is P3 (6-8).\n- $t=8$: P2(4), P4(5) -> shortest is P2 (8-12).\n- $t=12$: P4 runs (12-17).\n\n**Gantt chart:**\n\n`| P1 (0-6) | P3 (6-8) | P2 (8-12) | P4 (12-17) |`\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 6 | 6  | 6  | 0 |\n| P2 | 1 | 4 | 12 | 11 | 7 |\n| P3 | 2 | 2 | 8  | 6  | 4 |\n| P4 | 3 | 5 | 17 | 14 | 9 |\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{6 + 11 + 6 + 14}{4} = \\frac{37}{4} = 9.25 \\text{ units}$$\n\n$$\\text{WT}_{\\text{avg}} = \\frac{0 + 7 + 4 + 9}{4} = \\frac{20}{4} = 5.0 \\text{ units}$$\n\n**Result: Average WT = $5.0$ units, Average TAT = $9.25$ units.**",
+      "key_points": [
+        "SJF picks the shortest available burst when the CPU is free",
+        "Execution order: P1, P3, P2, P4",
+        "Average WT $= 5.0$ units, Average TAT $= 9.25$ units",
+        "SJF is optimal for minimising average waiting time"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Scheduling is **preemptive** if the CPU can be taken away from a running process before it finishes; otherwise it is **non-preemptive**.\n\n| Parameter | Preemptive | Non-preemptive |\n|-----------|------------|----------------|\n| CPU release | Forcibly, on interrupt/higher-priority arrival/quantum expiry | Only when the process completes or blocks for I/O |\n| Examples | Round Robin, SRTF, Preemptive Priority | FCFS, non-preemptive SJF, non-preemptive Priority |\n| Response time | Better (more responsive) | Poorer for short jobs that arrive late |\n| Context-switch overhead | Higher | Lower |\n| Starvation | Possible (low-priority jobs) | Convoy effect possible (long job blocks others) |\n| Suitability | Interactive / time-sharing systems | Simple batch systems |\n\n**Key idea:** Preemption improves responsiveness and fairness at the cost of extra context switches, while non-preemptive scheduling is simpler but can make short jobs wait behind a long one.",
+      "key_points": [
+        "Preemptive: CPU can be forcibly reclaimed; non-preemptive: only on completion/block",
+        "Preemptive examples: RR, SRTF; non-preemptive: FCFS, SJF",
+        "Preemption -> better response but more context-switch overhead",
+        "Non-preemptive can cause the convoy effect"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**Belady's anomaly** is the counter-intuitive situation in which **increasing the number of page frames causes the number of page faults to increase** (instead of decrease) for certain reference strings. It occurs only in **non-stack** algorithms such as **FIFO**.\n\n**Example** — reference string $1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5$ under FIFO:\n\n- With **3 frames**, the string produces **9 page faults**.\n- With **4 frames**, the *same* string produces **10 page faults**.\n\nSo adding a frame *worsened* performance — that is Belady's anomaly.\n\n**Why it happens:** FIFO evicts the oldest-loaded page regardless of whether it is still actively used. With more frames the set of pages retained is **not** guaranteed to be a superset of the set retained with fewer frames, so a page that would have stayed can get evicted at a bad time.\n\n**Immune algorithms:** **stack algorithms** like **LRU** and **Optimal** satisfy the inclusion property (pages with $n$ frames $\\subseteq$ pages with $n+1$ frames) and therefore can **never** exhibit Belady's anomaly.",
+      "key_points": [
+        "Belady's anomaly: more frames -> more page faults (unexpected)",
+        "Occurs in FIFO; classic example gives 9 faults with 3 frames, 10 with 4",
+        "Stack algorithms (LRU, Optimal) are immune",
+        "Caused by FIFO violating the inclusion property"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "In **SCAN** (the elevator algorithm), the head continues in its current direction (toward higher cylinders), services all requests on the way to the **end of the disk (199)**, then reverses and services the remaining lower requests.\n\nSorted requests: $11, 34, 62, 64, 95, 119, 123, 180$. Head starts at **50**, moving **up**.\n\n**Service order:**\n\n`50 -> 62 -> 64 -> 95 -> 119 -> 123 -> 180 -> 199 (end) -> 34 -> 11`\n\n**Head movement:**\n\n- Upward sweep $50 \\to 199$: $199 - 50 = 149$\n- Downward sweep $199 \\to 11$: $199 - 11 = 188$\n\n$$\\text{Total} = 149 + 188 = 337 \\text{ cylinders}$$\n\n**Result: Total head movement = $337$ cylinders.**\n\n(If the **LOOK** variant were used, the head would reverse at the last request **180** instead of 199, saving $2 \\times (199-180) = 38$ cylinders, giving $299$.)",
+      "key_points": [
+        "SCAN sweeps to the disk end (199), then reverses",
+        "Order: 62, 64, 95, 119, 123, 180, then 34, 11",
+        "Total head movement $= 149 + 188 = 337$ cylinders",
+        "LOOK would reverse at 180 and need only 299 cylinders"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Inter-Process Communication (IPC)** is a set of mechanisms that allow cooperating processes to exchange data and synchronise their actions. The two fundamental models are **shared memory** and **message passing**.\n\n| Parameter | Shared memory | Message passing |\n|-----------|---------------|-----------------|\n| Mechanism | Processes share a common memory region | Processes exchange messages via send()/receive() |\n| Speed | Fast (no kernel involvement after setup) | Slower (each message involves the kernel) |\n| Synchronisation | Programmer must handle it (e.g. semaphores) | Often handled implicitly by the OS |\n| Kernel role | Only to set up the shared region | Mediates every message |\n| Use case | Large data, same machine | Small data, also works across networks/distributed systems |\n\n**Shared memory:** the kernel sets up a region accessible to multiple processes; afterwards they read/write directly, which is very fast but requires explicit synchronisation to avoid race conditions.\n\n**Message passing:** processes communicate through `send(message)` and `receive(message)` primitives. It is easier to implement correctly and works in distributed systems, but is slower because every exchange goes through the kernel. Message passing may be **blocking (synchronous)** or **non-blocking (asynchronous)**.",
+      "key_points": [
+        "IPC lets cooperating processes share data and synchronise",
+        "Two models: shared memory and message passing",
+        "Shared memory is fast but needs explicit synchronisation",
+        "Message passing is easier and works across distributed systems but is slower"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Definitions\n\n- **Turnaround time (TAT):** total time from process submission to completion, $\\text{TAT} = \\text{CT} - \\text{AT}$.\n- **Waiting time (WT):** total time the process spends in the ready queue, $\\text{WT} = \\text{TAT} - \\text{BT}$.\n- **Response time:** time from submission until the process first gets the CPU (first response).\n- **Throughput:** number of processes completed per unit time.\n\n#### (b)(i) FCFS\n\nOrder of service = order of arrival: P1 -> P2 -> P3 -> P4.\n\n`| P1 (0-8) | P2 (8-12) | P3 (12-21) | P4 (21-26) |`\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 8 | 8  | 8  | 0  |\n| P2 | 1 | 4 | 12 | 11 | 7  |\n| P3 | 2 | 9 | 21 | 19 | 10 |\n| P4 | 3 | 5 | 26 | 23 | 18 |\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{8+11+19+23}{4} = \\frac{61}{4} = 15.25 \\text{ units}$$\n\n$$\\text{WT}_{\\text{avg}} = \\frac{0+7+10+18}{4} = \\frac{35}{4} = 8.75 \\text{ units}$$\n\n#### (b)(ii) Preemptive SJF (Shortest Remaining Time First)\n\nAt every arrival the process with the smallest *remaining* burst runs.\n\n- $t=0$: P1 starts.\n- $t=1$: P2 (4) arrives; remaining P1 = 7 -> switch to **P2**.\n- P2 runs $1\\to 5$ and completes (it stays shortest the whole time).\n- $t=5$: ready P1(7), P3(9), P4(5) -> run **P4** ($5\\to 10$), completes.\n- $t=10$: ready P1(7), P3(9) -> run **P1** ($10\\to 17$), completes.\n- $t=17$: run **P3** ($17\\to 26$), completes.\n\n`| P1 (0-1) | P2 (1-5) | P4 (5-10) | P1 (10-17) | P3 (17-26) |`\n\n| Process | AT | BT | CT | TAT | WT |\n|---------|----|----|----|-----|----|\n| P1 | 0 | 8 | 17 | 17 | 9  |\n| P2 | 1 | 4 | 5  | 4  | 0  |\n| P3 | 2 | 9 | 26 | 24 | 15 |\n| P4 | 3 | 5 | 10 | 7  | 2  |\n\n$$\\text{TAT}_{\\text{avg}} = \\frac{17+4+24+7}{4} = \\frac{52}{4} = 13.0 \\text{ units}$$\n\n$$\\text{WT}_{\\text{avg}} = \\frac{9+0+15+2}{4} = \\frac{26}{4} = 6.5 \\text{ units}$$\n\n**Comparison:** SRTF reduces both average waiting time ($6.5$ vs $8.75$) and average turnaround time ($13.0$ vs $15.25$), because it always favours the job closest to completion. However, it requires knowledge of burst times and can starve long jobs (P3 here waits the longest).",
+      "key_points": [
+        "TAT = CT − AT; WT = TAT − BT; response = first CPU access; throughput = jobs/time",
+        "FCFS: Avg WT $= 8.75$, Avg TAT $= 15.25$ units",
+        "SRTF: Avg WT $= 6.5$, Avg TAT $= 13.0$ units",
+        "SRTF beats FCFS on average times but can starve long jobs"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Contiguous Allocation and Placement Strategies\n\nIn **contiguous memory allocation**, each process occupies a single **contiguous block** of memory. When several free holes can satisfy a request, the OS chooses one using a placement strategy:\n\n- **First-fit:** allocate the **first** hole that is large enough. *Fast*; scanning stops at the first match.\n- **Best-fit:** allocate the **smallest** hole that is large enough. Minimises leftover space per allocation but tends to create many tiny unusable holes and requires scanning the whole list.\n- **Worst-fit:** allocate the **largest** available hole. The idea is to leave a usefully large leftover, but in practice it consumes big holes quickly and performs poorly.\n\nAll three suffer from **external fragmentation**.\n\n#### (b) Placement Trace\n\nPartitions in order: **150, 400, 250, 600, 350** (K). Processes in order: **320, 220, 180, 420** (K).\n\n**First-fit:**\n\n| Process | Placed in (first hole that fits) | Leftover |\n|---------|----------------------------------|----------|\n| 320 | 400 | 80  |\n| 220 | 250 | 30  |\n| 180 | 600 | 420 |\n| 420 | 600's 420 leftover | 0 |\n\n-> **All four processes placed.**\n\n**Best-fit:**\n\n| Process | Placed in (smallest hole that fits) | Leftover |\n|---------|-------------------------------------|----------|\n| 320 | 350 | 30  |\n| 220 | 250 | 30  |\n| 180 | 400 | 220 |\n| 420 | 600 | 180 |\n\n-> **All four processes placed.**\n\n**Worst-fit:**\n\n| Process | Placed in (largest hole) | Leftover |\n|---------|--------------------------|----------|\n| 320 | 600 | 280 |\n| 220 | 400 | 180 |\n| 180 | 350 | 170 |\n| 420 | largest remaining is 280 < 420 | **cannot be placed** |\n\n-> **Worst-fit fails to place the 420 K process.**\n\n#### Conclusion\n\n| Algorithm | Processes placed |\n|-----------|------------------|\n| First-fit | 4 / 4 |\n| Best-fit  | 4 / 4 |\n| Worst-fit | 3 / 4 (420 K waits) |\n\n**Best-fit and first-fit both place all processes.** Worst-fit is the least efficient here because it broke up the large holes early and could not accommodate the last large request. In general **first-fit is fastest** and **best-fit packs memory most tightly**, while worst-fit usually performs worst — as this example demonstrates.",
+      "key_points": [
+        "Contiguous allocation gives each process one contiguous block",
+        "First-fit = first hole that fits; best-fit = smallest; worst-fit = largest",
+        "First-fit and best-fit place all 4 processes; worst-fit fails on 420 K",
+        "All three suffer external fragmentation; worst-fit performs worst here"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Resource-Allocation Graph (RAG)\n\nA **RAG** is a directed graph used to describe deadlocks. It has two kinds of nodes:\n\n- **Process nodes** $P_i$ — drawn as **circles**.\n- **Resource nodes** $R_j$ — drawn as **rectangles**, with a dot for each instance of the resource.\n\nTwo kinds of edges:\n\n- **Request edge** $P_i \\rightarrow R_j$: process $P_i$ has requested an instance of $R_j$.\n- **Assignment edge** $R_j \\rightarrow P_i$: an instance of $R_j$ has been allocated to $P_i$.\n\n**Deadlock detection using the RAG:**\n\n- **Single instance per resource type:** a **cycle** in the graph is a **necessary and sufficient** condition for deadlock. If there is no cycle, there is no deadlock.\n- **Multiple instances per resource type:** a cycle is **necessary but not sufficient**. A cycle *may* exist without deadlock (if some process outside the cycle can release an instance). Here a detection algorithm based on the *Available*, *Allocation* and *Request* matrices (similar to the Banker's safety check) must be run to confirm deadlock.\n\n#### (b) Recovery from Deadlock\n\nOnce a deadlock is detected, the system must recover. Two broad approaches exist.\n\n**1. Process termination:**\n\n- **Abort all deadlocked processes** — simple and guaranteed to break the deadlock, but very expensive: all partial work is lost.\n- **Abort one process at a time** until the cycle is broken — after each abort the detection algorithm is rerun. The victim is chosen to minimise cost, considering factors like priority, CPU time already consumed, resources held, and how many more resources the process needs.\n\n**2. Resource preemption:**\n\nResources are forcibly taken from some processes and given to others until the deadlock breaks. Three issues must be handled:\n\n- **Selecting a victim** — minimise total cost (which resources and processes to preempt).\n- **Rollback** — the preempted process must be rolled back to a safe state and restarted; this usually requires checkpointing.\n- **Starvation** — the same process must not always be chosen as the victim; the number of rollbacks should be included in the cost factor so that every process eventually makes progress.",
+      "key_points": [
+        "RAG: circles = processes, rectangles = resources; request and assignment edges",
+        "Single instance: cycle <=> deadlock; multiple instances: cycle necessary but not sufficient",
+        "Recovery by process termination (abort all or one-by-one)",
+        "Recovery by resource preemption: pick victim, rollback, avoid starvation"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Disk-Scheduling Algorithms\n\nDisk scheduling decides the order in which pending I/O requests are served, to minimise **seek time** (head movement).\n\n- **FCFS (First-Come First-Served):** requests are served in arrival order. Fair and simple, but gives poor performance because the head may swing wildly across the disk.\n- **SSTF (Shortest Seek Time First):** serve the request **nearest** the current head position. Better average seek time than FCFS, but can **starve** far-away requests.\n- **SCAN (elevator):** the head moves in one direction servicing all requests until it reaches the **end** of the disk, then reverses. Provides a more uniform wait time than SSTF.\n- **C-SCAN (Circular SCAN):** like SCAN, but on reaching the end it **jumps back** to the beginning without servicing requests on the return, then scans again in the same direction. Gives more **uniform** waiting times.\n- **LOOK:** an optimisation of SCAN — the head reverses at the **last request** in each direction rather than going all the way to the physical end of the disk.\n- **C-LOOK:** the circular version of LOOK — the head goes only as far as the last request, then jumps directly to the lowest pending request and resumes in the same direction.\n\n#### (b) Free-Space Management\n\nThe file system tracks which disk blocks are free using one of the following:\n\n- **Bit vector (bitmap):** one bit per block (1 = free, 0 = allocated). Simple and makes finding the first free block (or contiguous free blocks) easy, but the whole bitmap should be kept in memory for efficiency.\n- **Linked list:** all free blocks are chained together, each free block holding a pointer to the next. Saves space (no extra table) but traversing the list is slow and not suited to contiguous allocation.\n- **Grouping:** the first free block stores the addresses of the next $n$ free blocks; the last of those points to the next group. Finding many free blocks quickly is then easy.\n- **Counting:** instead of listing every free block, store the address of the **first free block** of each run plus a **count** of contiguous free blocks following it. This is compact when free space tends to occur in contiguous runs.",
+      "key_points": [
+        "FCFS (fair, poor) and SSTF (nearest, can starve)",
+        "SCAN sweeps to the disk end then reverses; C-SCAN returns without servicing",
+        "LOOK/C-LOOK reverse at the last request, not the disk end",
+        "Free-space methods: bit vector, linked list, grouping, counting"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Operating-System Services\n\nAn OS provides services that make the computing environment convenient and efficient:\n\n- **Program execution:** load programs into memory, run them, and end them (normally or abnormally).\n- **I/O operations:** perform input/output on behalf of programs, since users cannot access devices directly.\n- **File-system manipulation:** create, delete, read, write, and protect files and directories.\n- **Communication:** allow processes to exchange information via shared memory or message passing, on the same or different machines.\n- **Error detection:** continuously detect and handle errors in hardware, I/O devices, and user programs.\n- **Resource allocation:** share CPU, memory, and devices fairly among multiple users/processes.\n- **Accounting / logging:** track which users use how much of which resources (for billing or statistics).\n- **Protection and security:** control access to system resources and protect processes from one another and the system from unauthorised users.\n\n#### (b) Multiprogramming vs Multitasking vs Multiprocessing\n\n| Parameter | Multiprogramming | Multitasking (time-sharing) | Multiprocessing |\n|-----------|------------------|-----------------------------|-----------------|\n| Basic idea | Keep several jobs in memory so the CPU is never idle | Rapidly switch the CPU among tasks using time slices | Use **two or more CPUs** to execute processes truly in parallel |\n| Number of CPUs | One | One | More than one |\n| Goal | Maximise **CPU utilisation** | Minimise **response time** for interactive users | Increase **throughput / reliability** via real parallelism |\n| Switching | On I/O wait of the running job | On time-quantum expiry | Processes run simultaneously on different CPUs |\n| User interaction | Little | High (interactive) | Depends on the system |\n\n**Key idea:** Multiprogramming and multitasking both run on a **single CPU** (they only give the *illusion* of simultaneity), differing in *why* they switch — to keep the CPU busy vs to stay responsive. **Multiprocessing** uses **multiple physical CPUs**, so processes genuinely execute at the same time.",
+      "key_points": [
+        "OS services: program execution, I/O, file system, communication, error detection, resource allocation, accounting, protection",
+        "Multiprogramming: one CPU, keep it busy by holding many jobs in memory",
+        "Multitasking: one CPU, time slices for responsiveness",
+        "Multiprocessing: multiple CPUs -> true parallel execution"
+      ]
+    }
+  }
+}

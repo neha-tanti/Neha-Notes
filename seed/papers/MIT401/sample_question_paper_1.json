@@ -1,0 +1,622 @@
+{
+  "subject_code": "MIT401",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "The expected value (mean) of a discrete random variable $X$ with probability mass function $p(x)$ is given by:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sum x \\cdot p(x)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sum x$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sum p(x)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sum x^{2} \\cdot p(x)$"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "In a normal distribution, the shape of the probability curve is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Skewed"
+        },
+        {
+          "key": "b",
+          "text": "Uniform"
+        },
+        {
+          "key": "c",
+          "text": "Bell-shaped"
+        },
+        {
+          "key": "d",
+          "text": "Rectangular"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "If $X$ follows a binomial distribution with parameters $n$ and $p$ (with $q = 1-p$), its variance is:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$np$"
+        },
+        {
+          "key": "b",
+          "text": "$npq$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{npq}$"
+        },
+        {
+          "key": "d",
+          "text": "$np^{2}$"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "For a Poisson distribution with parameter $\\lambda$, the mean and variance are respectively:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\lambda$ and $\\lambda^{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\lambda^{2}$ and $\\lambda$"
+        },
+        {
+          "key": "c",
+          "text": "$\\lambda$ and $\\lambda$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sqrt{\\lambda}$ and $\\lambda$"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "The number of generators of a cyclic group of order $8$ is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$3$"
+        },
+        {
+          "key": "d",
+          "text": "$4$"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Any group of order $3$ is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Cyclic and abelian"
+        },
+        {
+          "key": "b",
+          "text": "Abelian but not cyclic"
+        },
+        {
+          "key": "c",
+          "text": "An infinite cyclic group"
+        },
+        {
+          "key": "d",
+          "text": "Cyclic but not abelian"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "An integral domain is a commutative ring with unity that has:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Only one element"
+        },
+        {
+          "key": "b",
+          "text": "No multiplicative identity"
+        },
+        {
+          "key": "c",
+          "text": "No zero divisors"
+        },
+        {
+          "key": "d",
+          "text": "Inverses for every non-zero element"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "Which of the following is a property that every ring must satisfy?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "It is always commutative"
+        },
+        {
+          "key": "b",
+          "text": "It must have a multiplicative identity"
+        },
+        {
+          "key": "c",
+          "text": "It is closed under addition and multiplication"
+        },
+        {
+          "key": "d",
+          "text": "It must have a multiplicative inverse for every element"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Which of the following correctly describes a tree?",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "A connected graph with no cycle"
+        },
+        {
+          "key": "b",
+          "text": "A connected graph with exactly one cycle"
+        },
+        {
+          "key": "c",
+          "text": "A graph with exactly two disconnected components"
+        },
+        {
+          "key": "d",
+          "text": "A graph where every vertex has degree 2"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "In a bipartite graph, the vertices are:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Divided into two sets such that no two vertices in the same set are adjacent"
+        },
+        {
+          "key": "b",
+          "text": "All connected to each other"
+        },
+        {
+          "key": "c",
+          "text": "Arranged to form a complete graph"
+        },
+        {
+          "key": "d",
+          "text": "All of the same degree"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "The number of edges in a complete graph $K_n$ on $n$ vertices is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$n$"
+        },
+        {
+          "key": "b",
+          "text": "$n-1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{n(n-1)}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$n^{2}$"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "In any graph, the sum of the degrees of all the vertices is equal to:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "The number of edges"
+        },
+        {
+          "key": "b",
+          "text": "Twice the number of edges"
+        },
+        {
+          "key": "c",
+          "text": "The number of vertices"
+        },
+        {
+          "key": "d",
+          "text": "Twice the number of vertices"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "A continuous random variable $X$ has the probability density function\n\n$$f(x) = \\begin{cases} kx, & 0 \\le x \\le 4 \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nFind the value of $k$ and hence evaluate $P(1 \\le X \\le 2)$.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "The probability that a machine produces a defective item is $0.1$. If $5$ items are produced, find the probability that (i) exactly $2$ are defective, and (ii) at least one is defective. Use the binomial distribution.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Show that the set $G = \\{1,\\,-1,\\,i,\\,-i\\}$ of fourth roots of unity forms a group under ordinary multiplication. Construct the composition table and state the identity and the inverse of each element.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Prove that the identity element of a group is unique, and that the inverse of each element is unique.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "For the weighted graph with vertices $\\{A,B,C,D,E\\}$ and edges\n$A\\text{-}B = 4,\\; A\\text{-}C = 2,\\; B\\text{-}C = 1,\\; B\\text{-}D = 5,\\; C\\text{-}D = 8,\\; C\\text{-}E = 10,\\; D\\text{-}E = 2$,\napply **Dijkstra's algorithm** to find the shortest distance from $A$ to every other vertex.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) A continuous random variable $X$ has pdf $f(x) = cx^{2}$ for $0 \\le x \\le 1$ and $0$ otherwise. Find $c$, then compute $P\\!\\left(0 < X < \\tfrac{1}{2}\\right)$ and the mean $E(X)$. **[5]**\n\n(b) The number of telephone calls arriving at an exchange follows a Poisson distribution with an average of $3$ calls per minute. Find the probability of (i) no call and (ii) at most $2$ calls in a given minute. (Take $e^{-3} = 0.0498$.) **[5]**\n\n(c) The marks of a large group of students are normally distributed with mean $60$ and standard deviation $10$. Find the percentage of students scoring more than $75$. (Area between $z=0$ and $z=1.5$ is $0.4332$.) **[5]**",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) State and prove **Lagrange's theorem** for finite groups. **[8]**\n\n(b) Using Lagrange's theorem, prove that **every group of prime order is cyclic**. **[7]**",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) For the weighted graph with vertices $\\{A,B,C,D,E\\}$ and edges $A\\text{-}B=1,\\;A\\text{-}C=3,\\;B\\text{-}C=3,\\;B\\text{-}D=6,\\;C\\text{-}D=4,\\;C\\text{-}E=2,\\;D\\text{-}E=5$, use **Kruskal's algorithm** to find a minimum spanning tree and its total weight. **[8]**\n\n(b) State and prove the **Handshaking Lemma**. Hence, in a graph having $21$ edges, $3$ vertices of degree $4$, and all remaining vertices of degree $3$, find the number of vertices. **[7]**",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Derive the mean and the variance of the binomial distribution $B(n,p)$. **[5]**\n\n(b) A continuous random variable $X$ has pdf $f(x) = \\tfrac{1}{2}x$ for $0 \\le x \\le 2$ and $0$ otherwise. Find the distribution function $F(x)$ and hence $P(X > 1)$. **[5]**\n\n(c) A radioactive source emits on average $2$ particles per second. Find the probability that (i) exactly $3$ particles and (ii) more than $1$ particle are emitted in one second. (Take $e^{-2} = 0.1353$.) **[5]**",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L3"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Define a **cyclic group**. Prove that every cyclic group is abelian, and give an example of a cyclic group of order $6$. **[7]**\n\n(b) For the weighted graph with vertices $\\{A,B,C,D,E\\}$ and edges $A\\text{-}B=2,\\;A\\text{-}D=6,\\;B\\text{-}C=3,\\;B\\text{-}D=8,\\;B\\text{-}E=5,\\;C\\text{-}E=7,\\;D\\text{-}E=9$, use **Prim's algorithm** starting from $A$ to find a minimum spanning tree and its total weight. **[8]**",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "a",
+      "solution": "By definition, the mean (expectation) of a discrete random variable is the probability-weighted sum of its values:\n\n$$E(X) = \\sum_{x} x \\cdot p(x)$$\n\n- **(b)** $\\sum x$ ignores the probabilities, so it is wrong.\n- **(c)** $\\sum p(x) = 1$ (total probability), not the mean.\n- **(d)** $\\sum x^{2} p(x) = E(X^{2})$ is the raw second moment, used for variance, not the mean.",
+      "key_points": [
+        "Mean $E(X)=\\sum x\\,p(x)$",
+        "$\\sum p(x)=1$ is total probability, not mean",
+        "$\\sum x^2 p(x)=E(X^2)$"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "The normal (Gaussian) curve is **symmetric** about its mean and has the characteristic **bell shape**, with $\\text{mean} = \\text{median} = \\text{mode}$.\n\n- A *skewed* curve is asymmetric.\n- A *uniform/rectangular* density is constant over its range.",
+      "key_points": [
+        "Normal curve is symmetric and bell-shaped",
+        "Mean = median = mode",
+        "Uniform density is rectangular, not bell-shaped"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "For $X \\sim B(n,p)$:\n\n$$\\text{Mean} = np, \\qquad \\text{Variance} = npq$$\n\n- **(a)** $np$ is the *mean*, not the variance.\n- **(c)** $\\sqrt{npq}$ is the *standard deviation*.\n- **(d)** $np^{2}$ has no standard meaning here.",
+      "key_points": [
+        "Binomial mean $= np$",
+        "Binomial variance $= npq$",
+        "Standard deviation $= \\sqrt{npq}$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "c",
+      "solution": "A defining property of the Poisson distribution is that its **mean equals its variance**:\n\n$$E(X) = \\text{Var}(X) = \\lambda$$\n\nThis equality is often used to test whether data are Poisson-distributed.",
+      "key_points": [
+        "Poisson mean $= \\lambda$",
+        "Poisson variance $= \\lambda$",
+        "Mean equals variance is unique to Poisson"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "d",
+      "solution": "The number of generators of a cyclic group of order $n$ equals Euler's totient $\\varphi(n)$ — the count of integers in $\\{1,\\dots,n\\}$ coprime to $n$.\n\n$$\\varphi(8) = |\\{1,3,5,7\\}| = 4$$\n\nSo there are **4** generators.",
+      "key_points": [
+        "Generators of $C_n$ number $\\varphi(n)$",
+        "$\\varphi(8)=4$",
+        "Generators correspond to elements of order 8"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "a",
+      "solution": "$3$ is prime, and **every group of prime order is cyclic** (a non-identity element generates the whole group). Every cyclic group is abelian.\n\nHence a group of order $3$ is **cyclic and abelian** (it is $\\mathbb{Z}_3$).",
+      "key_points": [
+        "Groups of prime order are cyclic",
+        "Every cyclic group is abelian",
+        "A group of order 3 is $\\mathbb{Z}_3$"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "An **integral domain** is a commutative ring with unity ($1 \\neq 0$) containing **no zero divisors**, i.e. $ab = 0 \\Rightarrow a = 0$ or $b = 0$.\n\n- **(b)** It must *have* a multiplicative identity.\n- **(d)** Requiring inverses for every non-zero element describes a **field**, a stronger condition.",
+      "key_points": [
+        "Integral domain = commutative ring with unity, no zero divisors",
+        "$ab=0\\Rightarrow a=0$ or $b=0$",
+        "A field additionally needs all non-zero inverses"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "c",
+      "solution": "A **ring** $(R,+,\\cdot)$ is an abelian group under $+$ and is **closed under both addition and multiplication**, with multiplication distributing over addition.\n\n- Commutativity of $\\cdot$ (a) is *not* required (commutative ring is a special case).\n- A unity (b) is not required in a general ring.\n- Multiplicative inverses (d) describe a **field**, not a ring.",
+      "key_points": [
+        "Ring is closed under $+$ and $\\cdot$",
+        "Commutativity of multiplication is optional",
+        "Multiplicative inverses describe a field"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "a",
+      "solution": "A **tree** is a **connected acyclic graph** — connected and containing no cycles. A tree on $n$ vertices has exactly $n-1$ edges.\n\n- A connected graph with one cycle is *unicyclic*.\n- A graph where every vertex has degree $2$ is a union of cycles.",
+      "key_points": [
+        "Tree = connected + acyclic",
+        "Tree on $n$ vertices has $n-1$ edges",
+        "Adding any edge to a tree creates a cycle"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "a",
+      "solution": "A graph is **bipartite** if its vertex set can be split into two disjoint sets $V_1, V_2$ so that **every edge joins a vertex of $V_1$ to one of $V_2$** — no edge lies within a single set.\n\nEquivalently, a graph is bipartite iff it contains **no odd cycle**.",
+      "key_points": [
+        "Vertices split into two independent sets",
+        "Every edge goes between the two sets",
+        "Bipartite $\\iff$ no odd cycle"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "In $K_n$ every pair of distinct vertices is joined by exactly one edge, so the number of edges equals the number of $2$-element subsets:\n\n$$|E| = \\binom{n}{2} = \\frac{n(n-1)}{2}$$",
+      "key_points": [
+        "$K_n$ joins every pair of vertices",
+        "Edges $= \\binom{n}{2} = \\frac{n(n-1)}{2}$"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "By the **Handshaking Lemma**, each edge contributes $1$ to the degree of each of its two endpoints, hence $2$ to the total degree sum:\n\n$$\\sum_{v \\in V} \\deg(v) = 2|E|$$\n\nA corollary is that the number of odd-degree vertices is always even.",
+      "key_points": [
+        "Handshaking Lemma: $\\sum \\deg(v) = 2|E|$",
+        "Each edge adds 2 to the degree sum",
+        "Number of odd-degree vertices is even"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "**Step 1 — Find $k$ using the normalisation condition.**\n\nA valid pdf must integrate to $1$:\n\n$$\\int_{0}^{4} kx\\,dx = 1 \\;\\Rightarrow\\; k\\left[\\frac{x^{2}}{2}\\right]_{0}^{4} = k \\cdot 8 = 1 \\;\\Rightarrow\\; k = \\frac{1}{8}$$\n\n**Step 2 — Compute $P(1 \\le X \\le 2)$.**\n\n$$P(1 \\le X \\le 2) = \\int_{1}^{2} \\frac{x}{8}\\,dx = \\frac{1}{8}\\left[\\frac{x^{2}}{2}\\right]_{1}^{2} = \\frac{1}{16}(4 - 1) = \\frac{3}{16}$$\n\n**Result: $k = \\dfrac{1}{8}$ and $P(1 \\le X \\le 2) = \\dfrac{3}{16} = 0.1875$.**",
+      "key_points": [
+        "Normalisation $\\int f\\,dx = 1$ gives $k=\\frac18$",
+        "$P(1\\le X\\le 2)=\\int_1^2 \\frac{x}{8}dx$",
+        "Final probability $=\\frac{3}{16}$"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Let $X$ = number of defective items. Then $X \\sim B(n=5,\\,p=0.1)$, $q = 0.9$, with\n\n$$P(X = r) = \\binom{5}{r}(0.1)^{r}(0.9)^{5-r}$$\n\n**(i) Exactly 2 defective:**\n\n$$P(X = 2) = \\binom{5}{2}(0.1)^{2}(0.9)^{3} = 10 \\times 0.01 \\times 0.729 = 0.0729$$\n\n**(ii) At least one defective:**\n\n$$P(X \\ge 1) = 1 - P(X = 0) = 1 - (0.9)^{5} = 1 - 0.59049 = 0.40951$$\n\n**Result: $P(X=2) = 0.0729$ and $P(X \\ge 1) = 0.4095$.**",
+      "key_points": [
+        "$X\\sim B(5,0.1)$",
+        "$P(X=2)=\\binom{5}{2}(0.1)^2(0.9)^3=0.0729$",
+        "$P(X\\ge1)=1-(0.9)^5=0.4095$"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**Composition (Cayley) table under multiplication:**\n\n| $\\times$ | $1$ | $-1$ | $i$ | $-i$ |\n|---|---|---|---|---|\n| **$1$** | $1$ | $-1$ | $i$ | $-i$ |\n| **$-1$** | $-1$ | $1$ | $-i$ | $i$ |\n| **$i$** | $i$ | $-i$ | $-1$ | $1$ |\n| **$-i$** | $-i$ | $i$ | $1$ | $-1$ |\n\n**Group axioms:**\n- **Closure:** every entry of the table lies in $G$. ✓\n- **Associativity:** multiplication of complex numbers is associative. ✓\n- **Identity:** $1$, since $1 \\cdot a = a$ for all $a \\in G$. ✓\n- **Inverses:** $1^{-1}=1,\\;(-1)^{-1}=-1,\\;i^{-1}=-i,\\;(-i)^{-1}=i$. ✓\n\nHence $(G,\\times)$ is a group. It is in fact **cyclic** (generated by $i$: $i^{1}=i,\\,i^{2}=-1,\\,i^{3}=-i,\\,i^{4}=1$) and therefore **abelian**.",
+      "key_points": [
+        "All products stay in $G$ (closure)",
+        "Identity $=1$; inverses pair as $i\\leftrightarrow -i$",
+        "$G$ is cyclic, generated by $i$, hence abelian"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "**Uniqueness of identity.**\nSuppose $e$ and $e'$ are both identity elements of a group $G$. Treating $e'$ as identity, $e \\cdot e' = e$. Treating $e$ as identity, $e \\cdot e' = e'$. Therefore\n\n$$e = e \\cdot e' = e'$$\n\nso the identity is unique.\n\n**Uniqueness of inverse.**\nLet $a \\in G$ and suppose $b$ and $c$ are both inverses of $a$, i.e. $ab = ba = e$ and $ac = ca = e$. Then\n\n$$b = b e = b(ac) = (ba)c = e c = c$$\n\nusing associativity. Hence $b = c$, and the inverse of $a$ is unique.",
+      "key_points": [
+        "If $e,e'$ both identities then $e=ee'=e'$",
+        "Inverse uniqueness uses associativity",
+        "$b=b(ac)=(ba)c=c$"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "Start at $A$ with distance $0$; all others $\\infty$. At each step pick the unvisited vertex of least tentative distance and relax its neighbours.\n\n| Step | Visited | $A$ | $B$ | $C$ | $D$ | $E$ |\n|---|---|---|---|---|---|---|\n| Init | — | $0$ | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ |\n| 1 | $A$ | $0$ | $4$ | $2$ | $\\infty$ | $\\infty$ |\n| 2 | $C$ | $0$ | $3$ | $2$ | $10$ | $12$ |\n| 3 | $B$ | $0$ | $3$ | $2$ | $8$ | $12$ |\n| 4 | $D$ | $0$ | $3$ | $2$ | $8$ | $10$ |\n| 5 | $E$ | $0$ | $3$ | $2$ | $8$ | $10$ |\n\n*Note:* visiting $C$ relaxes $B$ to $2+1 = 3$; visiting $B$ relaxes $D$ to $3+5 = 8$; visiting $D$ relaxes $E$ to $8+2 = 10$.\n\n**Shortest distances and paths from $A$:**\n- $A \\to C$: $2$  (path $A\\,C$)\n- $A \\to B$: $3$  (path $A\\,C\\,B$)\n- $A \\to D$: $8$  (path $A\\,C\\,B\\,D$)\n- $A \\to E$: $10$ (path $A\\,C\\,B\\,D\\,E$)",
+      "key_points": [
+        "Dijkstra greedily fixes the nearest unvisited vertex",
+        "Relaxing through $C$ shortens $B$ to 3",
+        "Final: $A\\!\\to\\!B=3,\\,C=2,\\,D=8,\\,E=10$"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Continuous distribution\n**Find $c$:**\n\n$$\\int_{0}^{1} c x^{2}\\,dx = c\\left[\\frac{x^{3}}{3}\\right]_{0}^{1} = \\frac{c}{3} = 1 \\;\\Rightarrow\\; c = 3$$\n\n**Probability:**\n\n$$P\\!\\left(0 < X < \\tfrac{1}{2}\\right) = \\int_{0}^{1/2} 3x^{2}\\,dx = \\big[x^{3}\\big]_{0}^{1/2} = \\frac{1}{8}$$\n\n**Mean:**\n\n$$E(X) = \\int_{0}^{1} x\\,(3x^{2})\\,dx = 3\\left[\\frac{x^{4}}{4}\\right]_{0}^{1} = \\frac{3}{4}$$\n\n#### (b) Poisson, $\\lambda = 3$\n\n$$P(X = r) = \\frac{e^{-3}\\,3^{r}}{r!}$$\n\n**(i)** $P(X = 0) = e^{-3} = 0.0498$.\n\n**(ii)** $P(X \\le 2) = e^{-3}\\!\\left(1 + 3 + \\tfrac{3^{2}}{2!}\\right) = e^{-3}(1 + 3 + 4.5) = 0.0498 \\times 8.5 = 0.4233$.\n\n#### (c) Normal distribution\nStandardise the value $75$:\n\n$$z = \\frac{75 - 60}{10} = 1.5$$\n\n$$P(X > 75) = P(Z > 1.5) = 0.5 - 0.4332 = 0.0668$$\n\n**Result: about $6.68\\%$ of students score more than $75$.**",
+      "key_points": [
+        "Normalisation gives $c=3$; $P(0<X<\\tfrac12)=\\tfrac18$, $E(X)=\\tfrac34$",
+        "Poisson $\\lambda=3$: $P(0)=0.0498$, $P(X\\le2)=0.4233$",
+        "Normal: $z=1.5\\Rightarrow P(X>75)=6.68\\%$"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Lagrange's Theorem\n**Statement:** If $G$ is a finite group and $H$ is a subgroup of $G$, then $|H|$ divides $|G|$.\n\n**Proof (via cosets):**\nConsider the **left cosets** of $H$ in $G$, sets of the form $aH = \\{ah : h \\in H\\}$.\n\n1. *The cosets cover $G$:* every $a \\in G$ lies in $aH$ (since $a = ae \\in aH$).\n2. *Distinct cosets are disjoint:* if $aH \\cap bH \\neq \\varnothing$ then $aH = bH$. (If $ah_1 = bh_2$, then $a = b h_2 h_1^{-1} \\in bH$, forcing $aH = bH$.)\n3. *Every coset has $|H|$ elements:* the map $h \\mapsto ah$ is a bijection from $H$ to $aH$ (it has inverse $x \\mapsto a^{-1}x$).\n\nThus the cosets **partition** $G$ into disjoint blocks each of size $|H|$. If there are $k$ distinct cosets,\n\n$$|G| = k\\,|H| \\;\\Rightarrow\\; |H| \\text{ divides } |G|, \\quad k = [G : H] = \\frac{|G|}{|H|}.$$\n\n#### (b) Group of prime order is cyclic\nLet $|G| = p$, a prime. Choose any element $a \\neq e$ and form the cyclic subgroup $\\langle a \\rangle$. By Lagrange's theorem, $|\\langle a \\rangle|$ divides $p$, so it is either $1$ or $p$.\n\nSince $a \\neq e$, $\\langle a \\rangle$ contains at least two elements, so $|\\langle a \\rangle| \\neq 1$. Hence\n\n$$|\\langle a \\rangle| = p = |G| \\;\\Rightarrow\\; \\langle a \\rangle = G.$$\n\nTherefore $G$ is generated by a single element, i.e. **$G$ is cyclic** (and consequently abelian).",
+      "key_points": [
+        "Cosets partition $G$ into equal blocks of size $|H|$",
+        "Hence $|G|=[G:H]\\,|H|$, so $|H|\\mid|G|$",
+        "Prime order: $\\langle a\\rangle$ has order $p$, so $G=\\langle a\\rangle$ is cyclic"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Kruskal's algorithm\nSort edges by increasing weight and add each edge if it does **not** form a cycle, until $n-1 = 4$ edges are chosen.\n\n| Edge | Weight | Action |\n|---|---|---|\n| $A\\text{-}B$ | $1$ | add — $\\{A,B\\}$ |\n| $C\\text{-}E$ | $2$ | add — $\\{C,E\\}$ |\n| $A\\text{-}C$ | $3$ | add — joins to $\\{A,B,C,E\\}$ |\n| $B\\text{-}C$ | $3$ | reject — forms a cycle |\n| $C\\text{-}D$ | $4$ | add — brings in $D$, all connected |\n\n**MST edges:** $A\\text{-}B,\\; C\\text{-}E,\\; A\\text{-}C,\\; C\\text{-}D$.\n\n$$\\text{Total weight} = 1 + 2 + 3 + 4 = 10$$\n\n#### (b) Handshaking Lemma\n**Statement:** In any graph $G=(V,E)$, $\\displaystyle\\sum_{v \\in V}\\deg(v) = 2|E|$.\n\n**Proof:** When summing degrees over all vertices, each edge $\\{u,v\\}$ is counted exactly **twice** — once at $u$ and once at $v$. Therefore the total degree sum equals twice the number of edges.\n\n**Application:** Here $|E| = 21$, so the degree sum is $2 \\times 21 = 42$. Let $n$ be the total number of vertices. Three vertices have degree $4$ and the other $(n-3)$ have degree $3$:\n\n$$3(4) + (n-3)(3) = 42 \\;\\Rightarrow\\; 12 + 3(n-3) = 42 \\;\\Rightarrow\\; 3(n-3) = 30 \\;\\Rightarrow\\; n - 3 = 10$$\n\n**Result: $n = 13$ vertices.**",
+      "key_points": [
+        "Kruskal adds cheapest cycle-free edges: MST weight $=10$",
+        "Handshaking: $\\sum\\deg(v)=2|E|$ since each edge counted twice",
+        "$12+3(n-3)=42\\Rightarrow n=13$"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Mean and variance of $B(n,p)$\nWith $q = 1-p$:\n\n**Mean:**\n\n$$E(X) = \\sum_{x=0}^{n} x\\binom{n}{x}p^{x}q^{n-x} = np$$\n\n**Variance:** using $E\\big(X(X-1)\\big) = n(n-1)p^{2}$,\n\n$$E(X^{2}) = E\\big(X(X-1)\\big) + E(X) = n(n-1)p^{2} + np$$\n\n$$\\text{Var}(X) = E(X^{2}) - \\big(E(X)\\big)^{2} = n(n-1)p^{2} + np - n^{2}p^{2} = np - np^{2} = npq$$\n\n**Result: $E(X) = np,\\; \\text{Var}(X) = npq$.**\n\n#### (b) Distribution function\nFor $0 \\le x \\le 2$:\n\n$$F(x) = \\int_{0}^{x} \\frac{t}{2}\\,dt = \\frac{x^{2}}{4}$$\n\n$$F(x) = \\begin{cases} 0, & x < 0 \\\\ \\dfrac{x^{2}}{4}, & 0 \\le x \\le 2 \\\\ 1, & x > 2 \\end{cases}$$\n\n$$P(X > 1) = 1 - F(1) = 1 - \\frac{1}{4} = \\frac{3}{4}$$\n\n#### (c) Poisson, $\\lambda = 2$\n\n**(i)** $P(X = 3) = \\dfrac{e^{-2}2^{3}}{3!} = \\dfrac{0.1353 \\times 8}{6} = 0.1804$.\n\n**(ii)** $P(X > 1) = 1 - P(0) - P(1) = 1 - e^{-2} - 2e^{-2} = 1 - 3e^{-2} = 1 - 0.4060 = 0.5940$.",
+      "key_points": [
+        "$E(X)=np$, $\\text{Var}(X)=npq$ via $E[X(X-1)]$",
+        "$F(x)=x^2/4$ on $[0,2]$; $P(X>1)=\\tfrac34$",
+        "Poisson $\\lambda=2$: $P(3)=0.1804$, $P(X>1)=0.5940$"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Cyclic group\n**Definition:** A group $G$ is **cyclic** if there exists an element $a \\in G$ (a *generator*) such that every element of $G$ is a power of $a$:\n\n$$G = \\langle a \\rangle = \\{ a^{n} : n \\in \\mathbb{Z} \\}.$$\n\n**Every cyclic group is abelian.** Let $G = \\langle a \\rangle$ and take any $x, y \\in G$. Then $x = a^{m}$ and $y = a^{n}$ for some integers $m, n$. Using the law of exponents,\n\n$$xy = a^{m}a^{n} = a^{m+n} = a^{n+m} = a^{n}a^{m} = yx.$$\n\nSince $xy = yx$ for all $x, y$, $G$ is abelian.\n\n**Example of order 6:** $(\\mathbb{Z}_{6}, +_{6}) = \\{0,1,2,3,4,5\\}$ is cyclic, generated by $1$ (also by $5$): $1,2,3,4,5,0$ are the successive multiples of $1$.\n\n#### (b) Prim's algorithm from $A$\nGrow the tree from $A$, repeatedly adding the cheapest edge that connects a tree vertex to a non-tree vertex.\n\n| Step | Tree vertices | Cheapest crossing edge | Added |\n|---|---|---|---|\n| 1 | $\\{A\\}$ | $A\\text{-}B = 2$ | $B$ |\n| 2 | $\\{A,B\\}$ | $B\\text{-}C = 3$ | $C$ |\n| 3 | $\\{A,B,C\\}$ | $B\\text{-}E = 5$ | $E$ |\n| 4 | $\\{A,B,C,E\\}$ | $A\\text{-}D = 6$ | $D$ |\n\n**MST edges:** $A\\text{-}B,\\; B\\text{-}C,\\; B\\text{-}E,\\; A\\text{-}D$.\n\n$$\\text{Total weight} = 2 + 3 + 5 + 6 = 16$$",
+      "key_points": [
+        "Cyclic: $G=\\langle a\\rangle$, all elements powers of one generator",
+        "Cyclic $\\Rightarrow$ abelian via $a^m a^n=a^{m+n}=a^n a^m$",
+        "Prim from $A$ gives MST weight $=16$"
+      ]
+    }
+  }
+}

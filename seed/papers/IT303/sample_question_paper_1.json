@@ -1,0 +1,632 @@
+{
+  "subject_code": "IT303",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "A Finite State Machine (FSM) is formally defined as a 5-tuple. Which of the following is NOT a component of this 5-tuple?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "A finite set of states"
+        },
+        {
+          "key": "b",
+          "text": "A finite input alphabet"
+        },
+        {
+          "key": "c",
+          "text": "A stack memory"
+        },
+        {
+          "key": "d",
+          "text": "A transition function"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "In a Moore machine, the output depends on:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "The current state and the input symbol"
+        },
+        {
+          "key": "b",
+          "text": "The current state only"
+        },
+        {
+          "key": "c",
+          "text": "The input symbol only"
+        },
+        {
+          "key": "d",
+          "text": "The previous state and current input"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Which of the following is true about a Deterministic Finite Automaton (DFA)?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "A DFA can be in multiple states at the same time"
+        },
+        {
+          "key": "b",
+          "text": "A DFA has exactly one transition for each input symbol in each state"
+        },
+        {
+          "key": "c",
+          "text": "A DFA can have $\\varepsilon$-transitions"
+        },
+        {
+          "key": "d",
+          "text": "A DFA requires a stack for operation"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Regular expressions are closed under which of the following operations?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Union only"
+        },
+        {
+          "key": "b",
+          "text": "Concatenation only"
+        },
+        {
+          "key": "c",
+          "text": "Kleene star only"
+        },
+        {
+          "key": "d",
+          "text": "All of the mentioned"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "What is the primary use of the Pumping Lemma for regular languages?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L4",
+      "options": [
+        {
+          "key": "a",
+          "text": "To prove that a language is regular"
+        },
+        {
+          "key": "b",
+          "text": "To prove that a language is non-regular"
+        },
+        {
+          "key": "c",
+          "text": "To minimize a DFA"
+        },
+        {
+          "key": "d",
+          "text": "To convert NFA to DFA"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "A production of the form $A \\to B$, where both $A$ and $B$ are non-terminals, is called:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Null production"
+        },
+        {
+          "key": "b",
+          "text": "Unit production"
+        },
+        {
+          "key": "c",
+          "text": "Chomsky Normal Form"
+        },
+        {
+          "key": "d",
+          "text": "Greibach Normal Form"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "A Push-down Automaton (PDA) uses which data structure?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Queue"
+        },
+        {
+          "key": "b",
+          "text": "Linked List"
+        },
+        {
+          "key": "c",
+          "text": "Stack"
+        },
+        {
+          "key": "d",
+          "text": "Hash Table"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "Context-free grammars (CFG) are NOT closed under:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L4",
+      "options": [
+        {
+          "key": "a",
+          "text": "Union"
+        },
+        {
+          "key": "b",
+          "text": "Concatenation"
+        },
+        {
+          "key": "c",
+          "text": "Intersection"
+        },
+        {
+          "key": "d",
+          "text": "Kleene star"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "In the Chomsky hierarchy, Type 2 grammars generate:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Regular languages"
+        },
+        {
+          "key": "b",
+          "text": "Context-free languages"
+        },
+        {
+          "key": "c",
+          "text": "Context-sensitive languages"
+        },
+        {
+          "key": "d",
+          "text": "Recursively enumerable languages"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "A Turing machine is:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "A real physical machine"
+        },
+        {
+          "key": "b",
+          "text": "An abstract/hypothetical machine"
+        },
+        {
+          "key": "c",
+          "text": "A finite automaton with output"
+        },
+        {
+          "key": "d",
+          "text": "A pushdown automaton with two stacks"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "The Halting Problem is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "Decidable"
+        },
+        {
+          "key": "b",
+          "text": "Undecidable"
+        },
+        {
+          "key": "c",
+          "text": "Semi-decidable only for DFA"
+        },
+        {
+          "key": "d",
+          "text": "Solvable in polynomial time"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "The basic limitation of a Finite Automaton is that:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "It cannot remember arbitrarily large amounts of information"
+        },
+        {
+          "key": "b",
+          "text": "It sometimes recognizes grammars that are not regular"
+        },
+        {
+          "key": "c",
+          "text": "It can recognize all types of grammar"
+        },
+        {
+          "key": "d",
+          "text": "It sometimes fails to recognize regular grammar"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "State and prove Arden's Theorem.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Using the Pumping Lemma, prove that the language $L = \\{a^n b^n \\mid n \\geq 1\\}$ is not regular.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "What is meant by an ambiguous grammar? Explain with a suitable example.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Obtain a CFG for the language $L = \\{a^n b^n c^m \\mid n \\geq 1, m \\geq 1\\}$.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Compare Moore machine and Mealy machine. List at least four differences.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Explain the Chomsky Hierarchy with examples for each type. [7]\n(b) Design a DFA to accept strings of 0's and 1's which, when interpreted as binary numbers, would be divisible by 3. [8]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Convert the following NFA to an equivalent DFA. Write the transition table for both automata. [8]\n\nNFA transition table:\n| State | 0 | 1 |\n|-------|-----|-----|\n| →$q_0$ | $\\{q_0, q_1\\}$ | $\\{q_0\\}$ |\n| $q_1$ | $\\{q_2\\}$ | $\\{q_1\\}$ |\n| $q_2$ | $\\{q_3\\}$ | $\\{q_3\\}$ |\n| $*q_3$ | $\\emptyset$ | $\\{q_2\\}$ |\n\n(b) State the Myhill-Nerode Theorem and explain its significance. [7]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Convert the following grammar into Chomsky Normal Form (CNF): [8]\n$S \\to aAbB$\n$A \\to aA \\mid a$\n$B \\to bB \\mid b$\n\n(b) Explain the Pumping Lemma for Context-Free Languages. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Define Pushdown Automaton (PDA). Design a PDA to accept the language $L = \\{a^nb^n \\mid n \\geq 1\\}$ by empty stack. [8]\n(b) Write short notes on Recursive and Recursively Enumerable Languages. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Define a Turing Machine. Design a Turing machine to recognize the language $L = \\{a^nb^n \\mid n \\geq 1\\}$. [8]\n(b) Explain Church's Thesis and the concept of a Universal Turing Machine. [7]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "c",
+      "solution": "A Finite State Machine (FSM) is defined as a 5-tuple $(Q, \\Sigma, \\delta, q_0, F)$ where:\n\n- $Q$ = finite set of states\n- $\\Sigma$ = finite input alphabet\n- $\\delta$ = transition function\n- $q_0$ = initial state\n- $F$ = set of final/accepting states\n\nA **stack memory** is not part of an FSM. A stack is a component of a **Pushdown Automaton (PDA)**, not a basic finite automaton. FSMs have finite memory encoded only in their states.",
+      "key_points": [
+        "FSM is a 5-tuple: $(Q, \\Sigma, \\delta, q_0, F)$",
+        "Stack memory belongs to PDA, not FSM",
+        "FSM has no external memory — only states"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "In a **Moore machine**, the output is associated with **states**, not transitions. Therefore, the output depends solely on the **current state**.\n\nThis is the key difference between Moore and Mealy machines:\n- **Moore machine**: Output = $\\lambda(q)$ — function of current state only\n- **Mealy machine**: Output = $\\lambda(q, x)$ — function of current state and current input\n\nSince Moore's output is determined by the state, a Moore machine always has one more state than the equivalent Mealy machine.",
+      "key_points": [
+        "Moore machine output depends on current state only: $\\lambda(q)$",
+        "Mealy machine output depends on state and input: $\\lambda(q, x)$"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "A **Deterministic Finite Automaton (DFA)** has the defining property that for every state and every input symbol, there is **exactly one** transition.\n\nFormally, the transition function is: $\\delta: Q \\times \\Sigma \\to Q$\n\nThis means:\n- **(a) Wrong**: Being in multiple states simultaneously is a property of **NFA**, not DFA.\n- **(b) Correct**: DFA has exactly one transition per (state, input) pair.\n- **(c) Wrong**: $\\varepsilon$-transitions exist only in NFA with $\\varepsilon$-moves.\n- **(d) Wrong**: A stack is used in PDA, not DFA.",
+      "key_points": [
+        "DFA transition function: $\\delta: Q \\times \\Sigma \\to Q$ (exactly one next state)",
+        "NFA allows multiple transitions; DFA does not"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "d",
+      "solution": "**Regular languages** (and hence regular expressions) are closed under:\n\n- **Union**: If $L_1$ and $L_2$ are regular, then $L_1 \\cup L_2$ is regular\n- **Concatenation**: If $L_1$ and $L_2$ are regular, then $L_1 \\cdot L_2$ is regular\n- **Kleene star**: If $L$ is regular, then $L^*$ is regular\n\nThey are also closed under intersection, complement, difference, and reversal. These three operations (union, concatenation, Kleene star) form the basis of regular expression notation.",
+      "key_points": [
+        "Regular languages are closed under union, concatenation, and Kleene star",
+        "Also closed under intersection, complement, and reversal"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "The **Pumping Lemma for regular languages** is used as a **proof by contradiction** tool to show that a given language is **not regular**.\n\nThe lemma states: If $L$ is a regular language, then there exists a pumping length $p$ such that any string $w \\in L$ with $|w| \\geq p$ can be split into $w = xyz$ where:\n1. $|y| > 0$\n2. $|xy| \\leq p$\n3. For all $i \\geq 0$, $xy^iz \\in L$\n\nIf we can find a string where pumping fails, the language is **not regular**. Note: the Pumping Lemma **cannot** be used to prove a language *is* regular — it is a necessary condition, not sufficient.",
+      "key_points": [
+        "Pumping Lemma proves a language is NOT regular (proof by contradiction)",
+        "It cannot prove a language IS regular",
+        "String is split into $w = xyz$ with $|y| > 0$ and $|xy| \\leq p$"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "b",
+      "solution": "A **unit production** is a production of the form $A \\to B$, where both $A$ and $B$ are non-terminal symbols.\n\nKey definitions:\n- **Null production (ε-production)**: $A \\to \\varepsilon$ — produces the empty string\n- **Unit production**: $A \\to B$ — single non-terminal on the right side\n- **CNF**: Productions of the form $A \\to BC$ or $A \\to a$\n- **GNF**: Productions of the form $A \\to a\\alpha$ where $a$ is terminal and $\\alpha$ is a string of non-terminals\n\nUnit productions are removed during the simplification of context-free grammars.",
+      "key_points": [
+        "Unit production: $A \\to B$ (single non-terminal on RHS)",
+        "Null production: $A \\to \\varepsilon$",
+        "Unit productions are removed during CFG simplification"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "A **Pushdown Automaton (PDA)** is essentially a finite automaton equipped with an additional **stack** memory. The stack provides the PDA with the ability to recognize **context-free languages**, which finite automata cannot.\n\nThe PDA is formally defined as a 7-tuple $(Q, \\Sigma, \\Gamma, \\delta, q_0, Z_0, F)$ where $\\Gamma$ is the stack alphabet and $Z_0$ is the initial stack symbol.\n\nThe stack follows **LIFO (Last In, First Out)** order, allowing the PDA to push and pop symbols. This is what enables it to match constructs like balanced parentheses or $a^nb^n$.",
+      "key_points": [
+        "PDA uses a stack (LIFO) data structure",
+        "PDA = Finite Automaton + Stack",
+        "PDA recognizes context-free languages"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "c",
+      "solution": "**Context-free languages (CFLs)** are closed under:\n- **Union**: $L_1 \\cup L_2$ is CFL if both are CFL\n- **Concatenation**: $L_1 \\cdot L_2$ is CFL if both are CFL\n- **Kleene star**: $L^*$ is CFL if $L$ is CFL\n\nHowever, CFLs are **NOT** closed under:\n- **Intersection**: The intersection of two CFLs may not be a CFL\n- **Complement**: The complement of a CFL may not be a CFL\n\nClassic counterexample: $L_1 = \\{a^nb^nc^m\\}$ and $L_2 = \\{a^mb^nc^n\\}$ are both CFL, but $L_1 \\cap L_2 = \\{a^nb^nc^n\\}$ is not context-free.",
+      "key_points": [
+        "CFLs are closed under union, concatenation, and Kleene star",
+        "CFLs are NOT closed under intersection and complement",
+        "$\\{a^nb^nc^n\\}$ is the classic non-CFL example"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "The **Chomsky hierarchy** classifies grammars into four types:\n\n| Type | Grammar | Language | Recognizer |\n|------|---------|----------|------------|\n| Type 0 | Unrestricted | Recursively Enumerable | Turing Machine |\n| Type 1 | Context-Sensitive | Context-Sensitive | Linear Bounded Automaton |\n| Type 2 | Context-Free | Context-Free | Pushdown Automaton |\n| Type 3 | Regular | Regular | Finite Automaton |\n\n**Type 2** grammars are context-free grammars (CFG) where every production is of the form $A \\to \\alpha$, with $A$ being a single non-terminal and $\\alpha$ being any string of terminals and non-terminals.",
+      "key_points": [
+        "Type 2 = Context-Free Grammar → recognized by PDA",
+        "Chomsky hierarchy: Type 0 ⊃ Type 1 ⊃ Type 2 ⊃ Type 3"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "A **Turing machine** is an **abstract (hypothetical) mathematical model** of computation proposed by Alan Turing in 1936. It is not a physical machine.\n\nA Turing machine consists of:\n- An **infinite tape** divided into cells\n- A **tape head** that reads/writes symbols and moves left or right\n- A **finite state control**\n- A **transition function**\n\nDespite its simplicity, a Turing machine can simulate any algorithm. This is formalized in the **Church-Turing thesis**, which states that any effectively computable function can be computed by a Turing machine.",
+      "key_points": [
+        "Turing machine is an abstract/hypothetical model of computation",
+        "It has an infinite tape, finite control, and a read/write head",
+        "Church-Turing thesis: TM can compute any effectively computable function"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "The **Halting Problem** is the problem of determining, given a Turing machine $M$ and an input $w$, whether $M$ will eventually halt on $w$ or run forever.\n\nAlan Turing proved in 1936 that the Halting Problem is **undecidable** — there is no Turing machine that can solve it for all possible inputs. The proof uses a **diagonalization argument** (proof by contradiction).\n\nNote: The Halting Problem is **semi-decidable** (recursively enumerable) — if a TM halts, we can detect it, but if it loops forever, we cannot always detect that.",
+      "key_points": [
+        "The Halting Problem is undecidable",
+        "Proved by Turing using diagonalization/contradiction",
+        "It is semi-decidable (recursively enumerable) but not decidable"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "a",
+      "solution": "The fundamental limitation of a **Finite Automaton** is that it has a **finite number of states** and **no external memory**. This means it **cannot remember arbitrarily large amounts of information**.\n\nFor example, a finite automaton cannot count to arbitrary numbers. This is why it cannot recognize languages like $L = \\{a^nb^n \\mid n \\geq 1\\}$, which requires remembering how many $a$'s were seen to match with $b$'s.\n\nThe FA can only use its finite set of states to \"remember\" information, which limits the complexity of patterns it can recognize to **regular languages** (Type 3 in Chomsky hierarchy).",
+      "key_points": [
+        "FA cannot remember arbitrarily large amounts of information",
+        "FA has no external memory — only finite states",
+        "This limits FA to recognizing only regular languages"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### Statement of Arden's Theorem\n\nIf $P$ and $Q$ are two regular expressions over alphabet $\\Sigma$, and if $P$ does not contain $\\varepsilon$ (empty string), then the equation:\n\n$$R = Q + RP$$\n\nhas a **unique solution**:\n\n$$R = QP^*$$\n\n#### Proof\n\n**To prove:** $R = QP^*$ is a solution of $R = Q + RP$.\n\nSubstitute $R = QP^*$ in the RHS:\n\n$$Q + RP = Q + QP^* \\cdot P = Q + QP^+$$\n\n$$= Q(\\varepsilon + P^+) = QP^*$$\n\nSince $\\varepsilon + P^+ = P^*$ by definition of Kleene star.\n\nThus $RHS = QP^* = R = LHS$. Hence $R = QP^*$ is a solution. ✓\n\n**Uniqueness:** Suppose $R = S$ is another solution. Then:\n\n$$S = Q + SP$$\n\nSubstituting repeatedly:\n$$S = Q + (Q + SP)P = Q + QP + SP^2$$\n$$= Q + QP + QP^2 + SP^3$$\n$$\\vdots$$\n$$= Q(\\varepsilon + P + P^2 + \\cdots + P^n) + SP^{n+1}$$\n\nAs $n \\to \\infty$ and since $P$ does not contain $\\varepsilon$, $SP^{n+1} \\to \\emptyset$:\n\n$$S = Q(\\varepsilon + P + P^2 + \\cdots) = QP^*$$\n\nHence the solution is **unique**.",
+      "key_points": [
+        "Arden's Theorem: $R = Q + RP$ has unique solution $R = QP^*$",
+        "Condition: $P$ must not contain $\\varepsilon$",
+        "Used to convert FA to regular expressions via state equations",
+        "Proof uses substitution and Kleene star definition"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "**To prove:** $L = \\{a^nb^n \\mid n \\geq 1\\}$ is not regular.\n\n**Proof by contradiction using Pumping Lemma:**\n\n**Step 1:** Assume $L$ is regular. Then by the Pumping Lemma, there exists a pumping length $p \\geq 1$.\n\n**Step 2:** Choose $w = a^pb^p \\in L$. Clearly $|w| = 2p \\geq p$.\n\n**Step 3:** By the Pumping Lemma, $w$ can be decomposed as $w = xyz$ where:\n1. $|y| > 0$\n2. $|xy| \\leq p$\n3. For all $i \\geq 0$, $xy^iz \\in L$\n\n**Step 4:** Since $|xy| \\leq p$ and the first $p$ characters of $w$ are all $a$'s, both $x$ and $y$ consist entirely of $a$'s. Let $y = a^k$ where $k \\geq 1$.\n\n**Step 5:** Consider pumping with $i = 2$:\n\n$$xy^2z = a^{p+k}b^p$$\n\nSince $k \\geq 1$, we have $p + k > p$, so the number of $a$'s is not equal to the number of $b$'s.\n\nTherefore $xy^2z \\notin L$. This **contradicts** the Pumping Lemma.\n\n**Conclusion:** Our assumption is wrong. Hence $L = \\{a^nb^n\\}$ is **not regular**. ∎",
+      "key_points": [
+        "Proof by contradiction: assume $L$ is regular, find contradiction",
+        "Choose $w = a^pb^p$ of length $2p \\geq p$",
+        "Since $|xy| \\leq p$, $y$ contains only $a$'s",
+        "Pumping $y$ changes count of $a$'s but not $b$'s → contradiction"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Definition\n\nA context-free grammar $G$ is said to be **ambiguous** if there exists at least one string $w \\in L(G)$ for which there are **two or more different leftmost derivations** (or equivalently, two or more distinct parse/derivation trees).\n\nIf every string has a unique leftmost derivation, the grammar is **unambiguous**.\n\n#### Example\n\nConsider the grammar:\n$$S \\to S + S \\mid S \\times S \\mid a$$\n\nFor the string $w = a + a \\times a$, there are **two distinct leftmost derivations**:\n\n**Derivation 1** (+ first):\n$$S \\Rightarrow S + S \\Rightarrow a + S \\Rightarrow a + S \\times S \\Rightarrow a + a \\times S \\Rightarrow a + a \\times a$$\n\nThis parses as: $a + (a \\times a)$\n\n**Derivation 2** ($\\times$ first):\n$$S \\Rightarrow S \\times S \\Rightarrow S + S \\times S \\Rightarrow a + S \\times S \\Rightarrow a + a \\times S \\Rightarrow a + a \\times a$$\n\nThis parses as: $(a + a) \\times a$\n\nSince the same string has two different parse trees, the grammar is **ambiguous**.\n\n**Significance:** Ambiguity in grammars causes problems in compiler design since it leads to multiple interpretations of the same expression.",
+      "key_points": [
+        "Ambiguous grammar: a string has two or more distinct leftmost derivations (or parse trees)",
+        "Example: $S \\to S + S \\mid S \\times S \\mid a$ is ambiguous for $a + a \\times a$",
+        "Ambiguity leads to multiple interpretations — problematic in compilers",
+        "Some CFLs are inherently ambiguous (no unambiguous grammar exists)"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "**Language:** $L = \\{a^nb^nc^m \\mid n \\geq 1, m \\geq 1\\}$\n\nThe language has two parts:\n1. $a^nb^n$ — equal number of $a$'s and $b$'s ($n \\geq 1$)\n2. $c^m$ — one or more $c$'s ($m \\geq 1$)\n\nWe can construct the CFG by handling each part with a separate non-terminal.\n\n**CFG:**\n$$S \\to AB$$\n$$A \\to aAb \\mid ab$$\n$$B \\to cB \\mid c$$\n\n**Verification:**\n\nFor the string $aabbcc$ ($n=2, m=2$):\n$$S \\Rightarrow AB \\Rightarrow aAbB \\Rightarrow aabbB \\Rightarrow aabbcB \\Rightarrow aabbcc \\checkmark$$\n\nFor the string $abc$ ($n=1, m=1$):\n$$S \\Rightarrow AB \\Rightarrow abB \\Rightarrow abc \\checkmark$$\n\n**Explanation:**\n- Non-terminal $A$ generates $a^nb^n$ by recursively adding matching $a$ and $b$ on either side\n- Non-terminal $B$ generates $c^m$ by recursively adding $c$'s\n- $S \\to AB$ concatenates both parts",
+      "key_points": [
+        "Split the language into independent parts: $a^nb^n$ and $c^m$",
+        "$A \\to aAb \\mid ab$ generates equal $a$'s and $b$'s",
+        "$B \\to cB \\mid c$ generates one or more $c$'s",
+        "$S \\to AB$ concatenates both parts"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "#### Moore Machine vs Mealy Machine\n\n| Feature | Moore Machine | Mealy Machine |\n|---------|--------------|---------------|\n| **Output depends on** | Current state only | Current state and current input |\n| **Output function** | $\\lambda: Q \\to \\Delta$ | $\\lambda: Q \\times \\Sigma \\to \\Delta$ |\n| **Tuple** | 6-tuple $(Q, \\Sigma, \\Delta, \\delta, \\lambda, q_0)$ | 6-tuple $(Q, \\Sigma, \\Delta, \\delta, \\lambda, q_0)$ |\n| **Output associated with** | States | Transitions |\n| **Number of states** | Generally more states | Generally fewer states |\n| **Output timing** | Output changes at clock edge (synchronous) | Output can change asynchronously with input |\n| **Output for input of length $n$** | Produces $n+1$ outputs (including initial state output) | Produces $n$ outputs |\n| **Hardware complexity** | Simpler output logic | More complex output logic |\n\n**Equivalence:** For every Moore machine, there exists an equivalent Mealy machine, and vice versa. However, a Moore machine typically requires more states than the equivalent Mealy machine.\n\n**Conversion note:** When converting Moore to Mealy, the output is moved from the next state to the transition. When converting Mealy to Moore, states may need to be split if the same state has different outputs for different incoming transitions.",
+      "key_points": [
+        "Moore: output = $\\lambda(q)$ (state-based); Mealy: output = $\\lambda(q, x)$ (transition-based)",
+        "Moore generally requires more states than equivalent Mealy",
+        "Moore produces $n+1$ outputs for input length $n$; Mealy produces $n$",
+        "Every Moore machine has an equivalent Mealy machine and vice versa"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "**(a) Chomsky Hierarchy [7 marks]**\n\nThe **Chomsky hierarchy** is a containment hierarchy of classes of formal grammars, proposed by Noam Chomsky in 1956. It consists of four levels:\n\n| Type | Grammar Name | Production Form | Language Class | Recognizer |\n|------|-------------|-----------------|---------------|------------|\n| 0 | Unrestricted | $\\alpha \\to \\beta$ (no restriction) | Recursively Enumerable | Turing Machine |\n| 1 | Context-Sensitive | $\\alpha A \\beta \\to \\alpha \\gamma \\beta$, $|\\gamma| \\geq 1$ | Context-Sensitive | Linear Bounded Automaton |\n| 2 | Context-Free | $A \\to \\gamma$ | Context-Free | Pushdown Automaton |\n| 3 | Regular | $A \\to aB$ or $A \\to a$ | Regular | Finite Automaton |\n\n**Examples:**\n\n- **Type 3 (Regular):** $L = \\{a^n \\mid n \\geq 1\\}$ — recognized by FA, generated by $S \\to aS \\mid a$\n- **Type 2 (Context-Free):** $L = \\{a^nb^n \\mid n \\geq 1\\}$ — recognized by PDA, generated by $S \\to aSb \\mid ab$\n- **Type 1 (Context-Sensitive):** $L = \\{a^nb^nc^n \\mid n \\geq 1\\}$ — recognized by LBA\n- **Type 0 (Unrestricted):** Any recursively enumerable language recognized by a Turing machine\n\n**Containment:** Type 3 $\\subset$ Type 2 $\\subset$ Type 1 $\\subset$ Type 0\n\nEvery regular language is context-free, every CFL is context-sensitive, and every CSL is recursively enumerable.\n\n---\n\n**(b) DFA for Divisibility by 3 [8 marks]**\n\nWhen a binary string is read left to right, each new bit updates the value as:\n$$\\text{new\\_value} = 2 \\times \\text{old\\_value} + \\text{current\\_bit}$$\n\nWe track $\\text{value} \\mod 3$. The three possible remainders give us **3 states**: $q_0$ (remainder 0), $q_1$ (remainder 1), $q_2$ (remainder 2).\n\n**Transition function:**\n\n| Present State (remainder) | Input 0 | Input 1 |\n|---|---|---|\n| $q_0$ (rem = 0) | $q_0$ | $q_1$ |\n| $q_1$ (rem = 1) | $q_2$ | $q_0$ |\n| $q_2$ (rem = 2) | $q_1$ | $q_2$ |\n\n**Derivation of transitions:**\n- From $q_0$ (rem 0): input 0 → $2(0)+0 = 0 \\mod 3 = 0$ → $q_0$; input 1 → $2(0)+1 = 1 \\mod 3 = 1$ → $q_1$\n- From $q_1$ (rem 1): input 0 → $2(1)+0 = 2 \\mod 3 = 2$ → $q_2$; input 1 → $2(1)+1 = 3 \\mod 3 = 0$ → $q_0$\n- From $q_2$ (rem 2): input 0 → $2(2)+0 = 4 \\mod 3 = 1$ → $q_1$; input 1 → $2(2)+1 = 5 \\mod 3 = 2$ → $q_2$\n\n**Start state:** $q_0$\n**Accepting state:** $q_0$ (remainder = 0 means divisible by 3)\n\n**Verification:**\n- String \"110\" (decimal 6): $q_0 \\xrightarrow{1} q_1 \\xrightarrow{1} q_0 \\xrightarrow{0} q_0$ ✓ (6 mod 3 = 0)\n- String \"101\" (decimal 5): $q_0 \\xrightarrow{1} q_1 \\xrightarrow{0} q_2 \\xrightarrow{1} q_2$ ✗ (5 mod 3 ≠ 0)",
+      "key_points": [
+        "Chomsky hierarchy: Type 0 ⊃ Type 1 ⊃ Type 2 ⊃ Type 3",
+        "Each type has a corresponding recognizer: TM, LBA, PDA, FA",
+        "DFA for divisibility by 3 uses 3 states representing remainder 0, 1, 2",
+        "Transition rule: new remainder = $(2 \\times \\text{old} + \\text{bit}) \\mod 3$"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "**(a) NFA to DFA Conversion [8 marks]**\n\nUsing the **subset construction** method:\n\n**Step 1:** Start state of DFA = $\\{q_0\\}$\n\n**Step 2:** Compute transitions for each subset:\n\n| DFA State | Input 0 | Input 1 |\n|-----------|---------|----------|\n| $\\{q_0\\}$ | $\\{q_0, q_1\\}$ | $\\{q_0\\}$ |\n| $\\{q_0, q_1\\}$ | $\\{q_0, q_1, q_2\\}$ | $\\{q_0, q_1\\}$ |\n| $\\{q_0, q_1, q_2\\}$ | $\\{q_0, q_1, q_2, q_3\\}$ | $\\{q_0, q_1, q_3\\}$ |\n| $\\{q_0, q_1, q_2, q_3\\}$ | $\\{q_0, q_1, q_2, q_3\\}$ | $\\{q_0, q_1, q_2, q_3\\}$ |\n| $\\{q_0, q_1, q_3\\}$ | $\\{q_0, q_1, q_2\\}$ | $\\{q_0, q_1, q_2\\}$ |\n\n**Step 3:** Working for each state:\n- $\\delta(\\{q_0\\}, 0) = \\delta(q_0, 0) = \\{q_0, q_1\\}$\n- $\\delta(\\{q_0\\}, 1) = \\delta(q_0, 1) = \\{q_0\\}$\n- $\\delta(\\{q_0, q_1\\}, 0) = \\delta(q_0, 0) \\cup \\delta(q_1, 0) = \\{q_0, q_1\\} \\cup \\{q_2\\} = \\{q_0, q_1, q_2\\}$\n- $\\delta(\\{q_0, q_1\\}, 1) = \\delta(q_0, 1) \\cup \\delta(q_1, 1) = \\{q_0\\} \\cup \\{q_1\\} = \\{q_0, q_1\\}$\n- $\\delta(\\{q_0, q_1, q_2\\}, 0) = \\{q_0, q_1\\} \\cup \\{q_2\\} \\cup \\{q_3\\} = \\{q_0, q_1, q_2, q_3\\}$\n- $\\delta(\\{q_0, q_1, q_2\\}, 1) = \\{q_0\\} \\cup \\{q_1\\} \\cup \\{q_3\\} = \\{q_0, q_1, q_3\\}$\n- $\\delta(\\{q_0, q_1, q_2, q_3\\}, 0) = \\{q_0, q_1\\} \\cup \\{q_2\\} \\cup \\{q_3\\} \\cup \\emptyset = \\{q_0, q_1, q_2, q_3\\}$\n- $\\delta(\\{q_0, q_1, q_2, q_3\\}, 1) = \\{q_0\\} \\cup \\{q_1\\} \\cup \\{q_3\\} \\cup \\{q_2\\} = \\{q_0, q_1, q_2, q_3\\}$\n- $\\delta(\\{q_0, q_1, q_3\\}, 0) = \\{q_0, q_1\\} \\cup \\{q_2\\} \\cup \\emptyset = \\{q_0, q_1, q_2\\}$\n- $\\delta(\\{q_0, q_1, q_3\\}, 1) = \\{q_0\\} \\cup \\{q_1\\} \\cup \\{q_2\\} = \\{q_0, q_1, q_2\\}$\n\n**Accepting states** of DFA: Any state containing $q_3$, i.e., $\\{q_0, q_1, q_2, q_3\\}$ and $\\{q_0, q_1, q_3\\}$.\n\nRenaming: $A = \\{q_0\\}$, $B = \\{q_0,q_1\\}$, $C = \\{q_0,q_1,q_2\\}$, $D = \\{q_0,q_1,q_2,q_3\\}$, $E = \\{q_0,q_1,q_3\\}$\n\n| DFA State | 0 | 1 | Accepting? |\n|---|---|---|---|\n| →A | B | A | No |\n| B | C | B | No |\n| C | D | E | No |\n| *D | D | D | Yes |\n| *E | C | C | Yes |\n\n---\n\n**(b) Myhill-Nerode Theorem [7 marks]**\n\n**Statement:** A language $L$ over alphabet $\\Sigma$ is regular if and only if the equivalence relation $\\equiv_L$ (called the Myhill-Nerode relation) has a **finite number of equivalence classes**.\n\nThe relation is defined as: Two strings $x$ and $y$ are equivalent ($x \\equiv_L y$) if for every string $z \\in \\Sigma^*$:\n$$xz \\in L \\iff yz \\in L$$\n\n**Significance:**\n\n1. **Characterization**: It provides a necessary and sufficient condition for a language to be regular, unlike the Pumping Lemma which gives only a necessary condition.\n\n2. **Minimum DFA**: The number of equivalence classes equals the number of states in the **minimum-state DFA** for $L$. This directly gives the minimal DFA.\n\n3. **Uniqueness**: It proves that the minimal DFA for a regular language is **unique** (up to isomorphism).\n\n4. **Non-regularity proofs**: It can be used to prove languages are not regular by showing infinitely many equivalence classes.\n\n**Example:** For $L = \\{a^nb^n\\}$, strings $a, a^2, a^3, \\ldots$ are all in different equivalence classes (since $a^i$ needs $b^i$ to be in $L$), giving infinitely many classes. Hence $L$ is not regular.",
+      "key_points": [
+        "Subset construction: DFA states are subsets of NFA states",
+        "DFA accepting states contain at least one NFA accepting state",
+        "Myhill-Nerode: $L$ is regular iff $\\equiv_L$ has finitely many equivalence classes",
+        "Number of equivalence classes = states in minimum DFA",
+        "Unlike Pumping Lemma, Myhill-Nerode gives necessary AND sufficient condition"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "**(a) Conversion to Chomsky Normal Form (CNF) [8 marks]**\n\nCNF requires every production to be of the form:\n- $A \\to BC$ (two non-terminals), or\n- $A \\to a$ (single terminal)\n\nGiven grammar:\n- $S \\to aAbB$\n- $A \\to aA \\mid a$\n- $B \\to bB \\mid b$\n\n**Step 1: Eliminate terminals mixed with non-terminals**\n\nIntroduce new non-terminals for terminals:\n- $C_a \\to a$\n- $C_b \\to b$\n\nReplace terminals in productions with length > 1:\n- $S \\to C_aAC_bB$\n- $A \\to C_aA \\mid a$\n- $B \\to C_bB \\mid b$\n\n**Step 2: Break productions with more than 2 non-terminals on RHS**\n\n$S \\to C_aAC_bB$ has 4 symbols. Break it down:\n- $S \\to C_aD_1$\n- $D_1 \\to AD_2$\n- $D_2 \\to C_bB$\n\n**Step 3: Final CNF grammar:**\n\n$$S \\to C_aD_1$$\n$$D_1 \\to AD_2$$\n$$D_2 \\to C_bB$$\n$$A \\to C_aA \\mid a$$\n$$B \\to C_bB \\mid b$$\n$$C_a \\to a$$\n$$C_b \\to b$$\n\n**Verification:** Every production is either $X \\to YZ$ or $X \\to t$ ✓\n\n---\n\n**(b) Pumping Lemma for Context-Free Languages [7 marks]**\n\n**Statement:** If $L$ is a context-free language, then there exists a constant $p$ (the pumping length) such that for any string $w \\in L$ with $|w| \\geq p$, $w$ can be written as:\n\n$$w = uvxyz$$\n\nwhere:\n1. $|vy| > 0$ (at least one of $v$ and $y$ is non-empty)\n2. $|vxy| \\leq p$\n3. For all $i \\geq 0$: $uv^ixy^iz \\in L$\n\n**Key differences from Pumping Lemma for regular languages:**\n- String is split into **5** parts (not 3)\n- **Two** portions ($v$ and $y$) are pumped simultaneously\n- The constraint is $|vxy| \\leq p$ (not $|xy| \\leq p$)\n\n**Application example:** To show $L = \\{a^nb^nc^n \\mid n \\geq 1\\}$ is not context-free:\n\nChoose $w = a^pb^pc^p$. For any decomposition $w = uvxyz$ with $|vxy| \\leq p$, the portion $vxy$ can span at most **two** of the three symbols $\\{a, b, c\\}$. Pumping $v$ and $y$ (i.e., $uv^2xy^2z$) will increase the count of at most two symbols while leaving the third unchanged, breaking the $a^nb^nc^n$ requirement.\n\nHence $\\{a^nb^nc^n\\}$ is not context-free. ∎",
+      "key_points": [
+        "CNF: Every production must be $A \\to BC$ or $A \\to a$",
+        "Steps: replace terminals, break long productions using new non-terminals",
+        "CFL Pumping Lemma: $w = uvxyz$ with $|vy| > 0$ and $|vxy| \\leq p$",
+        "Two portions $v$ and $y$ are pumped: $uv^ixy^iz \\in L$",
+        "$\\{a^nb^nc^n\\}$ is the classic non-CFL proved via this lemma"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "**(a) PDA Definition and Design [8 marks]**\n\n**Definition:** A Pushdown Automaton (PDA) is a 7-tuple:\n$$M = (Q, \\Sigma, \\Gamma, \\delta, q_0, Z_0, F)$$\n\nwhere:\n- $Q$ = finite set of states\n- $\\Sigma$ = input alphabet\n- $\\Gamma$ = stack alphabet\n- $\\delta: Q \\times (\\Sigma \\cup \\{\\varepsilon\\}) \\times \\Gamma \\to 2^{Q \\times \\Gamma^*}$ = transition function\n- $q_0$ = initial state\n- $Z_0 \\in \\Gamma$ = initial stack symbol\n- $F \\subseteq Q$ = set of final states\n\n**PDA for $L = \\{a^nb^n \\mid n \\geq 1\\}$ (acceptance by empty stack):**\n\n$M = (\\{q_0, q_1\\}, \\{a, b\\}, \\{Z_0, A\\}, \\delta, q_0, Z_0, \\emptyset)$\n\n**Transition function:**\n\n1. $\\delta(q_0, a, Z_0) = \\{(q_0, AZ_0)\\}$ — Push $A$ for first $a$\n2. $\\delta(q_0, a, A) = \\{(q_0, AA)\\}$ — Push $A$ for each subsequent $a$\n3. $\\delta(q_0, b, A) = \\{(q_1, \\varepsilon)\\}$ — On first $b$, pop $A$ and go to $q_1$\n4. $\\delta(q_1, b, A) = \\{(q_1, \\varepsilon)\\}$ — Pop $A$ for each $b$\n5. $\\delta(q_1, \\varepsilon, Z_0) = \\{(q_1, \\varepsilon)\\}$ — Pop $Z_0$ when all $b$'s matched\n\n**Working for $aabb$:**\n\n| Step | State | Remaining Input | Stack | Action |\n|------|-------|-----------------|-------|--------|\n| 1 | $q_0$ | $aabb$ | $Z_0$ | Read $a$, push $A$ |\n| 2 | $q_0$ | $abb$ | $AZ_0$ | Read $a$, push $A$ |\n| 3 | $q_0$ | $bb$ | $AAZ_0$ | Read $b$, pop $A$, go to $q_1$ |\n| 4 | $q_1$ | $b$ | $AZ_0$ | Read $b$, pop $A$ |\n| 5 | $q_1$ | $\\varepsilon$ | $Z_0$ | Pop $Z_0$ |\n| 6 | $q_1$ | $\\varepsilon$ | $\\varepsilon$ | **Stack empty → Accept** |\n\n---\n\n**(b) Recursive and Recursively Enumerable Languages [7 marks]**\n\n**Recursively Enumerable (RE) Language:**\n- A language $L$ is RE if there exists a Turing machine $M$ such that $M$ **halts and accepts** for every $w \\in L$\n- For $w \\notin L$, $M$ may either **reject** or **loop forever** (never halt)\n- Also called **Type 0** languages in Chomsky hierarchy\n- Example: The language of all valid Turing machine encodings\n\n**Recursive Language:**\n- A language $L$ is recursive (decidable) if there exists a Turing machine $M$ that **always halts** — it accepts every $w \\in L$ and rejects every $w \\notin L$\n- The TM always produces a definite yes/no answer\n- Example: All context-free languages are recursive\n\n**Key Differences:**\n\n| Property | Recursive | Recursively Enumerable |\n|----------|-----------|------------------------|\n| TM always halts? | Yes | Not necessarily |\n| For $w \\notin L$ | TM halts and rejects | TM may loop forever |\n| Closed under complement? | Yes | No |\n| Also called | Decidable | Semi-decidable |\n| Relationship | Recursive $\\subset$ RE | Superset of Recursive |\n\n**Important results:**\n- If $L$ and $\\overline{L}$ are both RE, then $L$ is recursive\n- The Halting Problem language is RE but not recursive\n- Every recursive language is RE, but not vice versa",
+      "key_points": [
+        "PDA is a 7-tuple with stack memory for context-free languages",
+        "For $a^nb^n$: push $A$ for each $a$, pop for each $b$, accept when stack empty",
+        "Recursive = TM always halts (decidable); RE = TM may loop on rejection",
+        "Recursive $\\subset$ RE; if $L$ and $\\overline{L}$ are both RE then $L$ is recursive"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "**(a) Turing Machine Definition and Design [8 marks]**\n\n**Definition:** A Turing Machine (TM) is a 7-tuple:\n$$M = (Q, \\Sigma, \\Gamma, \\delta, q_0, B, F)$$\n\nwhere:\n- $Q$ = finite set of states\n- $\\Sigma$ = input alphabet ($B \\notin \\Sigma$)\n- $\\Gamma$ = tape alphabet ($\\Sigma \\subseteq \\Gamma$, $B \\in \\Gamma$)\n- $\\delta: Q \\times \\Gamma \\to Q \\times \\Gamma \\times \\{L, R\\}$ = transition function\n- $q_0$ = initial state\n- $B$ = blank symbol\n- $F$ = set of final/accepting states\n\n**TM for $L = \\{a^nb^n \\mid n \\geq 1\\}$:**\n\n**Algorithm:**\n1. Mark (replace with $X$) the leftmost unmarked $a$\n2. Move right to find the leftmost unmarked $b$, mark it (replace with $Y$)\n3. Move left back to the position after the last $X$\n4. Repeat until all $a$'s are matched\n5. If all $a$'s and $b$'s are matched → Accept\n\n**States:** $q_0$ (start), $q_1$ (seeking $b$), $q_2$ (returning left), $q_3$ (checking completion), $q_f$ (accept)\n\n**Transition table:**\n\n| State | Symbol | Write | Move | Next State | Comment |\n|-------|--------|-------|------|------------|----------|\n| $q_0$ | $a$ | $X$ | $R$ | $q_1$ | Mark $a$ as $X$ |\n| $q_0$ | $Y$ | $Y$ | $R$ | $q_3$ | All $a$'s done, verify |\n| $q_1$ | $a$ | $a$ | $R$ | $q_1$ | Skip unmarked $a$'s |\n| $q_1$ | $Y$ | $Y$ | $R$ | $q_1$ | Skip marked $b$'s |\n| $q_1$ | $b$ | $Y$ | $L$ | $q_2$ | Mark $b$ as $Y$ |\n| $q_2$ | $a$ | $a$ | $L$ | $q_2$ | Move left over $a$'s |\n| $q_2$ | $Y$ | $Y$ | $L$ | $q_2$ | Move left over $Y$'s |\n| $q_2$ | $X$ | $X$ | $R$ | $q_0$ | Found last $X$, restart |\n| $q_3$ | $Y$ | $Y$ | $R$ | $q_3$ | Skip remaining $Y$'s |\n| $q_3$ | $B$ | $B$ | $R$ | $q_f$ | All matched → Accept |\n\n**Example trace for $aabb$:**\n$$q_0\\underline{a}abb \\vdash Xq_1\\underline{a}bb \\vdash Xaq_1\\underline{b}b \\vdash Xq_2\\underline{a}Yb \\vdash q_2X\\underline{a}Yb \\vdash Xq_0\\underline{a}Yb$$\n$$\\vdash XXq_1\\underline{Y}b \\vdash XXYq_1\\underline{b} \\vdash XXq_2\\underline{Y}Y \\vdash Xq_2\\underline{X}YY \\vdash XXq_0\\underline{Y}Y$$\n$$\\vdash XXYq_3\\underline{Y} \\vdash XXYYq_3\\underline{B} \\vdash \\text{Accept}$$\n\n---\n\n**(b) Church's Thesis and Universal Turing Machine [7 marks]**\n\n**Church's Thesis (Church-Turing Thesis):**\n\nChurch's thesis states that **every effectively computable function is computable by a Turing machine**. In other words, any computation that can be performed by any mechanical process (algorithm) can be performed by a Turing machine.\n\nKey points:\n- It is a **thesis** (hypothesis), not a theorem — it cannot be formally proved\n- It equates the informal notion of \"algorithm\" with the formal notion of Turing machine computation\n- Proposed independently by Alonzo Church (lambda calculus) and Alan Turing (Turing machines) in 1936\n- All known models of computation (lambda calculus, recursive functions, Post systems) are equivalent in power to Turing machines, supporting the thesis\n\n**Universal Turing Machine (UTM):**\n\nA Universal Turing Machine is a Turing machine that can **simulate any other Turing machine** on any input.\n\n- **Input to UTM:** An encoded description of a TM $M$ (denoted $\\langle M \\rangle$) and an input string $w$, written as $\\langle M, w \\rangle$\n- **Behavior:** The UTM reads $\\langle M \\rangle$, then simulates $M$ step by step on input $w$\n- **Output:** The UTM accepts $\\langle M, w \\rangle$ if and only if $M$ accepts $w$\n\n**Significance of UTM:**\n- It demonstrates that a **single fixed machine** can compute anything any TM can compute\n- It is the theoretical foundation of **stored-program computers** (modern computers)\n- It shows that the concept of a general-purpose computer is valid\n- It plays a crucial role in the proof of the **undecidability of the Halting Problem**",
+      "key_points": [
+        "TM is a 7-tuple with infinite tape, read/write head, and finite control",
+        "TM for $a^nb^n$: mark $a$ as $X$, find and mark corresponding $b$ as $Y$, repeat",
+        "Church's Thesis: every algorithm can be computed by a TM (unprovable hypothesis)",
+        "UTM simulates any TM given its description — foundation of general-purpose computing"
+      ]
+    }
+  }
+}
