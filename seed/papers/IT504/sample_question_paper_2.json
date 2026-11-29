@@ -1,0 +1,504 @@
+{
+  "subject_code": "IT504",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7",
+      "Module 8"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "The Turing Test evaluates a machine's ability to:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "compute faster than a human" },
+        { "key": "b", "text": "exhibit conversational behaviour indistinguishable from a human" },
+        { "key": "c", "text": "store more data than a human" },
+        { "key": "d", "text": "learn without any supervision" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "In the Missionaries and Cannibals problem, a state is **unsafe** when:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "the boat crosses the river empty" },
+        { "key": "b", "text": "cannibals outnumber missionaries on either bank" },
+        { "key": "c", "text": "all the missionaries are on the same bank" },
+        { "key": "d", "text": "the boat carries two people at once" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Bidirectional search reduces the time complexity of Breadth First Search from $O(b^{d})$ to approximately:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "$O(b^{d/2})$" },
+        { "key": "b", "text": "$O(b^{2d})$" },
+        { "key": "c", "text": "$O(d^{b})$" },
+        { "key": "d", "text": "$O(bd)$" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Greedy Best First Search orders its frontier using the evaluation function:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$f(n) = g(n)$" },
+        { "key": "b", "text": "$f(n) = h(n)$" },
+        { "key": "c", "text": "$f(n) = g(n) + h(n)$" },
+        { "key": "d", "text": "$f(n) = g(n) - h(n)$" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "In Simulated Annealing a worsening move is accepted with probability $e^{-\\Delta E / T}$. As the temperature $T$ falls, the algorithm:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "accepts more worsening moves" },
+        { "key": "b", "text": "accepts fewer worsening moves and behaves more like hill climbing" },
+        { "key": "c", "text": "stops using the objective function" },
+        { "key": "d", "text": "restarts from a random state" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "In a Genetic Algorithm, the operator that exchanges segments between two parent chromosomes is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Mutation" },
+        { "key": "b", "text": "Selection" },
+        { "key": "c", "text": "Crossover" },
+        { "key": "d", "text": "Elitism" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "With a perfect move ordering, Alpha-Beta pruning reduces the number of leaf nodes examined from $O(b^{d})$ to:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "$O(b^{d})$ — no reduction" },
+        { "key": "b", "text": "$O(b^{d/2})$" },
+        { "key": "c", "text": "$O(d^{b})$" },
+        { "key": "d", "text": "$O(b)$" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "Replacing $\\exists x\\, P(x)$ by $P(c)$, where $c$ is a brand new constant symbol, is called:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Universal instantiation" },
+        { "key": "b", "text": "Skolemization" },
+        { "key": "c", "text": "Unification" },
+        { "key": "d", "text": "Resolution" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "The most general unifier of $P(x, f(y))$ and $P(a, f(b))$ is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "$\\{x/a,\\; y/b\\}$" },
+        { "key": "b", "text": "$\\{x/b,\\; y/a\\}$" },
+        { "key": "c", "text": "$\\{x/f(y)\\}$" },
+        { "key": "d", "text": "The two expressions cannot be unified" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "In Conceptual Dependency theory, the primitive act that represents the transfer of an abstract relationship such as ownership is:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "PTRANS" },
+        { "key": "b", "text": "ATRANS" },
+        { "key": "c", "text": "MTRANS" },
+        { "key": "d", "text": "INGEST" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "In Dempster-Shafer theory, the basic probability assignment $m$ distributes belief over:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "single hypotheses only" },
+        { "key": "b", "text": "subsets of the frame of discernment" },
+        { "key": "c", "text": "the empty set only" },
+        { "key": "d", "text": "continuous probability density functions" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which activation function produces an output strictly within the open interval $(0, 1)$?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "ReLU" },
+        { "key": "b", "text": "Sigmoid" },
+        { "key": "c", "text": "tanh" },
+        { "key": "d", "text": "Step function" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "What is the Turing Test? Describe its setup and state the capabilities a machine must have in order to pass it. Distinguish between Weak AI, Strong AI and Super AI.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "State the Missionaries and Cannibals problem. Formulate it as a state-space search problem — state representation, initial state, goal state, operators and constraints — and give a complete valid solution sequence.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain Simulated Annealing. How does it escape a local maximum, and what role does the cooling schedule play? Compare Simulated Annealing with Hill Climbing search.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "For the game tree below the root is a MAX node, the second level holds MIN nodes $B_1, B_2$, the third level holds MAX nodes $C_1 \\ldots C_4$ and the leaves, read left to right, are $5, 2, 8, 4, 1, 7, 3, 6$. Each $C_i$ owns two consecutive leaves and each $B_j$ owns two consecutive $C_i$ nodes. Compute the minimax value at every internal node and state the move MAX should play.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "What is Conceptual Dependency? List its primitive acts and represent the sentence *'Ram gave Sita a book'* in CD notation. What is a Script? Explain the components of a script using the restaurant script as an example.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) What is Greedy Best First Search? Apply it to the graph below from start node S to goal node G, showing the OPEN and CLOSED lists at every step and the path returned. State whether the path is optimal and justify your answer.\nEdges with costs: S-A = 6, S-B = 2, A-C = 1, B-C = 3, B-D = 8, C-G = 7, D-G = 2.\nHeuristic values: $h(S) = 10$, $h(A) = 4$, $h(B) = 8$, $h(C) = 5$, $h(D) = 2$, $h(G) = 0$. [7]\n(b) Run A\\* on the same graph and compare the two algorithms on completeness, optimality and memory use. [4]\n(c) Explain how Iterative Deepening A\\* (IDA\\*) and Simplified Memory Bounded A\\* (SMA\\*) reduce the memory demand of A\\*. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Define a Constraint Satisfaction Problem in terms of variables, domains and constraints, and explain how map colouring is formulated as a CSP. [5]\n(b) Colour the map of Australia with three colours using backtracking search, with variable order WA, NT, SA, Q, NSW, V, T and value order Red, Green, Blue. The adjacencies are WA-NT, WA-SA, NT-SA, NT-Q, SA-Q, SA-NSW, SA-V, Q-NSW, NSW-V; Tasmania (T) has no neighbour. Show the constraint graph, every assignment, and state whether any backtracking is needed. [6]\n(c) Explain forward checking and the AC-3 arc consistency algorithm, and state how each reduces the amount of backtracking. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Outline the step-by-step execution cycle of a standard Genetic Algorithm, explaining encoding, fitness evaluation, selection, crossover, mutation and the termination condition. [5]\n(b) Maximise $f(x) = x^{2}$ where $x$ is an integer in the range $0$ to $31$, using a simple genetic algorithm with 5-bit binary encoding. Take the initial population $\\{01101,\\; 11000,\\; 01000,\\; 10011\\}$, use roulette wheel selection and single point crossover, and show one complete generation with the fitness value and selection probability of every individual. [7]\n(c) Explain the biological inspiration behind Ant Colony Optimization and how pheromone deposition and evaporation are mapped onto computational search. [3]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L5"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Compare propositional logic with first order predicate logic, and explain why propositional logic cannot express *'Every student who studies passes'*. [4]\n(b) Convert the following into well formed formulas of first order predicate logic: (i) All birds fly. (ii) Some students play cricket. (iii) Not all students like both Mathematics and Science. (iv) Every man respects his parents. [4]\n(c) Consider the knowledge base *'Every man is mortal. Socrates is a man.'* Convert it into clause form and prove $\\text{Mortal}(\\text{Socrates})$ by resolution refutation, showing the unifier at every step and deriving the empty clause. Then use answer extraction to find **who** is mortal. [7]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L5"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Explain the steps of Natural Language Processing — morphological analysis, syntactic analysis, semantic analysis, discourse integration and pragmatic analysis — with an example at each step, and list five applications of NLP. [7]\n(b) What is Dempster-Shafer theory? Explain the frame of discernment, the basic probability assignment, belief and plausibility, and state how it differs from Bayesian reasoning. [4]\n(c) Explain the structure of an artificial neuron. For inputs $x_1 = 0.5$ and $x_2 = 0.8$, weights $w_1 = 0.4$ and $w_2 = 0.7$ and bias $b = -0.3$, compute the net input and the output using the sigmoid activation function. [4]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L4"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "Alan Turing proposed the **Imitation Game** in 1950 to replace the unanswerable question *'Can machines think?'* with an operational test.\n\nA human **interrogator** communicates by text with two hidden participants — one human, one machine — and must decide which is which. If the interrogator cannot reliably tell them apart, the machine is said to have **passed**.\n\nThe test is purely **behavioural**: it says nothing about speed, storage or how the machine learned. It is about producing responses indistinguishable from a human's.\n\n- Option (a) — raw speed was never the criterion; computers already beat humans at arithmetic in 1950.\n- Option (c) — storage capacity is irrelevant to the test.\n- Option (d) — unsupervised learning is a machine learning paradigm, unconnected with the Turing Test.",
+      "key_points": [
+        "Proposed by Alan Turing in 1950 as the Imitation Game",
+        "An interrogator must distinguish a hidden human from a hidden machine by text alone",
+        "The criterion is behavioural indistinguishability, not speed or storage"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "The single constraint of the problem is that the missionaries must never be outnumbered:\n\n> On **either** bank, if any missionary is present, the number of cannibals there must not exceed the number of missionaries.\n\nFormally, with $(m, c)$ missionaries and cannibals on a bank, the state is safe when\n\n$$(m = 0) \\;\\text{ or }\\; (m \\geq c)$$\n\nNote that $m = 0$ is safe — any number of cannibals alone on a bank is fine, since there is nobody for them to harm.\n\n- Option (a) — the boat must carry at least one person to move, but an empty crossing is not the safety violation.\n- Option (c) — all three missionaries on one bank is perfectly legal; it occurs in the standard solution.\n- Option (d) — the boat holds up to two people by definition of the problem.",
+      "key_points": [
+        "Unsafe when cannibals outnumber missionaries on a bank that has at least one missionary",
+        "Safe condition per bank: $m = 0$ or $m \\geq c$",
+        "Cannibals alone on a bank are always safe"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "a",
+      "solution": "Bidirectional search runs **two simultaneous searches** — one forward from the start and one backward from the goal — and stops when the two frontiers meet.\n\nIf the solution is at depth $d$, each search only has to reach depth $d/2$:\n\n$$O(b^{d/2}) + O(b^{d/2}) = O(b^{d/2}) \\;\\ll\\; O(b^{d})$$\n\nFor $b = 10$ and $d = 6$ this is $2 \\times 10^{3} = 2000$ nodes instead of $10^{6}$ — a thousandfold saving.\n\n**Limitations:** the goal state must be explicitly known, the operators must be reversible so the backward search can run, and the space complexity stays $O(b^{d/2})$ because at least one frontier must be held in memory for the intersection test.",
+      "key_points": [
+        "Two searches, each only reaching depth $d/2$",
+        "Time falls from $O(b^{d})$ to $O(b^{d/2})$",
+        "Needs an explicit goal state and reversible operators; space is still $O(b^{d/2})$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "b",
+      "solution": "Greedy Best First Search expands the node that **looks** closest to the goal, using the heuristic alone:\n\n$$f(n) = h(n)$$\n\nIt ignores $g(n)$, the cost already paid, which is exactly why it is *greedy* — it takes the locally most attractive step without accounting for the price of getting there.\n\n| Algorithm | $f(n)$ | Optimal? |\n|---|---|---|\n| Uniform Cost Search | $g(n)$ | Yes |\n| Greedy Best First | $h(n)$ | **No** |\n| A\\* | $g(n) + h(n)$ | Yes, if $h$ admissible |\n\nGreedy Best First is usually fast but it can return an arbitrarily bad path, and without a closed list it is not even complete — it can loop.",
+      "key_points": [
+        "Greedy Best First uses $f(n) = h(n)$ only",
+        "It ignores $g(n)$, so it is fast but not optimal",
+        "A\\* adds $g(n)$ back and recovers optimality"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "Simulated Annealing accepts a worsening move with probability\n\n$$P = e^{-\\Delta E / T}$$\n\nwhere $\\Delta E > 0$ is the amount by which the move makes things worse and $T$ is the current temperature.\n\n- When $T$ is **high**, $-\\Delta E / T \\to 0$ so $P \\to 1$: almost every move is accepted and the search wanders freely, which is how it escapes local maxima.\n- When $T$ is **low**, $-\\Delta E / T \\to -\\infty$ so $P \\to 0$: bad moves are almost always rejected and the algorithm **degenerates into ordinary hill climbing**, settling into the basin it currently occupies.\n\nThe cooling schedule therefore moves the search smoothly from **exploration** to **exploitation**. If $T$ is lowered slowly enough, simulated annealing converges to the global optimum with probability approaching 1.",
+      "key_points": [
+        "$P = e^{-\\Delta E / T}$: high $T$ accepts almost anything, low $T$ accepts almost nothing",
+        "As $T \\rightarrow 0$ the method becomes plain hill climbing",
+        "The cooling schedule shifts the search from exploration to exploitation"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "**Crossover** (recombination) takes two parent chromosomes, chooses one or more cut points, and swaps the segments to produce offspring:\n\n```\nParent 1 : 0110|1          Child 1 : 0110|0\nParent 2 : 1100|0    -->   Child 2 : 1100|1\n```\n\nIt is the operator that **combines** good building blocks discovered in different individuals, and it is the main engine of a GA's search.\n\n| Operator | What it does |\n|---|---|\n| **Selection** | Chooses which individuals become parents, biased by fitness |\n| **Crossover** | Exchanges segments between two parents — recombination |\n| **Mutation** | Flips individual bits at a low rate, maintaining diversity |\n| **Elitism** | Carries the best individuals unchanged into the next generation |",
+      "key_points": [
+        "Crossover swaps segments between two parents at a cut point",
+        "It recombines good building blocks from different individuals",
+        "Mutation flips single bits; selection only chooses parents"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "b",
+      "solution": "With an ideal move ordering — the best move examined first at every node — Alpha-Beta needs to examine only\n\n$$O(b^{d/2}) = O\\big((\\sqrt{b})^{d}\\big)$$\n\nleaf nodes instead of $O(b^{d})$.\n\nThe practical meaning is that the **effective branching factor falls from $b$ to $\\sqrt{b}$**, so in the same amount of time the program can search **twice as deep**. For chess, $b \\approx 35$ becomes an effective $\\sqrt{35} \\approx 6$.\n\nWith a random move ordering the result is $O(b^{3d/4})$, still a substantial saving. This is why real game programs invest heavily in move ordering heuristics such as killer moves, transposition tables and iterative deepening.",
+      "key_points": [
+        "Perfect ordering gives $O(b^{d/2})$ leaves examined",
+        "The effective branching factor falls from $b$ to $\\sqrt{b}$, doubling the searchable depth",
+        "Random ordering still gives $O(b^{3d/4})$"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "**Skolemization** eliminates existential quantifiers during the conversion to clause form, by naming the object whose existence is asserted.\n\n- If $\\exists x$ lies outside the scope of any universal quantifier, $x$ is replaced by a brand new constant called a **Skolem constant**:\n\n$$\\exists x\\; \\text{Rich}(x) \\;\\Longrightarrow\\; \\text{Rich}(C_1)$$\n\n- If $\\exists x$ falls inside the scope of a universal $\\forall y$, the witness depends on $y$, so $x$ is replaced by a **Skolem function** of $y$:\n\n$$\\forall y\\, \\exists x\\; \\text{Mother}(x, y) \\;\\Longrightarrow\\; \\forall y\\; \\text{Mother}\\big(f(y),\\, y\\big)$$\n\nThe constant must be **new**, otherwise the formula would be given extra unintended meaning. Skolemization preserves satisfiability, which is all that resolution refutation requires.\n\n- *Universal instantiation* substitutes a ground term for a universally quantified variable; *unification* finds a substitution making two expressions identical.",
+      "key_points": [
+        "Skolemization removes $\\exists$ by naming the witness",
+        "Outside $\\forall$: a new Skolem constant; inside $\\forall$: a Skolem function of those variables",
+        "The symbol must be new; the transformation preserves satisfiability"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "a",
+      "solution": "Unification matches the two expressions argument by argument:\n\n$$\\text{UNIFY}\\big(P(x, f(y)),\\; P(a, f(b))\\big)$$\n\n| Step | Compare | Substitution |\n|---|---|---|\n| 1 | Predicate $P$ with $P$ | match, continue |\n| 2 | First argument: $x$ with $a$ | $x$ is a variable, $a$ a constant $\\Rightarrow \\{x/a\\}$ |\n| 3 | Second argument: $f(y)$ with $f(b)$ | same function symbol, recurse on arguments |\n| 4 | $y$ with $b$ | $\\{y/b\\}$ |\n\nThe **most general unifier** is\n\n$$\\theta = \\{x/a,\\; y/b\\}$$\n\nApplying it gives $P(a, f(b))$ on both sides. It is *most general* because any other unifier is an instance of it.\n\n- Option (b) reverses the bindings, giving $P(b, f(a)) \\neq P(a, f(b))$.\n- Option (c) would require $x$ and $f(y)$ to occupy the same argument position, which they do not.",
+      "key_points": [
+        "Unify argument by argument, binding variables to terms",
+        "MGU is $\\theta = \\{x/a,\\; y/b\\}$",
+        "The MGU commits to no more than is required; every other unifier is an instance of it"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "Schank's **Conceptual Dependency** theory reduces every action to a small set of primitive acts, so that two sentences with the same meaning get the same representation regardless of wording.\n\n| Primitive | Meaning |\n|---|---|\n| **ATRANS** | Transfer of an **abstract** relationship — ownership, possession, control (*give*, *sell*, *buy*) |\n| **PTRANS** | Transfer of the **physical location** of an object (*go*, *move*, *carry*) |\n| **PROPEL** | Application of a physical force to an object (*push*, *throw*) |\n| **MTRANS** | Transfer of **mental** information (*tell*, *read*, *see*) |\n| **MBUILD** | Construction of new information from old (*decide*, *conclude*) |\n| **ATTEND** | Focusing a sense organ on a stimulus (*listen*, *watch*) |\n| **GRASP** | Grasping an object physically |\n| **INGEST** | Taking something inside the body (*eat*, *drink*) |\n| **EXPEL** | Expelling something from the body |\n| **SPEAK** | Producing a sound |\n| **MOVE** | Moving a body part |\n\nOwnership is an abstract relationship, not a physical position, so *'gave'* is represented by **ATRANS**.",
+      "key_points": [
+        "ATRANS = transfer of an abstract relationship such as ownership",
+        "PTRANS = transfer of physical location; MTRANS = transfer of information",
+        "CD gives equivalent sentences one canonical representation"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "Dempster-Shafer theory starts from a **frame of discernment** $\\Theta$, the set of mutually exclusive hypotheses. The **basic probability assignment (bpa)** $m$ then distributes belief over the **power set** $2^{\\Theta}$ — that is, over *subsets* of hypotheses — with\n\n$$m(\\emptyset) = 0 \\qquad \\text{and} \\qquad \\sum_{A \\subseteq \\Theta} m(A) = 1$$\n\nThis is the whole point of the theory. Assigning mass to a **set** such as $\\{\\text{flu},\\, \\text{cold}\\}$ says *'the evidence supports one of these two, but it does not say which'* — a statement of **ignorance** that classical probability cannot make, because Bayes would be forced to split the mass between the two hypotheses.\n\nMass assigned to the whole frame, $m(\\Theta)$, represents complete ignorance.",
+      "key_points": [
+        "The bpa $m$ assigns mass to subsets of the frame of discernment, not to single hypotheses",
+        "$m(\\emptyset) = 0$ and the masses sum to 1",
+        "Mass on a set expresses ignorance that Bayesian probability cannot represent"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "The **sigmoid** (logistic) function\n\n$$\\sigma(x) = \\frac{1}{1 + e^{-x}}$$\n\nis strictly increasing and approaches 0 as $x \\to -\\infty$ and 1 as $x \\to +\\infty$ without ever reaching either, so its range is the **open interval $(0, 1)$**.\n\n| Function | Formula | Range |\n|---|---|---|\n| Sigmoid | $1 / (1 + e^{-x})$ | $(0, 1)$ |\n| tanh | $(e^{x} - e^{-x}) / (e^{x} + e^{-x})$ | $(-1, 1)$ |\n| ReLU | $\\max(0, x)$ | $[0, \\infty)$ |\n| Step | 1 if $x \\geq 0$ else 0 | $\\{0, 1\\}$ — two discrete values |\n\nBecause its output can be read as a probability, the sigmoid is the standard activation for the output unit of a binary classifier.",
+      "key_points": [
+        "$\\sigma(x) = 1/(1 + e^{-x})$ has range $(0, 1)$",
+        "tanh gives $(-1,1)$, ReLU gives $[0,\\infty)$, step gives the discrete set $\\{0,1\\}$",
+        "Sigmoid output can be interpreted as a probability"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### The Turing Test\n\nAlan Turing proposed the test in his 1950 paper *Computing Machinery and Intelligence*. He argued that the question *'Can machines think?'* is too vague to answer, and replaced it with a concrete, operational experiment — the **Imitation Game**.\n\n**Setup**\n\n```\n      +-------------+\n      | Interrogator|\n      |    (human)  |\n      +------+------+\n             |  text only (teletype / terminal)\n      +------+------+\n      |             |\n+-----v-----+ +-----v-----+\n|  Player A | |  Player B |\n|  (machine)| |  (human)  |\n+-----------+ +-----------+\n```\n\nA human interrogator holds a text conversation with two hidden participants, one a machine and one a human. The interrogator may ask anything at all. After a fixed period the interrogator must say which is the machine. If the interrogator cannot do better than chance, the machine **passes the test**.\n\nCommunication is restricted to **text** on purpose, so that physical appearance and voice cannot give the game away — the test is about intellectual behaviour alone.\n\n#### Capabilities needed to pass\n\n| Capability | Why it is needed |\n|---|---|\n| **Natural Language Processing** | To understand the interrogator's questions and reply fluently in English |\n| **Knowledge Representation** | To store what it knows and what it is told during the conversation |\n| **Automated Reasoning** | To answer questions and draw new conclusions from stored knowledge |\n| **Machine Learning** | To adapt to new situations and spot patterns, rather than relying on canned replies |\n\nThe **Total Turing Test** adds a video channel and a hatch for passing physical objects, which demands two further capabilities:\n\n| Capability | Why it is needed |\n|---|---|\n| **Computer Vision** | To perceive objects shown to it |\n| **Robotics** | To manipulate objects and move about |\n\n#### Weak AI, Strong AI and Super AI\n\n| | **Weak (Narrow) AI** | **Strong (General) AI** | **Super AI** |\n|---|---|---|---|\n| Scope | One narrow task | Any intellectual task a human can do | Beyond human ability in every field |\n| Consciousness | Simulates intelligence; no understanding | Claimed genuine understanding and mind | Self-aware, with its own goals |\n| Status today | **Exists and is everywhere** | Hypothetical — not achieved | Entirely hypothetical |\n| Examples | Siri, Google Translate, AlphaGo, spam filters, recommendation engines | A machine that could learn any subject and transfer skills across domains | A system that could out-think the best human minds collectively |\n\n**Searle's Chinese Room** argument is the standard objection to Strong AI: a person who follows a rule book to manipulate Chinese symbols can produce correct Chinese replies without understanding a word, so passing the Turing Test may show convincing *behaviour* without showing *understanding*. This is precisely the weak-versus-strong distinction.",
+      "key_points": [
+        "Turing 1950: replace 'can machines think?' with the Imitation Game",
+        "Text-only interrogation of a hidden human and a hidden machine",
+        "Needs NLP, knowledge representation, automated reasoning and machine learning; the Total test adds vision and robotics",
+        "Weak AI exists today; Strong and Super AI remain hypothetical",
+        "Searle's Chinese Room challenges the claim that passing implies understanding"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "#### The problem\n\nThree missionaries and three cannibals stand on the left bank of a river with one boat that holds at most two people. Everyone must cross to the right bank. At no point may the cannibals **outnumber** the missionaries on either bank, or the missionaries there will be eaten. The boat cannot cross by itself — at least one person must row it.\n\n#### State representation\n\n$$(m,\\; c,\\; b)$$\n\nwhere $m$ = missionaries on the **left** bank, $c$ = cannibals on the left bank, and $b = 1$ if the boat is on the left bank, $0$ if it is on the right.\n\n- $0 \\leq m \\leq 3$, $0 \\leq c \\leq 3$, $b \\in \\{0, 1\\}$ — at most $4 \\times 4 \\times 2 = 32$ states, of which only 16 are safe\n- **Initial state:** $(3, 3, 1)$\n- **Goal state:** $(0, 0, 0)$\n\n#### Operators\n\nEach operator carries $i$ missionaries and $j$ cannibals across, where\n\n$$1 \\leq i + j \\leq 2, \\qquad i \\geq 0,\\; j \\geq 0$$\n\nThis gives five moves: carry $(1,0)$, $(2,0)$, $(0,1)$, $(0,2)$ or $(1,1)$. If the boat is on the left the move subtracts from $(m, c)$ and sets $b = 0$; if on the right it adds and sets $b = 1$.\n\n#### Constraints (safety test)\n\nA state is **legal** only if, on *both* banks, the missionaries are not outnumbered:\n\n$$\\big(m = 0 \\text{ or } m \\geq c\\big) \\quad \\text{and} \\quad \\big((3 - m) = 0 \\text{ or } (3 - m) \\geq (3 - c)\\big)$$\n\nA bank with no missionaries is always safe, however many cannibals are on it.\n\n#### Solution sequence\n\n| Step | Move (who crosses) | Direction | State $(m, c, b)$ | Left bank | Right bank |\n|---|---|---|---|---|---|\n| 0 | — | — | $(3, 3, 1)$ | 3M 3C | — |\n| 1 | 2 cannibals | L $\\rightarrow$ R | $(3, 1, 0)$ | 3M 1C | 0M 2C |\n| 2 | 1 cannibal | R $\\rightarrow$ L | $(3, 2, 1)$ | 3M 2C | 0M 1C |\n| 3 | 2 cannibals | L $\\rightarrow$ R | $(3, 0, 0)$ | 3M 0C | 0M 3C |\n| 4 | 1 cannibal | R $\\rightarrow$ L | $(3, 1, 1)$ | 3M 1C | 0M 2C |\n| 5 | 2 missionaries | L $\\rightarrow$ R | $(1, 1, 0)$ | 1M 1C | 2M 2C |\n| 6 | 1 missionary + 1 cannibal | R $\\rightarrow$ L | $(2, 2, 1)$ | 2M 2C | 1M 1C |\n| 7 | 2 missionaries | L $\\rightarrow$ R | $(0, 2, 0)$ | 0M 2C | 3M 1C |\n| 8 | 1 cannibal | R $\\rightarrow$ L | $(0, 3, 1)$ | 0M 3C | 3M 0C |\n| 9 | 2 cannibals | L $\\rightarrow$ R | $(0, 1, 0)$ | 0M 1C | 3M 2C |\n| 10 | 1 cannibal | R $\\rightarrow$ L | $(0, 2, 1)$ | 0M 2C | 3M 1C |\n| 11 | 2 cannibals | L $\\rightarrow$ R | $(0, 0, 0)$ | — | 3M 3C |\n\n**Result: the goal is reached in 11 crossings, and this is the optimal solution.**\n\nEvery intermediate state satisfies the safety test. Step 5 is the crucial one — the missionaries can only move in a block of two, and only once the cannibal count on the left has been reduced to one.\n\n#### Remarks\n\n- The state space is tiny (16 legal states), so **BFS finds the 11-move optimal solution easily**; the difficulty for a human is psychological, because steps 2, 4, 6, 8 and 10 all move *backwards*, away from the apparent goal.\n- This is a classic illustration of why **greedy or hill climbing search fails**: a purely forward-looking heuristic such as *'minimise the number of people on the left bank'* would refuse the return trips and get stuck.",
+      "key_points": [
+        "State $(m, c, b)$: missionaries and cannibals on the left bank plus boat side; start $(3,3,1)$, goal $(0,0,0)$",
+        "Five operators: carry $(1,0)$, $(2,0)$, $(0,1)$, $(0,2)$ or $(1,1)$",
+        "Safety: on each bank, $m = 0$ or $m \\geq c$",
+        "Optimal solution takes 11 crossings and requires five backward trips",
+        "Only 16 of the 32 states are legal, so BFS solves it easily while greedy search fails"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Simulated Annealing\n\nSimulated Annealing is a **stochastic local search** inspired by the metallurgical process of annealing — heating a metal and then cooling it slowly so that its atoms settle into a low-energy crystalline state rather than freezing into a brittle, defective one.\n\nThe search keeps a **temperature** parameter $T$ that falls over time according to a **cooling schedule**.\n\n**Algorithm**\n\n1. Let `current` be the initial state and $T = T_0$ (high).\n2. Repeat until $T \\approx 0$:\n   - Pick a **random** neighbour `next` of `current`.\n   - Compute $\\Delta E = \\text{value}(\\text{next}) - \\text{value}(\\text{current})$.\n   - If $\\Delta E > 0$ (an improvement) accept it: `current` $\\leftarrow$ `next`.\n   - Otherwise accept it **anyway** with probability\n\n$$P = e^{\\,\\Delta E / T}$$\n\n   - Reduce $T$ according to the cooling schedule.\n3. Return `current`.\n\nNote that `next` is chosen at **random**, not as the steepest ascent — this is a second important difference from hill climbing.\n\n#### How it escapes a local maximum\n\nBecause a downhill move is accepted with non-zero probability, the search can **walk back down** out of the basin of a local maximum and cross into a neighbouring basin that leads to a higher peak. Hill climbing cannot do this: any move that lowers the objective is rejected outright, so once it reaches a local peak it stops there permanently.\n\nThe probability $P = e^{\\Delta E / T}$ is shaped so that:\n\n- A **slightly** worse move ($\\Delta E$ small and negative) is accepted fairly readily\n- A **much** worse move is accepted only rarely\n\nso the search is willing to give up a little but not to throw away everything it has found.\n\n#### Role of the cooling schedule\n\n| Phase | $T$ | Acceptance probability | Behaviour |\n|---|---|---|---|\n| Early | High | $P \\rightarrow 1$ | Nearly a random walk — wide **exploration** of the state space |\n| Middle | Moderate | Selective | Favours good regions while still escaping shallow traps |\n| Late | Low | $P \\rightarrow 0$ | Behaves like plain hill climbing — **exploitation** of the current basin |\n\nThe schedule therefore controls the **exploration-exploitation trade-off**. Cool too fast and the search freezes in a poor local maximum, exactly like a quenched metal full of defects; cool too slowly and it wastes enormous time. The theoretical result is that **if $T$ is lowered slowly enough, simulated annealing finds the global optimum with probability approaching 1** — but the required schedule is far too slow for practical use, so engineers use a geometric schedule such as $T_{k+1} = \\alpha T_k$ with $\\alpha \\approx 0.95$.\n\n#### Comparison with Hill Climbing\n\n| Aspect | **Hill Climbing** | **Simulated Annealing** |\n|---|---|---|\n| Move selection | Best neighbour (steepest ascent) | A **random** neighbour |\n| Worsening moves | Never accepted | Accepted with probability $e^{\\Delta E / T}$ |\n| Escapes local maxima | **No** — gets stuck permanently | **Yes** — probabilistically |\n| Control parameter | None | Temperature $T$ with a cooling schedule |\n| Determinism | Deterministic (given tie-breaking) | Stochastic — different runs give different answers |\n| Completeness | Incomplete | Converges to the global optimum given a slow enough schedule |\n| Speed | Fast | Slower — needs many iterations per temperature level |\n| Memory | $O(1)$ | $O(1)$ |\n\n**In short:** simulated annealing *is* hill climbing with a controlled willingness to go downhill, and that willingness is exactly what buys it the escape from local maxima. As $T \\rightarrow 0$ the two algorithms become identical.",
+      "key_points": [
+        "Inspired by annealing in metallurgy; accepts a worsening move with probability $P = e^{\\Delta E / T}$",
+        "Picks a random neighbour, not the steepest ascent",
+        "Downhill moves let it escape local maxima, which hill climbing never can",
+        "Cooling schedule shifts the search from exploration to exploitation; too fast a schedule freezes it in a poor peak",
+        "As $T \\rightarrow 0$ simulated annealing reduces to plain hill climbing"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### Tree structure\n\n| Level | Type | Nodes |\n|---|---|---|\n| 0 (root) | MAX | $A$ |\n| 1 | MIN | $B_1$, $B_2$ |\n| 2 | MAX | $C_1$, $C_2$, $C_3$, $C_4$ |\n| 3 (leaves) | — | $5, 2, 8, 4, 1, 7, 3, 6$ |\n\n```\n                      A (MAX)\n              /                   \\\n         B1 (MIN)                B2 (MIN)\n        /        \\              /        \\\n   C1(MAX)    C2(MAX)      C3(MAX)    C4(MAX)\n    /   \\      /   \\        /   \\      /   \\\n   5     2    8     4      1     7    3     6\n```\n\n#### Step 1 — Back up to the MAX nodes at level 2\n\nEach $C_i$ takes the **maximum** of its two leaves:\n\n$$C_1 = \\max(5, 2) = 5$$\n$$C_2 = \\max(8, 4) = 8$$\n$$C_3 = \\max(1, 7) = 7$$\n$$C_4 = \\max(3, 6) = 6$$\n\n#### Step 2 — Back up to the MIN nodes at level 1\n\nEach $B_j$ takes the **minimum** of its two children:\n\n$$B_1 = \\min(C_1, C_2) = \\min(5, 8) = 5$$\n$$B_2 = \\min(C_3, C_4) = \\min(7, 6) = 6$$\n\n#### Step 3 — Back up to the root\n\nThe root is a MAX node:\n\n$$A = \\max(B_1, B_2) = \\max(5, 6) = \\mathbf{6}$$\n\n#### Summary of backed-up values\n\n| Node | Type | Children values | Operation | Value |\n|---|---|---|---|---|\n| $C_1$ | MAX | 5, 2 | max | **5** |\n| $C_2$ | MAX | 8, 4 | max | **8** |\n| $C_3$ | MAX | 1, 7 | max | **7** |\n| $C_4$ | MAX | 3, 6 | max | **6** |\n| $B_1$ | MIN | 5, 8 | min | **5** |\n| $B_2$ | MIN | 7, 6 | min | **6** |\n| $A$ | MAX | 5, 6 | max | **6** |\n\n#### Result\n\n**Minimax value of the game $= 6$. MAX should play the move leading to $B_2$.**\n\n**Principal variation:** $A \\rightarrow B_2 \\rightarrow C_4 \\rightarrow$ leaf 6.\n\n#### Observations\n\n- The leaf worth 8 — the largest value in the whole tree — is **unreachable**, because MIN at $B_1$ would choose $C_1 = 5$ instead. Minimax assumes an optimal opponent, so MAX can never count on an opponent's blunder.\n- The value 6 is a **guarantee**: whatever MIN does, MAX achieves at least 6. If MIN plays sub-optimally, MAX may do better still.\n- Minimax performs a complete depth-first exploration, so it examines all $b^{d}$ leaves. Adding **Alpha-Beta pruning** would return the same value of 6 while skipping several of them.",
+      "key_points": [
+        "MAX level: $C_1 = 5$, $C_2 = 8$, $C_3 = 7$, $C_4 = 6$",
+        "MIN level: $B_1 = 5$, $B_2 = 6$; root $A = \\max(5, 6) = 6$",
+        "MAX should play towards $B_2$; principal variation ends at the leaf worth 6",
+        "The best leaf (8) is unreachable because MIN would never allow it",
+        "The minimax value is a guaranteed worst case, not a prediction"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "#### Conceptual Dependency (CD)\n\nConceptual Dependency, developed by Roger Schank, is a **strong slot-and-filler** representation for the *meaning* of natural language sentences. Its central claim is that meaning should be stored **independently of the words used**, so that two sentences with the same meaning get **one identical representation**:\n\n> *'Ram gave Sita a book'* and *'Sita received a book from Ram'* produce the same CD structure.\n\nThis **canonical form** is what makes inference possible — a question answering system need only match one structure rather than every paraphrase.\n\n**The primitive acts**\n\n| Primitive | Meaning |\n|---|---|\n| **ATRANS** | Transfer of an abstract relationship (give, sell, buy, lend) |\n| **PTRANS** | Transfer of physical location (go, move, carry) |\n| **PROPEL** | Application of physical force to an object (push, throw, pull) |\n| **MOVE** | Movement of a body part by its owner (kick, wave) |\n| **GRASP** | Grasping of an object by an actor |\n| **INGEST** | Taking something inside an animate object (eat, drink, breathe) |\n| **EXPEL** | Expulsion of something from the body |\n| **MTRANS** | Transfer of mental information (tell, read, see, remember) |\n| **MBUILD** | Building new information from old (decide, conclude, imagine) |\n| **SPEAK** | Producing a sound |\n| **ATTEND** | Focusing a sense organ on a stimulus (listen, watch) |\n\n**Conceptual roles:** ACTOR (who performs), ACTION (the primitive), OBJECT (what is acted on), DIRECTION (source and recipient, written **from** and **to**).\n\n**Representation of 'Ram gave Sita a book'**\n\nGiving transfers **ownership**, an abstract relationship, so the primitive is **ATRANS**:\n\n```\n            o              R   <-- Sita\nRam  <=> ATRANS  <------  Book\n                           R   <-- Ram\n```\n\nIn linear notation:\n\n| Role | Filler |\n|---|---|\n| ACTOR | Ram |\n| ACTION | **ATRANS** |\n| OBJECT | Book |\n| DIRECTION (to) | Sita |\n| DIRECTION (from) | Ram |\n\nThe symbols used are: $\\Leftrightarrow$ between actor and action, **o** for the object link, and **R** for the recipient (directive) link with its *to* and *from* arms. Compare *'Ram walked to the shop'*, which would use **PTRANS** because only physical location changes.\n\n#### Scripts\n\nA **script** is a structure that describes a **stereotyped sequence of events** in a familiar situation. Where a frame describes a static object, a script describes an unfolding episode. Scripts let a system fill in what was **not said**: hearing *'Ram went to a restaurant. He left a large tip.'*, a script-based system can answer *'Did Ram eat?'* — yes — although the text never says so.\n\n**Components of a script**\n\n| Component | Meaning | Restaurant script |\n|---|---|---|\n| **Entry conditions** | What must be true before the script can run | Customer is hungry; customer has money |\n| **Results** | What is true after it completes | Customer has less money; owner has more money; customer is no longer hungry |\n| **Props** | Objects involved | Tables, menu, food, bill, money, tip |\n| **Roles** | People who take part | Customer, waiter, cook, cashier, owner |\n| **Track** | The specific variant of the general script | Coffee shop track, fast-food track, fine-dining track |\n| **Scenes** | The ordered sequence of events | Entering, Ordering, Eating, Exiting |\n\n**The restaurant script in detail**\n\n| Scene | Events (as CD primitives) |\n|---|---|\n| **Scene 1 — Entering** | Customer PTRANS into the restaurant; ATTEND eyes to the tables; MBUILD where to sit; PTRANS to the table; MOVE to sit down |\n| **Scene 2 — Ordering** | Waiter PTRANS menu to customer; customer MTRANS menu contents; MBUILD choice; MTRANS the order to the waiter; waiter MTRANS it to the cook; cook prepares the food |\n| **Scene 3 — Eating** | Cook ATRANS food to waiter; waiter PTRANS food to customer; customer **INGEST**s the food |\n| **Scene 4 — Exiting** | Waiter writes the bill; waiter PTRANS bill to customer; customer **ATRANS** money to waiter (and leaves a tip); customer PTRANS out of the restaurant |\n\n**Strengths and weaknesses**\n\n- **Strength:** scripts predict unstated events, resolve ambiguous references (*'the waiter'* needs no introduction), and give strong expectations that guide text understanding.\n- **Weakness:** they are **rigid**. Any situation that departs from the stereotype — the customer walks out without eating, the restaurant is closed — fits badly or not at all, and a separate script is needed for every stereotyped situation.",
+      "key_points": [
+        "CD stores meaning in a canonical form independent of wording, built from ~11 primitive acts",
+        "'Ram gave Sita a book' uses ATRANS, since giving transfers ownership, not location",
+        "Roles: ACTOR, ACTION, OBJECT, DIRECTION (to / from)",
+        "A script describes a stereotyped event sequence: entry conditions, results, props, roles, track and scenes",
+        "Scripts infer unstated events but are rigid when the situation departs from the stereotype"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) Greedy Best First Search\n\n**Greedy Best First Search** is an informed search that always expands the node which **appears** closest to the goal, judging by the heuristic alone:\n\n$$f(n) = h(n)$$\n\nIt ignores $g(n)$, the cost already spent. That is what makes it *greedy*: it takes the locally most promising step without considering what that step cost to reach.\n\n**Problem data**\n\n| Edge | Cost | | Node | $h(n)$ |\n|---|---|---|---|---|\n| S-A | 6 | | S | 10 |\n| S-B | 2 | | A | 4 |\n| A-C | 1 | | B | 8 |\n| B-C | 3 | | C | 5 |\n| B-D | 8 | | D | 2 |\n| C-G | 7 | | G | 0 |\n| D-G | 2 | | | |\n\n**Trace**\n\n| Step | OPEN (ordered by $h$) | Node expanded | $h$ | Successors generated | CLOSED |\n|---|---|---|---|---|---|\n| 1 | S(10) | **S** | 10 | A(4), B(8) | S |\n| 2 | A(4), B(8) | **A** | 4 | C(5) | S, A |\n| 3 | C(5), B(8) | **C** | 5 | G(0) | S, A, C |\n| 4 | G(0), B(8) | **G** | 0 | goal reached | S, A, C, G |\n\nStep by step:\n\n- **Expand S.** Successors A ($h = 4$) and B ($h = 8$). The smaller heuristic belongs to A.\n- **Expand A** because $h(A) = 4$ is the smallest on OPEN. Successor C ($h = 5$).\n- **Expand C** because $h(C) = 5 < h(B) = 8$. Successor G ($h = 0$).\n- **Expand G** — goal reached, so the search stops.\n\n**Path returned**\n\n$$S \\rightarrow A \\rightarrow C \\rightarrow G \\qquad \\text{cost} = 6 + 1 + 7 = \\mathbf{14}$$\n\n**Is it optimal? No.**\n\nEnumerate every route from S to G:\n\n| Path | Cost |\n|---|---|\n| $S \\rightarrow A \\rightarrow C \\rightarrow G$ | $6 + 1 + 7 = 14$ (what GBFS returned) |\n| $S \\rightarrow B \\rightarrow C \\rightarrow G$ | $2 + 3 + 7 = \\mathbf{12}$ |\n| $S \\rightarrow B \\rightarrow D \\rightarrow G$ | $2 + 8 + 2 = 12$ |\n\nThe optimal cost is **12**, so GBFS overshot by 2.\n\n**Why it failed:** at step 1 it compared $h(A) = 4$ against $h(B) = 8$ and chose A, never noticing that reaching A costs 6 while reaching B costs only 2. The heuristic promised a short remaining journey and the algorithm paid no attention to the long journey already taken. Note that the heuristic is **admissible** here — $h$ never overestimates — so the failure is caused purely by the omission of $g(n)$, not by a bad heuristic.\n\n#### (b) A\\* on the same graph, and comparison\n\nA\\* uses $f(n) = g(n) + h(n)$.\n\n| Step | Node expanded | $g$ | $h$ | $f$ | OPEN after the step |\n|---|---|---|---|---|---|\n| 1 | **S** | 0 | 10 | 10 | A$[6+4=10]$, B$[2+8=10]$ |\n| 2 | **A** | 6 | 4 | 10 | B$[10]$, C$[7+5=12]$ |\n| 3 | **B** | 2 | 8 | 10 | C$[5+5=10]$ *(improved via B)*, D$[10+2=12]$ |\n| 4 | **C** | 5 | 5 | 10 | D$[12]$, G$[12+0=12]$ |\n| 5 | **G** | 12 | 0 | 12 | goal reached |\n\nThe key moment is **step 3**: expanding B produces a cheaper route to C, $g(C) = 2 + 3 = 5$ instead of 7, so C's $f$ value drops from 12 to 10 and C is expanded next along the better path.\n\n$$\\text{A\\* path: } S \\rightarrow B \\rightarrow C \\rightarrow G \\qquad \\text{cost} = \\mathbf{12} \\quad \\text{(optimal)}$$\n\n**Comparison**\n\n| Criterion | **Greedy Best First** | **A\\*** |\n|---|---|---|\n| Evaluation function | $f(n) = h(n)$ | $f(n) = g(n) + h(n)$ |\n| Complete? | Not in tree search (can loop); yes in graph search with a closed list on a finite graph | Yes |\n| Optimal? | **No** — returned 14 here | **Yes**, when $h$ is admissible — returned 12 |\n| Nodes expanded here | 4 (S, A, C, G) | 5 (S, A, B, C, G) |\n| Time complexity | $O(b^{m})$ worst case, but often far better | $O(b^{d})$, exponential in the heuristic's error |\n| Space complexity | $O(b^{m})$ — keeps all generated nodes | $O(b^{d})$ — keeps all generated nodes; **this is its real limit** |\n| Typical use | When speed matters more than quality | When the solution must be the cheapest |\n\nThe comparison on this graph is the whole lesson in miniature: GBFS expanded one node fewer and reached a goal faster, but its answer cost 17% more. A\\* paid one extra expansion for a guaranteed optimum.\n\n#### (c) Memory-bounded variants of A\\*\n\nA\\*'s fatal weakness is **space, not time**. It keeps every generated node in memory, and the number of nodes with $f(n) < C^{*}$ grows exponentially with the solution depth, so on a large problem A\\* exhausts memory long before it exhausts the time budget.\n\n**IDA\\* — Iterative Deepening A\\***\n\n- Runs a series of **depth-first** searches, each bounded by an $f$-cost limit rather than a depth limit.\n- The limit for the first iteration is $f(\\text{root}) = h(\\text{root})$. Any node whose $f$ exceeds the limit is cut off, and the **smallest $f$ value that exceeded the limit** becomes the limit for the next iteration.\n- Memory: $O(bd)$ — **linear**, because depth-first search stores only the current path.\n- Cost: nodes are re-expanded in every iteration. This is acceptable when step costs are few and discrete (so the number of distinct $f$ values is small), but when every node has a different $f$ value each iteration may add only one node, and IDA\\* degenerates badly.\n\n**SMA\\* — Simplified Memory Bounded A\\***\n\n- Behaves exactly like A\\* **while memory lasts**.\n- When memory is full it **drops the worst leaf** — the one with the highest $f$ value — and **backs that value up into its parent**, so the parent remembers how promising the forgotten subtree was.\n- A forgotten subtree is regenerated later only if every other path turns out to be worse.\n- Memory: exactly the amount it is given, by construction.\n- SMA\\* is **complete** if the available memory can hold the shallowest solution path, and **optimal** if it can hold the shallowest optimal solution path; otherwise it returns the best solution reachable within memory.\n\n**Also worth naming — RBFS (Recursive Best First Search):** a linear-space recursive algorithm that remembers the $f$ value of the best *alternative* branch from any ancestor, and unwinds the current branch when its $f$ exceeds that value, storing the backed-up value so the branch can be re-expanded later.\n\n| Algorithm | Memory | Weakness |\n|---|---|---|\n| A\\* | $O(b^{d})$ | Runs out of memory |\n| IDA\\* | $O(bd)$ | Repeated re-expansion; poor with many distinct $f$ values |\n| RBFS | $O(bd)$ | Excessive node regeneration from forgetting too much |\n| SMA\\* | Exactly what is available | Thrashing — repeatedly regenerating the same nodes when memory is very tight |\n\nIDA\\* and RBFS suffer from using too **little** memory; SMA\\* uses all that is available and is the strongest of the three when a reasonable amount is on offer.",
+      "key_points": [
+        "GBFS uses $f = h$; it returned $S \\rightarrow A \\rightarrow C \\rightarrow G$ at cost 14",
+        "The optimal cost is 12 via $S \\rightarrow B \\rightarrow C \\rightarrow G$, so GBFS is not optimal even with an admissible heuristic",
+        "A\\* with $f = g + h$ finds cost 12, improving $g(C)$ from 7 to 5 when B is expanded",
+        "A\\*'s real limitation is memory, $O(b^{d})$, not time",
+        "IDA\\* and RBFS use $O(bd)$ memory; SMA\\* drops the worst leaf and backs its value up to the parent"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Constraint Satisfaction Problems\n\nA **CSP** is defined by a triple $\\langle X, D, C \\rangle$:\n\n| Element | Definition |\n|---|---|\n| $X = \\{X_1, X_2, \\ldots, X_n\\}$ | A finite set of **variables** |\n| $D = \\{D_1, D_2, \\ldots, D_n\\}$ | A **domain** $D_i$ of permitted values for each variable $X_i$ |\n| $C = \\{C_1, C_2, \\ldots, C_m\\}$ | A set of **constraints**, each restricting the values a subset of variables may take simultaneously |\n\nAn **assignment** gives values to variables. It is **consistent** if it violates no constraint, **complete** if every variable is assigned, and a **solution** if it is both.\n\n**Why CSPs matter.** A general search problem treats each state as a black box reachable only through domain-specific operators. A CSP exposes the **structure** of the state — it is a set of variable/value pairs — and that lets general-purpose algorithms do two powerful things: (i) **detect failure early**, by noticing that a partial assignment already violates a constraint, instead of descending through the whole subtree; and (ii) use **domain-independent heuristics** such as minimum-remaining-values, so no problem-specific knowledge is needed.\n\n**Map colouring as a CSP**\n\n| CSP element | Map colouring |\n|---|---|\n| **Variables** | One per region: WA, NT, SA, Q, NSW, V, T |\n| **Domains** | $D_i = \\{\\text{Red}, \\text{Green}, \\text{Blue}\\}$ for every region |\n| **Constraints** | For every pair of regions sharing a border: $\\text{colour}(X) \\neq \\text{colour}(Y)$ |\n\nAll the constraints are **binary**, so the problem is naturally drawn as a **constraint graph**: regions are nodes and a shared border is an edge. Map colouring is the standard illustration because the constraint graph is literally the adjacency map.\n\n#### (b) Backtracking search on the Australia map\n\n**Constraint graph**\n\n```\n        WA ---- NT ---- Q\n          \\      |      |\n           \\     |      |\n            ---- SA --- NSW\n                 |       |\n                 ------- V\n\n        T   (no neighbours)\n```\n\nEdges: WA-NT, WA-SA, NT-SA, NT-Q, SA-Q, SA-NSW, SA-V, Q-NSW, NSW-V. Tasmania is isolated.\n\n**Backtracking search** assigns one variable at a time, checks consistency against the already-assigned neighbours, and backtracks when no value is left.\n\nVariable order **WA, NT, SA, Q, NSW, V, T**; value order **Red, Green, Blue**.\n\n| Step | Variable | Assigned neighbours | Values tried | Assignment | Backtrack? |\n|---|---|---|---|---|---|\n| 1 | **WA** | none | Red — consistent | WA = **Red** | No |\n| 2 | **NT** | WA = Red | Red ✗ (clashes with WA), Green ✓ | NT = **Green** | No |\n| 3 | **SA** | WA = Red, NT = Green | Red ✗ (WA), Green ✗ (NT), Blue ✓ | SA = **Blue** | No |\n| 4 | **Q** | NT = Green, SA = Blue | Red ✓ | Q = **Red** | No |\n| 5 | **NSW** | SA = Blue, Q = Red | Red ✗ (Q), Green ✓ | NSW = **Green** | No |\n| 6 | **V** | SA = Blue, NSW = Green | Red ✓ | V = **Red** | No |\n| 7 | **T** | none | Red ✓ | T = **Red** | No |\n\n**Solution**\n\n| Region | Colour |\n|---|---|\n| Western Australia (WA) | **Red** |\n| Northern Territory (NT) | **Green** |\n| South Australia (SA) | **Blue** |\n| Queensland (Q) | **Red** |\n| New South Wales (NSW) | **Green** |\n| Victoria (V) | **Red** |\n| Tasmania (T) | **Red** |\n\n**Verification of every constraint**\n\n| Constraint | Check |\n|---|---|\n| WA $\\neq$ NT | Red $\\neq$ Green ✓ |\n| WA $\\neq$ SA | Red $\\neq$ Blue ✓ |\n| NT $\\neq$ SA | Green $\\neq$ Blue ✓ |\n| NT $\\neq$ Q | Green $\\neq$ Red ✓ |\n| SA $\\neq$ Q | Blue $\\neq$ Red ✓ |\n| SA $\\neq$ NSW | Blue $\\neq$ Green ✓ |\n| SA $\\neq$ V | Blue $\\neq$ Red ✓ |\n| Q $\\neq$ NSW | Red $\\neq$ Green ✓ |\n| NSW $\\neq$ V | Green $\\neq$ Red ✓ |\n\nAll nine constraints are satisfied.\n\n**Was any backtracking needed? No.** With this variable order every variable had at least one value available when its turn came, so the search ran straight down to a solution without ever undoing an assignment.\n\nThe reason is that **SA was assigned third**, before most of its five neighbours. Had SA been left until last, its neighbours WA, NT, Q, NSW and V could between them have used all three colours — for example WA = Red, NT = Green, Q = Blue, NSW = Red, V = Green — leaving SA's domain **empty** and forcing the search to backtrack and recolour. This is exactly why the **minimum-remaining-values (MRV)** heuristic, which picks the variable with the fewest legal values left, would also have chosen SA early: it has the most neighbours and therefore the tightest domain.\n\n#### (c) Forward checking and AC-3\n\n**Forward checking**\n\nAfter assigning a value to variable $X$, forward checking looks at every **unassigned** variable $Y$ connected to $X$ by a constraint and **deletes from $D_Y$** any value inconsistent with $X$'s new value. If any domain becomes empty, the current assignment is abandoned immediately.\n\nApplying it to the trace above:\n\n| After assigning | Domains of the unassigned variables |\n|---|---|\n| start | WA{R,G,B} NT{R,G,B} SA{R,G,B} Q{R,G,B} NSW{R,G,B} V{R,G,B} T{R,G,B} |\n| **WA = Red** | NT{G,B} SA{G,B} Q{R,G,B} NSW{R,G,B} V{R,G,B} T{R,G,B} |\n| **NT = Green** | SA**{B}** Q{R,B} NSW{R,G,B} V{R,G,B} T{R,G,B} |\n| **SA = Blue** | Q**{R}** NSW{R,G} V{R,G} T{R,G,B} |\n| **Q = Red** | NSW**{G}** V{R,G} T{R,G,B} |\n| **NSW = Green** | V**{R}** T{R,G,B} |\n\nNotice that after only two assignments SA's domain had shrunk to the **single value Blue**, and after three, Q was forced to Red. Forward checking turns a search into a cascade of forced choices and detects a dead end the moment a domain empties, instead of discovering it several levels deeper. It also supplies the domain sizes that the MRV heuristic needs.\n\n**AC-3 — arc consistency**\n\nForward checking only propagates one step out from the variable just assigned; it cannot see that two *unassigned* variables have become incompatible with each other. **Arc consistency** propagates constraints all the way through the graph.\n\nAn arc $X \\rightarrow Y$ is **consistent** if, for **every** value $x$ remaining in $D_X$, there is **some** value $y$ in $D_Y$ satisfying the constraint between them. If some $x$ has no such partner, $x$ is deleted from $D_X$.\n\n**The AC-3 algorithm:**\n\n1. Put every arc of the constraint graph into a queue (each binary constraint contributes two arcs, $X \\rightarrow Y$ and $Y \\rightarrow X$).\n2. Remove an arc $(X_i, X_j)$ from the queue and run `REVISE`: delete from $D_i$ every value with no consistent partner in $D_j$.\n3. If `REVISE` deleted anything:\n   - If $D_i$ is now **empty**, the CSP has **no solution** — stop.\n   - Otherwise re-insert every arc $(X_k, X_i)$ for each neighbour $X_k \\neq X_j$, because $X_k$ must now be re-checked against the shrunken $D_i$.\n4. Repeat until the queue is empty.\n\nComplexity: $O(c d^{3})$ for $c$ binary constraints and domain size $d$.\n\n**Comparison**\n\n| | Forward checking | AC-3 |\n|---|---|---|\n| Propagation depth | One step from the newly assigned variable | Through the whole constraint graph until a fixed point |\n| Detects | An empty domain next to the assigned variable | Inconsistency between any two unassigned variables |\n| Cost per call | Cheap | More expensive |\n| When used | After every assignment during search | As a preprocessing step, or after each assignment (MAC — Maintaining Arc Consistency) |\n\n**How each reduces backtracking.** Both prune the search by removing values that could never take part in a solution, so whole subtrees are never generated. Forward checking catches a dead end one level before it would otherwise be found; AC-3 catches it many levels earlier and can sometimes solve the problem outright by reducing every domain to a single value. Combining AC-3 with backtracking (the MAC algorithm) and the MRV heuristic is what makes CSP solvers practical on problems with thousands of variables.",
+      "key_points": [
+        "CSP $= \\langle X, D, C \\rangle$; exposing state structure allows early failure detection and domain-independent heuristics",
+        "Map colouring: regions are variables, colours are domains, adjacent regions must differ",
+        "Solution: WA=Red, NT=Green, SA=Blue, Q=Red, NSW=Green, V=Red, T=Red — no backtracking with this order",
+        "Had SA been assigned last its domain could have emptied; this is why MRV picks the most constrained variable first",
+        "Forward checking prunes one step out; AC-3 propagates to a fixed point in $O(cd^{3})$"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) The Genetic Algorithm cycle\n\nA **Genetic Algorithm (GA)** is an evolutionary search method that maintains a **population** of candidate solutions and improves it generation by generation through selection and recombination, imitating natural evolution. It is a form of **stochastic beam search** in which successors are produced by combining *two* parents rather than modifying one state.\n\n**Step 1 — Encoding (representation).** Each candidate solution is encoded as a **chromosome**, classically a fixed-length binary string. A single bit is a **gene**. The encoding must be chosen so that meaningful building blocks occupy adjacent positions.\n\n**Step 2 — Initial population.** Generate $N$ chromosomes at random. The population size trades diversity against computation.\n\n**Step 3 — Fitness evaluation.** Apply the **fitness function** to every individual. Fitness measures how good a solution is and is the *only* information the GA receives about the problem.\n\n**Step 4 — Selection.** Choose parents for the mating pool with probability increasing in fitness. **Roulette wheel selection** gives individual $i$ the probability\n\n$$p_i = \\frac{f_i}{\\sum_{j=1}^{N} f_j}$$\n\nso the wheel's sectors are proportional to fitness. Other schemes are tournament selection and rank selection.\n\n**Step 5 — Crossover (recombination).** With probability $p_c$ (typically 0.6-0.9), pair the parents, choose a random cut point and exchange the tails:\n\n```\nParent 1 : 0 1 1 0 | 1          Child 1 : 0 1 1 0 | 0\nParent 2 : 1 1 0 0 | 0    -->   Child 2 : 1 1 0 0 | 1\n```\n\nCrossover is the main search operator: it **combines good building blocks** found in different individuals.\n\n**Step 6 — Mutation.** Flip each bit with a small probability $p_m$ (typically 0.001-0.01). Mutation restores **diversity** and lets the search reach alleles lost from the population, preventing premature convergence.\n\n**Step 7 — Replacement.** Form the new generation from the offspring, often keeping the best individuals unchanged (**elitism**) so the best fitness never decreases.\n\n**Step 8 — Termination.** Stop when any of these holds: a target fitness is reached; a fixed number of generations has elapsed; the best fitness has not improved for several generations; or the population has converged (all individuals nearly identical). Return the fittest individual ever seen.\n\n```\n  Initialise population\n          |\n          v\n  +--> Evaluate fitness\n  |       |\n  |       v\n  |   Termination met? --yes--> Return best individual\n  |       | no\n  |       v\n  |   Selection (roulette wheel)\n  |       |\n  |       v\n  |   Crossover\n  |       |\n  |       v\n  |   Mutation\n  |       |\n  +-------+  (new generation)\n```\n\n#### (b) Maximising $f(x) = x^{2}$ on $0 \\leq x \\leq 31$\n\n**Encoding.** The range $0$ to $31$ needs $\\log_2 32 = 5$ bits, so each chromosome is a 5-bit binary string read as an unsigned integer. The fitness function is $f(x) = x^{2}$.\n\n**Initial population and fitness**\n\n| No. | Chromosome | $x$ | Fitness $f(x) = x^{2}$ | Selection probability $p_i = f_i / \\sum f$ | Expected count $f_i / \\bar{f}$ | Actual count |\n|---|---|---|---|---|---|---|\n| 1 | 0 1 1 0 1 | 13 | $169$ | $169/1170 = 0.144$ | $0.58$ | 1 |\n| 2 | 1 1 0 0 0 | 24 | $576$ | $576/1170 = 0.492$ | $1.97$ | 2 |\n| 3 | 0 1 0 0 0 | 8 | $64$ | $64/1170 = 0.055$ | $0.22$ | 0 |\n| 4 | 1 0 0 1 1 | 19 | $361$ | $361/1170 = 0.309$ | $1.23$ | 1 |\n| | | **Sum** | $\\mathbf{1170}$ | $1.000$ | $4.00$ | 4 |\n| | | **Average** | $292.5$ | $0.250$ | $1.00$ | |\n| | | **Maximum** | $576$ | $0.492$ | $1.97$ | |\n\nThe sum and average are\n\n$$\\sum f_i = 169 + 576 + 64 + 361 = 1170, \\qquad \\bar{f} = \\frac{1170}{4} = 292.5$$\n\n**Selection.** The roulette wheel gives individual 2 nearly half the wheel, so it is drawn twice; individual 3, with only 5.5% of the wheel, is not drawn at all. The **mating pool** is\n\n$$\\{01101,\\; 11000,\\; 11000,\\; 10011\\}$$\n\n**Crossover.** Pair the mating pool and pick a random single cut point for each pair.\n\n| Pair | Parents | Cut point | Offspring |\n|---|---|---|---|\n| 1 | $0110\\mid 1$ and $1100\\mid 0$ | after bit 4 | $01100$, $11001$ |\n| 2 | $11\\mid 000$ and $10\\mid 011$ | after bit 2 | $11011$, $10000$ |\n\n**New generation**\n\n| No. | Chromosome | $x$ | Fitness $f(x) = x^{2}$ |\n|---|---|---|---|\n| 1 | 0 1 1 0 0 | 12 | $144$ |\n| 2 | 1 1 0 0 1 | 25 | $625$ |\n| 3 | 1 1 0 1 1 | 27 | $\\mathbf{729}$ |\n| 4 | 1 0 0 0 0 | 16 | $256$ |\n| | | **Sum** | $\\mathbf{1754}$ |\n| | | **Average** | $438.5$ |\n| | | **Maximum** | $\\mathbf{729}$ |\n\n**Mutation.** With $p_m = 0.001$ and $4 \\times 5 = 20$ bits, the expected number of flipped bits is $20 \\times 0.001 = 0.02$, so in this generation no bit is likely to mutate.\n\n**Comparison of the two generations**\n\n| Measure | Generation 0 | Generation 1 | Change |\n|---|---|---|---|\n| Sum of fitness | 1170 | 1754 | $+50\\%$ |\n| Average fitness | 292.5 | 438.5 | $+50\\%$ |\n| Maximum fitness | 576 ($x = 24$) | 729 ($x = 27$) | $+27\\%$ |\n| Best $x$ | 24 | 27 | closer to 31 |\n\n**Result: in a single generation the average fitness rose from 292.5 to 438.5 and the best individual improved from $x = 24$ to $x = 27$.**\n\nThe true optimum is $x = 31$ (chromosome $11111$) with $f = 961$. Continuing the cycle drives the population towards strings beginning with 1s, since the leading bit contributes most to $x$ and therefore to $x^{2}$ — this is the **building block hypothesis** in action: short, low-order, high-fitness schemata such as $1 * * * *$ are propagated and combined by crossover.\n\n#### (c) Ant Colony Optimization\n\n**Biological inspiration.** Real ants find short routes between their nest and a food source without any central plan or any individual knowing the route. An ant walking a path lays down a chemical trail of **pheromone**. Other ants prefer paths carrying more pheromone, and by walking them they reinforce the trail further.\n\nThe mechanism is **autocatalytic**. Imagine two routes to the same food source, one short and one long. Ants initially choose at random. Those on the short route complete the round trip sooner, so in a fixed interval the short route is traversed more times and accumulates pheromone faster. The growing concentration attracts still more ants, which deposit still more pheromone — a positive feedback loop that rapidly concentrates the colony on the shortest route. Meanwhile pheromone **evaporates**, so the long route fades. This is **stigmergy**: coordination through modification of the shared environment rather than through direct communication.\n\n**Mapping onto computational search**\n\n| Biological element | Computational counterpart |\n|---|---|\n| Ant | A simple agent that builds one candidate solution |\n| Path from nest to food | A candidate solution, for example a tour in the Travelling Salesman Problem |\n| Pheromone on a trail segment | $\\tau_{ij}$, a numeric value on edge $(i, j)$ recording how good that edge has proved |\n| Trail strength attracting ants | Probability of choosing edge $(i, j)$ as the next step |\n| Depositing pheromone | Increasing $\\tau_{ij}$ in proportion to the quality of the solution that used it |\n| Evaporation | Multiplying every $\\tau_{ij}$ by $(1 - \\rho)$ each cycle |\n| The colony converging on the short route | The algorithm converging on a near-optimal solution |\n\n**Transition rule.** Ant $k$ at node $i$ moves to node $j$ with probability\n\n$$p_{ij}^{k} = \\frac{\\big[\\tau_{ij}\\big]^{\\alpha} \\cdot \\big[\\eta_{ij}\\big]^{\\beta}}{\\sum_{l \\,\\in\\, \\text{allowed}} \\big[\\tau_{il}\\big]^{\\alpha} \\cdot \\big[\\eta_{il}\\big]^{\\beta}}$$\n\nwhere $\\eta_{ij} = 1 / d_{ij}$ is the local *visibility* (short edges look attractive) and $\\alpha$, $\\beta$ weight learned experience against local greed.\n\n**Pheromone update after every ant has built a tour**\n\n$$\\tau_{ij} \\leftarrow (1 - \\rho)\\,\\tau_{ij} + \\sum_{k=1}^{m} \\Delta \\tau_{ij}^{k}$$\n\nThe deposit of ant $k$ on edge $(i,j)$ is $\\Delta \\tau_{ij}^{k} = Q / L_k$ if ant $k$ used that edge, and $\\Delta \\tau_{ij}^{k} = 0$ otherwise,\n\nwhere $L_k$ is the length of ant $k$'s tour and $\\rho \\in (0, 1)$ is the evaporation rate.\n\n**Why evaporation matters.** Without it, early pheromone deposits would dominate forever and the colony would lock onto whatever route it happened to find first — premature convergence on a local optimum. Evaporation is the algorithm's mechanism for **forgetting**, and it is what preserves exploration. The deposit term provides exploitation, the evaporation term provides exploration, and $\\rho$ balances the two.\n\nACO is used for vehicle routing, network routing, job-shop scheduling and the Travelling Salesman Problem.",
+      "key_points": [
+        "GA cycle: encode, evaluate fitness, select, crossover, mutate, replace, test for termination",
+        "Roulette wheel probability $p_i = f_i / \\sum f_j$; crossover combines building blocks, mutation preserves diversity",
+        "Generation 0 fitness: 169, 576, 64, 361 with sum 1170 and average 292.5",
+        "After selection and crossover: 144, 625, 729, 256 — average rises to 438.5 and the best $x$ goes from 24 to 27",
+        "ACO: pheromone deposit $\\propto 1/L_k$ gives exploitation, evaporation $(1-\\rho)$ gives exploration and prevents premature convergence"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Propositional logic against first order predicate logic\n\n| Aspect | **Propositional logic** | **First Order Predicate Logic** |\n|---|---|---|\n| Basic unit | A whole declarative statement, atomic and indivisible ($P$, $Q$) | Predicates applied to terms: $\\text{Student}(x)$, $\\text{Likes}(x, y)$ |\n| Internal structure | None — $P$ is a single opaque symbol | Objects, properties and relations are visible |\n| Quantifiers | **None** | $\\forall$ (universal) and $\\exists$ (existential) |\n| Variables | None | Yes, ranging over the domain |\n| Functions | None | Yes: $\\text{father}(x)$, $\\text{plus}(x,y)$ |\n| Ontological commitment | Facts hold or do not hold | Objects, relations between them, and facts |\n| Expressive power | Limited | Much greater; sufficient for most of mathematics |\n| Decidability | **Decidable** — a truth table always terminates | **Semi-decidable** — a proof is found if one exists, but non-entailment may not be detected |\n| Representation of general rules | One proposition per instance | A single quantified sentence covers them all |\n\n**Why propositional logic cannot express *'Every student who studies passes'***\n\nPropositional logic has no way to talk about **individual objects** or to **generalise over them**. It can only name whole facts. To capture the rule it would need one separate implication for every student in the universe:\n\n$$(\\text{RamStudies} \\rightarrow \\text{RamPasses}) \\wedge (\\text{SitaStudies} \\rightarrow \\text{SitaPasses}) \\wedge (\\text{GeetaStudies} \\rightarrow \\text{GeetaPasses}) \\wedge \\cdots$$\n\nThis has three fatal defects:\n\n1. **No generality.** Each conjunct is a brand new, unrelated symbol. The logic cannot see that these sentences share a pattern, so it has learned nothing general — it has merely listed cases.\n2. **It does not terminate for an infinite or unknown domain.** If the number of students is unknown or unbounded, the conjunction cannot be written down at all.\n3. **It cannot handle a new individual.** When a new student Mohan enrols, nothing in the knowledge base applies to him. A whole new axiom must be added by hand.\n\nFirst order logic says it once, for every object at once:\n\n$$\\forall x\\, \\big[\\text{Student}(x) \\wedge \\text{Studies}(x) \\rightarrow \\text{Passes}(x)\\big]$$\n\nand **universal instantiation** then derives the fact about any individual on demand — including Mohan, the moment $\\text{Student}(\\text{Mohan})$ is asserted. That is the whole gain: one sentence covering an unbounded domain, with the inference machinery to extract instances when needed.\n\n#### (b) Conversion into well formed formulas\n\nA **well formed formula (wff)** is a syntactically legal sentence of the logic, built from predicates, terms, connectives and properly scoped quantifiers.\n\nThe governing rule of thumb: **$\\forall$ goes with $\\rightarrow$, and $\\exists$ goes with $\\wedge$.**\n\n**(i) All birds fly.**\n\n$$\\forall x\\, \\big[\\text{Bird}(x) \\rightarrow \\text{Flies}(x)\\big]$$\n\nThe implication restricts the claim to birds and is vacuously true for everything else. Writing $\\forall x [\\text{Bird}(x) \\wedge \\text{Flies}(x)]$ would wrongly assert that **everything in the universe is a flying bird**.\n\n**(ii) Some students play cricket.**\n\n$$\\exists x\\, \\big[\\text{Student}(x) \\wedge \\text{Plays}(x, \\text{Cricket})\\big]$$\n\nThe conjunction insists that the witness really is a student *and* really plays cricket. Writing $\\exists x [\\text{Student}(x) \\rightarrow \\text{Plays}(x, \\text{Cricket})]$ would be satisfied by any single **non-student**, since the implication is then vacuously true — a classic error.\n\n**(iii) Not all students like both Mathematics and Science.**\n\n$$\\neg \\forall x\\, \\Big[\\text{Student}(x) \\rightarrow \\big(\\text{Likes}(x, \\text{Maths}) \\wedge \\text{Likes}(x, \\text{Science})\\big)\\Big]$$\n\nPushing the negation inwards, using $\\neg \\forall x\\, \\alpha \\equiv \\exists x\\, \\neg \\alpha$ and $\\neg(\\alpha \\rightarrow \\beta) \\equiv \\alpha \\wedge \\neg \\beta$:\n\n$$\\exists x\\, \\Big[\\text{Student}(x) \\wedge \\big(\\neg \\text{Likes}(x, \\text{Maths}) \\vee \\neg \\text{Likes}(x, \\text{Science})\\big)\\Big]$$\n\nIn words: *there is at least one student who fails to like at least one of the two subjects.* Note this is **not** the same as *'no student likes both'*.\n\n**(iv) Every man respects his parents.**\n\n$$\\forall x\\, \\forall y\\, \\big[\\text{Man}(x) \\wedge \\text{Parent}(y, x) \\rightarrow \\text{Respects}(x, y)\\big]$$\n\nTwo variables are needed because the sentence relates each man to each of **his own** parents; $\\text{Parent}(y, x)$ reads *'$y$ is a parent of $x$'* and ties the two together.\n\n#### (c) Resolution refutation and answer extraction\n\n**The knowledge base in first order logic**\n\n$$\\text{(1)} \\quad \\forall x\\, \\big[\\text{Man}(x) \\rightarrow \\text{Mortal}(x)\\big]$$\n$$\\text{(2)} \\quad \\text{Man}(\\text{Socrates})$$\n\n**Goal:** prove $\\text{Mortal}(\\text{Socrates})$.\n\n**Step 1 — Conversion to clause form**\n\n| Sentence | Operation | Clause |\n|---|---|---|\n| $\\forall x [\\text{Man}(x) \\rightarrow \\text{Mortal}(x)]$ | eliminate $\\rightarrow$: $\\forall x [\\neg \\text{Man}(x) \\vee \\text{Mortal}(x)]$; drop the universal quantifier, since variables in clause form are implicitly universally quantified | $C_1 = \\{\\neg \\text{Man}(x),\\; \\text{Mortal}(x)\\}$ |\n| $\\text{Man}(\\text{Socrates})$ | already a ground unit clause | $C_2 = \\{\\text{Man}(\\text{Socrates})\\}$ |\n\nThere is no existential quantifier, so no **skolemization** is required here.\n\n**Step 2 — Negate the goal and add it**\n\n$$C_3 = \\{\\neg \\text{Mortal}(\\text{Socrates})\\}$$\n\n**Step 3 — Resolution**\n\n| Step | Clauses resolved | Literals unified | Unifier $\\theta$ | Resolvent |\n|---|---|---|---|---|\n| 1 | $C_1 = \\{\\neg \\text{Man}(x), \\text{Mortal}(x)\\}$ and $C_3 = \\{\\neg \\text{Mortal}(\\text{Socrates})\\}$ | $\\text{Mortal}(x)$ with $\\text{Mortal}(\\text{Socrates})$ | $\\{x / \\text{Socrates}\\}$ | $C_4 = \\{\\neg \\text{Man}(\\text{Socrates})\\}$ |\n| 2 | $C_2 = \\{\\text{Man}(\\text{Socrates})\\}$ and $C_4 = \\{\\neg \\text{Man}(\\text{Socrates})\\}$ | $\\text{Man}(\\text{Socrates})$ with itself | $\\{\\}$ (already ground) | $\\square$ — **empty clause** |\n\n**Resolution tree**\n\n```\n   {¬Man(x), Mortal(x)}      {¬Mortal(Socrates)}\n              \\                     /\n               \\   θ = {x/Socrates}/\n                \\                 /\n              {¬Man(Socrates)}        {Man(Socrates)}\n                       \\                   /\n                        \\                 /\n                              □  (empty clause)\n```\n\nThe empty clause is unsatisfiable, so $KB \\cup \\{\\neg \\text{Mortal}(\\text{Socrates})\\}$ is unsatisfiable, and therefore\n\n$$\\mathbf{KB \\models \\text{Mortal}(\\text{Socrates})}$$\n\n**Step 4 — Answer extraction: *who* is mortal?**\n\nA refutation proof returns only *yes* or *no*. To obtain the **identity** of the object satisfying the query, use the **answer literal** technique.\n\nThe query is *'does there exist someone who is mortal?'*, that is $\\exists y\\; \\text{Mortal}(y)$. Negate it and attach a special predicate $\\text{Ans}(y)$ carrying the binding:\n\n$$C_5 = \\{\\neg \\text{Mortal}(y),\\; \\text{Ans}(y)\\}$$\n\n| Step | Clauses resolved | Unifier $\\theta$ | Resolvent |\n|---|---|---|---|\n| 1 | $C_1 = \\{\\neg \\text{Man}(x), \\text{Mortal}(x)\\}$ and $C_5 = \\{\\neg \\text{Mortal}(y), \\text{Ans}(y)\\}$ | $\\{y / x\\}$ | $C_6 = \\{\\neg \\text{Man}(x),\\; \\text{Ans}(x)\\}$ |\n| 2 | $C_2 = \\{\\text{Man}(\\text{Socrates})\\}$ and $C_6$ | $\\{x / \\text{Socrates}\\}$ | $C_7 = \\{\\text{Ans}(\\text{Socrates})\\}$ |\n\nThe derivation terminates when the only literal left is the answer literal. Reading its argument gives\n\n$$\\text{Answer: } y = \\text{Socrates}$$\n\n**Result: Socrates is mortal, and the answer literal has extracted *who* is mortal, not merely *that* someone is.**\n\n**Note on the method.** The composition of the unifiers along the refutation path is what carries the binding. The answer literal is never resolved upon — it is simply carried along and read off at the end. If several objects satisfied the query, further refutations would produce $\\text{Ans}$ literals for each, and a disjunction $\\text{Ans}(a) \\vee \\text{Ans}(b)$ would mean *'one of $a$ or $b$, but the proof does not determine which'*.",
+      "key_points": [
+        "FOPL adds objects, predicates, functions, variables and quantifiers; propositional logic has none of these",
+        "'Every student who studies passes' needs one axiom per individual in propositional logic, and fails for unknown or infinite domains",
+        "$\\forall$ pairs with $\\rightarrow$, $\\exists$ pairs with $\\wedge$ — using the wrong connective reverses the meaning",
+        "Clause form: $\\{\\neg \\text{Man}(x), \\text{Mortal}(x)\\}$, $\\{\\text{Man}(\\text{Socrates})\\}$; the unifier $\\{x/\\text{Socrates}\\}$ leads to the empty clause",
+        "The answer literal $\\text{Ans}(y)$ carries the binding and yields $y = \\text{Socrates}$"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) The steps of Natural Language Processing\n\n**Natural Language Processing** is the branch of AI concerned with making computers understand and generate human language. The difficulty is that natural language is **ambiguous at every level**, so processing proceeds through a pipeline in which each stage resolves a different kind of ambiguity.\n\n```\n  Input text\n      |\n      v\n  1. Morphological / Lexical Analysis   (words and their forms)\n      |\n      v\n  2. Syntactic Analysis (Parsing)       (grammatical structure)\n      |\n      v\n  3. Semantic Analysis                  (literal meaning)\n      |\n      v\n  4. Discourse Integration               (meaning in context)\n      |\n      v\n  5. Pragmatic Analysis                  (intended meaning)\n      |\n      v\n  Understanding / Response\n```\n\n**1. Morphological and lexical analysis.** The text is broken into tokens and each word is reduced to its root, with its affixes and part of speech identified.\n\n> *'The boys were playing'* $\\rightarrow$ `the` (determiner), `boy + s` (noun, plural), `be + ed` (verb, past), `play + ing` (verb, present participle)\n\nThis stage handles inflection, derivation and tokenisation, and builds the lexical entries the parser will use.\n\n**2. Syntactic analysis (parsing).** The sequence of words is checked against a grammar and arranged into a parse tree showing how the words relate structurally.\n\n> *'The boy ate an apple'* parses as $S \\rightarrow NP\\;VP$, with $NP = $ *'the boy'* and $VP = $ *'ate an apple'*.\n\nA sentence such as *'Colourless green ideas sleep furiously'* is syntactically well formed but semantically absurd, while *'Apple an ate boy the'* is rejected here. Structural ambiguity also surfaces at this stage: *'I saw the man with a telescope'* has two valid parse trees.\n\n**3. Semantic analysis.** Literal meaning is extracted by mapping the parse tree onto a meaning representation, checking that the combination makes sense and resolving **word sense ambiguity**.\n\n> *'I went to the bank'* — is `bank` a financial institution or a river bank? Semantic analysis uses selectional restrictions and the surrounding words to choose.\n\n> *'Hot ice cream'* is syntactically fine but semantically anomalous, and is rejected here.\n\n**4. Discourse integration.** The sentence is interpreted in the light of the sentences around it, resolving **anaphora** — pronouns and other references back to earlier text.\n\n> *'Ram went to the shop. **He** bought a book.'* — `He` must be resolved to Ram. Without the first sentence, the second has no determinate meaning.\n\nThis stage also tracks topic continuity and definite references such as *'the book'*.\n\n**5. Pragmatic analysis.** The **intended** meaning is recovered, which may differ sharply from the literal one. It uses world knowledge, speaker intention and conversational conventions.\n\n> *'Can you pass the salt?'* is literally a question about ability; pragmatically it is a **request**. Answering *'Yes'* and doing nothing would be literally correct and pragmatically wrong.\n\n> *'It's cold in here'* may be an indirect request to close the window.\n\n**Five applications of NLP**\n\n| Application | What it does |\n|---|---|\n| **Machine translation** | Translates text between languages — Google Translate, subtitle generation |\n| **Sentiment analysis** | Classifies opinion in reviews, social media and customer feedback |\n| **Chatbots and virtual assistants** | Siri, Alexa, customer-service bots that interpret and answer queries |\n| **Information retrieval and extraction** | Search engines, question answering, pulling structured facts out of documents |\n| **Text summarisation** | Condenses long documents into abstracts; also spam filtering and speech recognition |\n\n#### (b) Dempster-Shafer theory\n\n**Dempster-Shafer theory (DST)**, also called the theory of belief functions, is a generalisation of Bayesian probability designed to represent **ignorance** explicitly. Its central idea is that evidence can support a *set* of hypotheses without distinguishing among its members.\n\n**Frame of discernment $\\Theta$.** The set of mutually exclusive and exhaustive hypotheses. For a medical diagnosis,\n\n$$\\Theta = \\{\\text{Flu},\\; \\text{Cold},\\; \\text{Allergy},\\; \\text{Healthy}\\}$$\n\nBelief is assigned over the **power set** $2^{\\Theta}$, which for $|\\Theta| = 4$ has 16 members.\n\n**Basic probability assignment (bpa) $m$.** A function $m : 2^{\\Theta} \\rightarrow [0, 1]$ with\n\n$$m(\\emptyset) = 0 \\qquad \\text{and} \\qquad \\sum_{A \\subseteq \\Theta} m(A) = 1$$\n\n$m(A)$ is the belief committed **exactly** to $A$ and to no smaller subset. Assigning $m(\\{\\text{Flu}, \\text{Cold}\\}) = 0.6$ says *'the evidence points to flu or cold, but gives no reason to prefer either'*. $m(\\Theta)$ represents complete ignorance.\n\n**Belief function.** The total support for $A$, summing the mass of $A$ and of all its subsets:\n\n$$\\text{Bel}(A) = \\sum_{B \\subseteq A} m(B)$$\n\nThis is the **lower bound** on the probability of $A$ — the evidence that definitely commits to $A$.\n\n**Plausibility.** How much the evidence fails to contradict $A$:\n\n$$\\text{Pl}(A) = \\sum_{B \\,\\cap\\, A \\neq \\emptyset} m(B) = 1 - \\text{Bel}(\\neg A)$$\n\nThis is the **upper bound**. The true probability lies in the **belief interval**\n\n$$\\big[\\text{Bel}(A),\\; \\text{Pl}(A)\\big]$$\n\nand its width $\\text{Pl}(A) - \\text{Bel}(A)$ measures the **ignorance** about $A$. An interval of $[0, 1]$ means total ignorance; a point interval means the Bayesian case.\n\n**Dempster's rule of combination** merges two independent bodies of evidence $m_1$ and $m_2$:\n\n$$m_{1,2}(A) = \\frac{\\sum_{B \\,\\cap\\, C = A} m_1(B) \\cdot m_2(C)}{1 - K}, \\qquad K = \\sum_{B \\,\\cap\\, C = \\emptyset} m_1(B) \\cdot m_2(C)$$\n\nwhere $K$ measures the conflict between the two sources.\n\n**Differences from Bayesian reasoning**\n\n| Aspect | **Bayesian** | **Dempster-Shafer** |\n|---|---|---|\n| Belief assigned to | Individual hypotheses | **Subsets** of hypotheses |\n| Representing ignorance | Forced to split belief evenly — a uniform prior | Mass on $\\Theta$ or on a larger subset |\n| $P(A)$ and $P(\\neg A)$ | Must sum to 1 | $\\text{Bel}(A) + \\text{Bel}(\\neg A) \\leq 1$ |\n| Output | A single probability | An interval $[\\text{Bel}, \\text{Pl}]$ |\n| Prior required | Yes | No |\n| Combining evidence | Bayes' rule, needs conditional probabilities | Dempster's rule, needs only the bpas |\n| Cost | Manageable | Exponential in $|\\Theta|$, since it works over $2^{\\Theta}$ |\n\n**The essential distinction:** Bayesian reasoning cannot tell *'I have no evidence'* apart from *'the evidence is evenly balanced'* — both give 0.5. DST separates them: the first gives $[0, 1]$ and the second a narrow interval around 0.5. The price is computation over the power set, and Dempster's rule can produce counter-intuitive results when the sources conflict strongly ($K$ near 1).\n\n#### (c) The artificial neuron\n\nAn **artificial neuron** is the computational abstraction of a biological nerve cell. The biological neuron receives signals through dendrites, accumulates them in the cell body, and fires along its axon when the accumulated potential exceeds a threshold. The artificial neuron copies exactly this: weighted inputs, a summation, and a threshold-like activation.\n\n```\n   x1 ---- w1 ----\\\n                    \\\n   x2 ---- w2 -------> [ Σ ] ---> [ f ] ---> y\n                    /      ^        activation\n   xn ---- wn ----/        |\n                         bias b\n```\n\n| Component | Role | Biological counterpart |\n|---|---|---|\n| Inputs $x_i$ | The signals received | Dendrites |\n| Weights $w_i$ | Strength of each connection; learned during training | Synaptic strength |\n| Summation $\\Sigma$ | Accumulates the weighted inputs plus the bias | Cell body (soma) |\n| Bias $b$ | Shifts the threshold, so the neuron can fire independently of the inputs | Firing threshold |\n| Activation $f$ | Introduces non-linearity and bounds the output | Axon hillock firing decision |\n| Output $y$ | The signal passed on | Axon |\n\n**Net input**\n\n$$\\text{net} = \\sum_{i=1}^{n} w_i x_i + b$$\n\n**Output**\n\n$$y = f(\\text{net})$$\n\nThe activation function must be **non-linear**: without it, any stack of layers collapses into a single linear transformation and the network could not learn anything a single layer cannot.\n\n**Numerical computation**\n\nGiven $x_1 = 0.5$, $x_2 = 0.8$, $w_1 = 0.4$, $w_2 = 0.7$, $b = -0.3$.\n\n**Step 1 — Net input**\n\n$$\\text{net} = w_1 x_1 + w_2 x_2 + b$$\n\n$$\\text{net} = (0.4)(0.5) + (0.7)(0.8) + (-0.3)$$\n\n$$\\text{net} = 0.20 + 0.56 - 0.30 = 0.46$$\n\n**Step 2 — Sigmoid activation**\n\n$$y = \\sigma(\\text{net}) = \\frac{1}{1 + e^{-\\text{net}}} = \\frac{1}{1 + e^{-0.46}}$$\n\n$$e^{-0.46} \\approx 0.6313$$\n\n$$y = \\frac{1}{1 + 0.6313} = \\frac{1}{1.6313} \\approx 0.6130$$\n\n**Result: net input $= 0.46$ and output $y \\approx 0.613$.**\n\nSince $y > 0.5$, a binary classifier reading this neuron's output would assign the input to class 1. The sigmoid's output can be read as a probability, so the neuron reports roughly **61% confidence** in that class.\n\n**Common activation functions**\n\n| Function | Formula | Range | Note |\n|---|---|---|---|\n| Sigmoid | $1 / (1 + e^{-x})$ | $(0, 1)$ | Smooth, probabilistic reading; suffers vanishing gradients |\n| tanh | $(e^{x} - e^{-x}) / (e^{x} + e^{-x})$ | $(-1, 1)$ | Zero-centred, so usually trains faster than sigmoid |\n| ReLU | $\\max(0, x)$ | $[0, \\infty)$ | Cheap to compute, the default in deep networks |\n| Step | 1 if $x \\geq 0$ else 0 | $\\{0, 1\\}$ | Used in the original perceptron; not differentiable |",
+      "key_points": [
+        "NLP pipeline: morphological, syntactic, semantic, discourse, pragmatic — each resolves a different ambiguity",
+        "'Can you pass the salt?' shows the gap between literal and pragmatic meaning",
+        "DST: bpa over subsets of $\\Theta$, $\\text{Bel}(A) = \\sum_{B \\subseteq A} m(B)$, $\\text{Pl}(A) = 1 - \\text{Bel}(\\neg A)$; the interval width measures ignorance",
+        "Unlike Bayes, DST distinguishes 'no evidence' from 'evenly balanced evidence'",
+        "Neuron: net $= (0.4)(0.5) + (0.7)(0.8) - 0.3 = 0.46$; sigmoid output $y \\approx 0.613$"
+      ]
+    }
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "subject_code": "IT504",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7",
+      "Module 8"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Which of the following best describes a **rational agent**?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "An agent that always reaches the goal state" },
+        { "key": "b", "text": "An agent that acts so as to maximise its expected performance measure" },
+        { "key": "c", "text": "An agent that imitates human behaviour exactly" },
+        { "key": "d", "text": "An agent that has sensors but no actuators" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "In the PEAS description of a task environment, the letter **E** stands for:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Evaluation" },
+        { "key": "b", "text": "Environment" },
+        { "key": "c", "text": "Expectation" },
+        { "key": "d", "text": "Entropy" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "How many states of the 8-puzzle are reachable from a given start state?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$9!$" },
+        { "key": "b", "text": "$9!/2$" },
+        { "key": "c", "text": "$8!$" },
+        { "key": "d", "text": "$2^{9}$" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Which uninformed search is guaranteed to return the cheapest solution when step costs are unequal?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Breadth First Search" },
+        { "key": "b", "text": "Depth First Search" },
+        { "key": "c", "text": "Uniform Cost Search" },
+        { "key": "d", "text": "Depth Limited Search" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "For a tree with branching factor $b$ and maximum depth $m$, the space complexity of Depth First Search is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$O(b^{m})$" },
+        { "key": "b", "text": "$O(bm)$" },
+        { "key": "c", "text": "$O(m)$" },
+        { "key": "d", "text": "$O(b^{2})$" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "A heuristic $h(n)$ is **admissible** if, for every node $n$ with true cost $h^{*}(n)$ to the goal:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$h(n) = 0$" },
+        { "key": "b", "text": "$h(n) \\geq h^{*}(n)$" },
+        { "key": "c", "text": "$h(n) \\leq h^{*}(n)$" },
+        { "key": "d", "text": "$h(n) = g(n)$" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The evaluation function used by A\\* search is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$f(n) = h(n)$" },
+        { "key": "b", "text": "$f(n) = g(n)$" },
+        { "key": "c", "text": "$f(n) = g(n) + h(n)$" },
+        { "key": "d", "text": "$f(n) = g(n) - h(n)$" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "In a minimax game tree, the MAX player at the root assumes that the opponent will:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "play randomly" },
+        { "key": "b", "text": "play so as to minimise MAX's utility" },
+        { "key": "c", "text": "cooperate with MAX" },
+        { "key": "d", "text": "stop playing after one move" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "The first order logic sentence $\\forall x\\, [\\text{Dog}(x) \\rightarrow \\text{HasTail}(x)]$ represents:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Some dogs have tails" },
+        { "key": "b", "text": "All dogs have tails" },
+        { "key": "c", "text": "No dog has a tail" },
+        { "key": "d", "text": "Every tail belongs to a dog" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "In a frame-based knowledge representation, a named attribute of a frame is called a:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Slot" },
+        { "key": "b", "text": "Token" },
+        { "key": "c", "text": "Arc" },
+        { "key": "d", "text": "Script" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "In Bayes' theorem $P(H \\mid E) = \\frac{P(E \\mid H) \\cdot P(H)}{P(E)}$, the term $P(H)$ is called the:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "Posterior probability" },
+        { "key": "b", "text": "Likelihood" },
+        { "key": "c", "text": "Prior probability" },
+        { "key": "d", "text": "Evidence" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which of the following is an example of **unsupervised learning**?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Linear regression" },
+        { "key": "b", "text": "k-means clustering" },
+        { "key": "c", "text": "Decision tree classification" },
+        { "key": "d", "text": "Logistic regression" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "What is an intelligent agent? Describe the **PEAS** framework and write the PEAS description for (i) an automated taxi driver and (ii) a medical diagnosis system.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "You have an 8 litre jug full of water and two empty jugs of 5 litres and 3 litres. None of the jugs has any marking and no other measuring device is available. Formulate this as a state-space search problem — state representation, initial state, goal state and operators — and give a sequence of moves that divides the water into two parts of 4 litres each.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "State and explain the Hill Climbing search algorithm. Explain the three ways in which it can fail — local maximum, plateau and ridge — and state one remedy for each.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Explain Alpha-Beta pruning. For the game tree below the root is a MAX node, the next level holds MIN nodes $B_1, B_2$, the third level holds MAX nodes $C_1 \\ldots C_4$ and the leaves, read left to right, are $L_1 \\ldots L_8 = 3, 5, 6, 9, 1, 2, 0, -1$. Each $C_i$ owns two consecutive leaves and each $B_j$ owns two consecutive $C_i$ nodes. Evaluate the tree left to right, give the minimax value of the root and list the leaves that are never examined.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "In a certain population 1% of people carry a particular condition. A screening test returns positive for 90% of the people who carry the condition, and it also returns positive for 8% of the people who do not. Using Bayes' theorem, find the probability that a person who tests positive actually carries the condition. Comment on the result.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Explain Breadth First Search, Depth First Search, Depth Limited Search and Iterative Deepening Search, and compare them on completeness, optimality, time complexity and space complexity. [7]\n(b) For the state space graph below, where S is the start node and G is the goal node and the MoveGen function returns neighbours in alphabetical order, draw the search tree and give the path found by BFS and by DFS. Edges: S-A, S-D, A-B, A-C, B-E, C-E, D-E, D-G, E-G. [5]\n(c) Iterative Deepening Search re-expands the same nodes in every iteration. Explain why it is still preferred over BFS when the branching factor is large. [3]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) State the evaluation function of A\\* search and explain the difference between an **admissible** and a **consistent** (monotonic) heuristic. Show that A\\* with an admissible heuristic returns an optimal solution in tree search. [6]\n(b) For the graph below, trace A\\* from S to G. Show the OPEN list at every step, the $g$, $h$ and $f$ value of every node expanded, and the final path with its cost.\nEdges with costs: S-A = 2, S-B = 4, A-C = 3, A-D = 7, B-D = 1, C-G = 6, D-G = 2.\nHeuristic values: $h(S) = 7$, $h(A) = 6$, $h(B) = 3$, $h(C) = 6$, $h(D) = 2$, $h(G) = 0$. [6]\n(c) Give two reasons why A\\* becomes impractical on large problems and name two memory-bounded variants that address them. [3]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L5"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Represent the following argument in propositional logic and show by a truth table that it is valid: *'If it rains, the match is cancelled. If the match is cancelled, the ground stays dry. It rained. Therefore the ground stayed dry.'* [5]\n(b) Convert the following knowledge base into Conjunctive Normal Form: $P \\rightarrow Q$, $Q \\rightarrow R$, $\\neg R \\vee S$, $P$. [4]\n(c) Add the negation of the goal $S$ to the clauses of part (b) and prove by resolution refutation that $KB \\models S$. Show every resolvent and the empty clause. [6]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L5"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Draw and explain a semantic network for the following: *Tom is a cat. Tom is owned by Babuji. Tom is ginger in colour. Cats like fish. A cat is a mammal. All mammals are animals. Mammals have fur.* [5]\n(b) What is a frame? Represent the same knowledge using frames, showing slots, fillers and inheritance, and compare semantic nets with frames. [5]\n(c) What is an expert system? Explain its architecture and the phases of expert system development, and name one well known expert system with its application area. [5]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) What is a Bayesian Belief Network? For the network with arcs $A \\rightarrow B$, $A \\rightarrow D$, $B \\rightarrow C$ and $D \\rightarrow C$, write the joint probability distribution $P(A, B, C, D)$ and state how many independent parameters it needs compared with a full joint distribution over four Boolean variables. [6]\n(b) Distinguish between a crisp set and a fuzzy set, and explain how a fuzzy inference system uses IF-THEN rules. [4]\n(c) Compare supervised, unsupervised and reinforcement learning, giving one real application of each. [5]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L5"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "A **rational agent** is one that, for every possible percept sequence, selects the action expected to maximise its **performance measure**, given the evidence from its percepts and whatever built-in knowledge it has.\n\n- Option (a) — rationality does not guarantee success. An agent can act rationally and still fail if the environment is partially observable or stochastic.\n- Option (b) — **correct**. Rationality is about maximising *expected* performance, not about being perfect or omniscient.\n- Option (c) — that describes the Turing Test view of *human-like* behaviour, not rationality. Humans are often irrational.\n- Option (d) — an agent without actuators cannot act at all.",
+      "key_points": [
+        "Rational = maximises expected performance measure, not guaranteed success",
+        "Rationality depends on the percept sequence and built-in knowledge",
+        "Rational behaviour is not the same as human behaviour"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "**PEAS** stands for **P**erformance measure, **E**nvironment, **A**ctuators, **S**ensors. It is the standard way of specifying a task environment before designing an agent for it.\n\n| Letter | Meaning | Example (automated taxi) |\n|---|---|---|\n| P | Performance measure | Safety, speed, legality, passenger comfort |\n| E | Environment | Roads, traffic, pedestrians, weather |\n| A | Actuators | Steering, accelerator, brake, horn, display |\n| S | Sensors | Cameras, GPS, speedometer, LIDAR |",
+      "key_points": [
+        "PEAS = Performance measure, Environment, Actuators, Sensors",
+        "PEAS specifies the task environment before the agent is designed"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "The 8-puzzle has 9 tiles (8 numbered tiles plus a blank) in 9 cells, giving $9! = 362880$ arrangements in total.\n\nHowever, a legal slide move always changes the **parity of the permutation** together with the blank's row, so the state space splits into **two disjoint halves**. A configuration in one half can never be transformed into a configuration in the other.\n\n$$\\text{Reachable states} = \\frac{9!}{2} = \\frac{362880}{2} = 181440$$\n\nThis is why some randomly shuffled 8-puzzles are **unsolvable** for a given goal state.",
+      "key_points": [
+        "Total arrangements $= 9! = 362880$",
+        "Legal moves preserve parity, splitting the space into two halves",
+        "Reachable states $= 9!/2 = 181440$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "c",
+      "solution": "**Uniform Cost Search (UCS)** expands the node with the smallest path cost $g(n)$ from the start, so the first time it expands the goal it has already found the cheapest route to it.\n\n- **BFS** is optimal only in the special case where **all step costs are equal**, because then the shallowest solution is also the cheapest.\n- **DFS** is neither complete (on infinite paths) nor optimal.\n- **DLS** inherits DFS's lack of optimality and can also miss the solution if the depth limit $l$ is less than the solution depth $d$.\n\nUCS is complete and optimal whenever every step cost is $\\geq \\epsilon > 0$.",
+      "key_points": [
+        "UCS expands the node with lowest $g(n)$, so it is cost-optimal",
+        "BFS is optimal only when all step costs are equal",
+        "UCS needs every step cost $\\geq \\epsilon > 0$ to stay complete"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "DFS stores only the nodes on the **current path** from the root, plus the unexpanded siblings at each level of that path. The path is at most $m$ deep and each level contributes at most $b$ siblings:\n\n$$\\text{Space} = O(bm)$$\n\nThis **linear** memory use is DFS's main advantage over BFS, which must store the whole frontier, $O(b^{d})$.\n\n- Option (a) $O(b^{m})$ is the **time** complexity of DFS, not its space complexity.\n- Option (c) $O(m)$ holds only for backtracking search, which generates one successor at a time.",
+      "key_points": [
+        "DFS stores the current path plus siblings: $O(bm)$",
+        "$O(b^{m})$ is the time complexity, not the space complexity",
+        "Linear memory is DFS's main advantage over BFS"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "A heuristic is **admissible** when it never overestimates the true remaining cost:\n\n$$h(n) \\leq h^{*}(n) \\quad \\text{for every node } n$$\n\nAn admissible heuristic is therefore **optimistic** — it always believes the goal is at least as close as it really is. This is exactly the property A\\* needs to guarantee optimality: an optimal goal can never be overlooked in favour of a more expensive one, because the cheaper route's $f$ value can never be inflated past the true optimum.\n\nThe straight-line distance is the classic admissible heuristic for route finding, because no road can be shorter than the straight line.",
+      "key_points": [
+        "Admissible: $h(n) \\leq h^{*}(n)$ — never overestimates",
+        "Admissibility makes A\\* optimal in tree search",
+        "Straight-line distance is the standard admissible example"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "A\\* orders its frontier by\n\n$$f(n) = g(n) + h(n)$$\n\nwhere $g(n)$ is the cost already paid to reach $n$ from the start and $h(n)$ is the estimated cost from $n$ to the goal. So $f(n)$ is the estimated cost of the **cheapest solution through $n$**.\n\n- $f(n) = h(n)$ alone gives **Greedy Best First Search** — fast but not optimal.\n- $f(n) = g(n)$ alone gives **Uniform Cost Search** — optimal but uninformed.\n\nA\\* combines the two and is both complete and optimal when $h$ is admissible.",
+      "key_points": [
+        "$f(n) = g(n) + h(n)$: cost so far plus estimated cost to go",
+        "$f = h$ alone is Greedy Best First Search",
+        "$f = g$ alone is Uniform Cost Search"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "Minimax assumes an **optimal opponent**. MAX chooses the move with the largest backed-up value, while MIN is assumed to choose the move with the smallest value:\n\n| Node type | Backed-up value |\n|---|---|\n| Terminal | $\\text{MINIMAX}(n) = \\text{UTILITY}(n)$ |\n| MAX node | $\\text{MINIMAX}(n) = \\max_{s} \\text{MINIMAX}(s)$ over all successors $s$ |\n| MIN node | $\\text{MINIMAX}(n) = \\min_{s} \\text{MINIMAX}(s)$ over all successors $s$ |\n\nBecause MAX plans against the worst case, the minimax value is a **guaranteed lower bound** on what MAX can achieve, whatever MIN actually does.",
+      "key_points": [
+        "Minimax assumes the opponent plays optimally against MAX",
+        "MAX takes the maximum, MIN takes the minimum of backed-up values",
+        "The minimax value is a guaranteed worst-case outcome for MAX"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "The universal quantifier $\\forall x$ ranges over everything in the domain, and the implication restricts the claim to dogs only:\n\n$$\\forall x\\, [\\text{Dog}(x) \\rightarrow \\text{HasTail}(x)]$$\n\nreads *'for every object $x$, if $x$ is a dog then $x$ has a tail'* — that is, **all dogs have tails**. It says nothing about non-dogs, because the implication is vacuously true when $\\text{Dog}(x)$ is false.\n\n- *'Some dogs have tails'* needs the existential quantifier with a **conjunction**: $\\exists x\\, [\\text{Dog}(x) \\wedge \\text{HasTail}(x)]$.\n- Using $\\wedge$ with $\\forall$ — $\\forall x\\,[\\text{Dog}(x) \\wedge \\text{HasTail}(x)]$ — would wrongly claim that *everything* is a dog.",
+      "key_points": [
+        "$\\forall$ pairs with $\\rightarrow$; $\\exists$ pairs with $\\wedge$",
+        "The implication is vacuously true for every non-dog",
+        "$\\forall x [P(x) \\wedge Q(x)]$ would claim everything is a dog"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "a",
+      "solution": "A **frame** is a record-like structure for a stereotyped object or situation. Each named attribute of the frame is a **slot**, and the value stored in it is the **filler**.\n\n```\nFrame: Cat\n  is-a      : Mammal        <- slot : filler\n  has-part  : Tail, Whiskers\n  eats      : Fish\n  legs      : 4 (default)\n```\n\nSlots may hold values, defaults, ranges, or procedural attachments such as `if-needed` and `if-added` demons. The `is-a` slot provides **inheritance**, so `Cat` automatically acquires every property of `Mammal`.\n\n- An **arc** is the corresponding idea in a semantic *network*, not a frame.\n- A **script** is a frame-like structure for a stereotyped *sequence of events*.",
+      "key_points": [
+        "Slot = attribute name, filler = its value",
+        "The `is-a` slot gives inheritance from the parent frame",
+        "Slots can hold defaults and procedural attachments (demons)"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "In\n\n$$P(H \\mid E) = \\frac{P(E \\mid H) \\cdot P(H)}{P(E)}$$\n\neach term has a standard name:\n\n| Term | Name | Meaning |\n|---|---|---|\n| $P(H)$ | **Prior** | Belief in $H$ before seeing any evidence |\n| $P(E \\mid H)$ | **Likelihood** | How well $H$ explains the evidence $E$ |\n| $P(E)$ | **Evidence** (normalising constant) | Total probability of observing $E$ |\n| $P(H \\mid E)$ | **Posterior** | Revised belief in $H$ after seeing $E$ |\n\nBayes' rule is therefore the machinery for turning a prior into a posterior as evidence arrives.",
+      "key_points": [
+        "$P(H)$ is the prior — belief before the evidence",
+        "$P(E \\mid H)$ is the likelihood, $P(H \\mid E)$ is the posterior",
+        "$P(E)$ is the normalising constant"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "**Unsupervised learning** works on **unlabelled** data — the algorithm is given only inputs and must discover structure by itself.\n\n**k-means clustering** takes unlabelled points and groups them into $k$ clusters by minimising the within-cluster distance, with no target values supplied.\n\n- Linear regression, decision tree classification and logistic regression all need **labelled** training examples $(x, y)$, so all three are **supervised**.\n\n| Type | Data | Typical task |\n|---|---|---|\n| Supervised | Labelled $(x, y)$ | Classification, regression |\n| Unsupervised | Unlabelled $x$ | Clustering, dimensionality reduction |\n| Reinforcement | Reward signal | Sequential decision making |",
+      "key_points": [
+        "Unsupervised learning uses unlabelled data",
+        "k-means groups points into $k$ clusters with no target labels",
+        "Regression and classification both need labels, so they are supervised"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### Intelligent agent\n\nAn **agent** is anything that perceives its environment through **sensors** and acts upon that environment through **actuators**. An **intelligent (rational) agent** chooses, for every percept sequence, the action that maximises its expected **performance measure**, given its percepts and its built-in knowledge.\n\nThe agent function maps percept histories to actions:\n\n$$f : \\mathcal{P}^{*} \\rightarrow \\mathcal{A}$$\n\n**Properties of an intelligent agent:**\n\n- **Autonomy** — acts on its own experience, not only on the designer's prior knowledge\n- **Reactivity** — responds to changes in the environment in good time\n- **Pro-activeness** — takes the initiative to achieve its goals\n- **Social ability** — interacts with other agents or with people where needed\n\n#### The PEAS framework\n\nBefore an agent can be designed, the task environment must be specified. **PEAS** gives the four things that must be fixed:\n\n| Letter | Component | What it fixes |\n|---|---|---|\n| **P** | Performance measure | The criterion of success |\n| **E** | Environment | The world the agent operates in |\n| **A** | Actuators | How the agent acts |\n| **S** | Sensors | How the agent perceives |\n\n#### (i) Automated taxi driver\n\n| Component | Description |\n|---|---|\n| **Performance** | Safe journey, legal driving, fast trip, passenger comfort, low fuel cost, maximum profit |\n| **Environment** | Roads, other traffic, pedestrians, traffic signals, road signs, weather, customers |\n| **Actuators** | Steering, accelerator, brake, indicator, horn, display screen, speech output |\n| **Sensors** | Cameras, LIDAR, speedometer, odometer, GPS, engine sensors, microphone, keyboard |\n\n#### (ii) Medical diagnosis system\n\n| Component | Description |\n|---|---|\n| **Performance** | Correct diagnosis, healthy patient, minimum cost, no unnecessary tests, no lawsuits |\n| **Environment** | Patient, hospital staff, laboratory, medical records |\n| **Actuators** | Display of questions, tests to order, diagnosis, treatment plan, referrals |\n| **Sensors** | Keyboard entry of symptoms, patient answers, laboratory reports, imaging results |",
+      "key_points": [
+        "Agent = sensors + actuators; rational agent maximises expected performance",
+        "PEAS = Performance measure, Environment, Actuators, Sensors",
+        "PEAS specifies the task environment *before* the agent is designed",
+        "Autonomy, reactivity, pro-activeness and social ability characterise an intelligent agent"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "#### State representation\n\nA state is an ordered triple giving the amount of water in each jug:\n\n$$(x, y, z) \\quad \\text{where } x = \\text{litres in the 8 L jug},\\; y = \\text{litres in the 5 L jug},\\; z = \\text{litres in the 3 L jug}$$\n\nwith the constraints $0 \\leq x \\leq 8$, $0 \\leq y \\leq 5$, $0 \\leq z \\leq 3$ and $x + y + z = 8$ (no water is added or spilled).\n\n- **Initial state:** $(8, 0, 0)$\n- **Goal state:** $(4, 4, 0)$ — four litres in the 8 L jug and four litres in the 5 L jug\n\n#### Operators\n\nSince the jugs are unmarked and no water may be thrown away, the only legal action is to **pour from one jug into another until either the source empties or the destination fills**. For every ordered pair of jugs $(i, j)$ with $i \\neq j$:\n\n$$\\text{Pour}(i, j): \\quad \\text{amount} = \\min(\\text{content}_i,\\; \\text{capacity}_j - \\text{content}_j)$$\n\nThis gives six operators: Pour(8,5), Pour(8,3), Pour(5,8), Pour(5,3), Pour(3,8), Pour(3,5).\n\n#### Solution sequence\n\n| Step | Action | State $(8, 5, 3)$ |\n|---|---|---|\n| 0 | Initial state | $(8, 0, 0)$ |\n| 1 | Pour 8 L jug into 5 L jug | $(3, 5, 0)$ |\n| 2 | Pour 5 L jug into 3 L jug | $(3, 2, 3)$ |\n| 3 | Pour 3 L jug into 8 L jug | $(6, 2, 0)$ |\n| 4 | Pour 5 L jug into 3 L jug | $(6, 0, 2)$ |\n| 5 | Pour 8 L jug into 5 L jug | $(1, 5, 2)$ |\n| 6 | Pour 5 L jug into 3 L jug | $(1, 4, 3)$ |\n| 7 | Pour 3 L jug into 8 L jug | $(4, 4, 0)$ |\n\n**Result: the goal state $(4, 4, 0)$ is reached in 7 pourings**, leaving 4 litres in the 8 L jug and 4 litres in the 5 L jug.\n\nThe state space is finite — at most $9 \\times 6 \\times 4 = 216$ triples, of which only those summing to 8 are legal — so Breadth First Search on this space is guaranteed to find the shortest sequence of pourings.",
+      "key_points": [
+        "State $(x, y, z)$ with $x + y + z = 8$; initial $(8,0,0)$, goal $(4,4,0)$",
+        "The only operator is Pour($i$, $j$) until source empties or destination fills",
+        "Six operators arise from the three ordered jug pairs",
+        "The goal is reached in 7 pourings; BFS finds the shortest sequence"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Hill Climbing search\n\nHill Climbing is a **local search** technique. It keeps only the current state, repeatedly moves to the best neighbouring state, and stops when no neighbour is better. It needs no search tree and no frontier, so its memory use is **constant**.\n\n**Algorithm:**\n\n1. Let `current` be the initial state.\n2. Generate all neighbours of `current` and evaluate each with the objective function.\n3. Let `neighbour` be the highest valued successor.\n4. If $\\text{value}(\\text{neighbour}) \\leq \\text{value}(\\text{current})$, return `current` — this is a peak.\n5. Otherwise set `current` $\\leftarrow$ `neighbour` and go to step 2.\n\nBecause it never looks beyond its immediate neighbours, Hill Climbing has been called *'trying to find the top of Mount Everest in a thick fog while suffering from amnesia'*. It is **incomplete** and **not optimal**.\n\n#### The three ways Hill Climbing fails\n\n| Problem | What it is | Why the search stops | Remedy |\n|---|---|---|---|\n| **Local maximum** | A peak that is higher than every neighbour but lower than the global maximum | Every move looks downhill, so the algorithm halts on a sub-optimal peak | **Random restart hill climbing** — run from many random start states and keep the best result; or **simulated annealing**, which accepts some downhill moves |\n| **Plateau** | A flat region where all neighbours have the same value; may be a shoulder or a flat local maximum | No neighbour is strictly better, so there is no gradient to follow | Allow a bounded number of **sideways moves** so a shoulder can be crossed, with a limit to avoid looping on a flat maximum |\n| **Ridge** | A sequence of local maxima forming a narrow rising edge that is not aligned with the available moves | Every single move goes downhill even though the ridge itself rises | Use **compound (multi-step) operators** that move diagonally along the ridge, or **stochastic hill climbing** to vary the direction |\n\n#### Variants that reduce these failures\n\n- **Stochastic hill climbing** — picks randomly among the uphill moves, weighted by steepness\n- **First-choice hill climbing** — generates successors randomly until a better one appears; useful when a state has thousands of neighbours\n- **Random restart hill climbing** — if each run succeeds with probability $p$, the expected number of restarts is $1/p$, so it is **almost surely complete**",
+      "key_points": [
+        "Hill Climbing keeps only the current state — constant memory, but incomplete and not optimal",
+        "Local maximum: fixed by random restarts or simulated annealing",
+        "Plateau: fixed by allowing a bounded number of sideways moves",
+        "Ridge: fixed by compound operators that move along the ridge",
+        "Random restart hill climbing needs $1/p$ restarts on average"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### Alpha-Beta pruning\n\nAlpha-Beta pruning returns **exactly the same move as minimax** while examining far fewer nodes. It carries two bounds down the tree:\n\n- $\\alpha$ — the best value found so far **for MAX** along the current path (a lower bound)\n- $\\beta$ — the best value found so far **for MIN** along the current path (an upper bound)\n\nWhenever $\\alpha \\geq \\beta$ the remaining children of the current node can be discarded, because neither player would ever allow play to reach them. With a perfect move ordering the number of leaves examined falls from $O(b^{d})$ to $O(b^{d/2})$, which **doubles the search depth** reachable in the same time.\n\n#### Tree structure\n\n| Node | Type | Children |\n|---|---|---|\n| Root | MAX | $B_1$, $B_2$ |\n| $B_1$ | MIN | $C_1$, $C_2$ |\n| $B_2$ | MIN | $C_3$, $C_4$ |\n| $C_1$ | MAX | $L_1 = 3$, $L_2 = 5$ |\n| $C_2$ | MAX | $L_3 = 6$, $L_4 = 9$ |\n| $C_3$ | MAX | $L_5 = 1$, $L_6 = 2$ |\n| $C_4$ | MAX | $L_7 = 0$, $L_8 = -1$ |\n\n#### Left-to-right trace\n\n**Step 1 — $C_1$** with $\\alpha = -\\infty$, $\\beta = +\\infty$: examine $L_1 = 3$ then $L_2 = 5$, so $C_1 = 5$.\n\n**Step 2 — $B_1$** now has $\\beta = \\min(+\\infty, 5) = 5$. Since $\\alpha = -\\infty < \\beta = 5$, continue.\n\n**Step 3 — $C_2$** with $\\alpha = -\\infty$, $\\beta = 5$: examine $L_3 = 6$. As $C_2$ is a MAX node its value is already $\\geq 6 > \\beta = 5$, so\n\n$$\\alpha = 6 \\geq \\beta = 5 \\;\\Rightarrow\\; \\text{beta cut-off}$$\n\nand $L_4 = 9$ is **never examined**. MIN at $B_1$ already has the option worth 5 and would never choose this branch.\n\n**Step 4 — $B_1 = \\min(5, 6) = 5$.** The root updates $\\alpha = 5$.\n\n**Step 5 — $C_3$** with $\\alpha = 5$, $\\beta = +\\infty$: examine $L_5 = 1$ and $L_6 = 2$, so $C_3 = 2$.\n\n**Step 6 — $B_2$** now has $\\beta = \\min(+\\infty, 2) = 2$. At the root $\\alpha = 5$, so\n\n$$\\alpha = 5 \\geq \\beta = 2 \\;\\Rightarrow\\; \\text{alpha cut-off}$$\n\nand the whole subtree $C_4$ — both $L_7 = 0$ and $L_8 = -1$ — is **pruned**. MAX already has 5 from $B_1$ and this branch can offer at most 2.\n\n#### Result\n\n$$\\text{Minimax value of the root} = \\max(5, 2) = \\mathbf{5}$$\n\n**MAX should play the move leading to $B_1$.**\n\n**Leaves never examined: $L_4 = 9$ (beta cut-off), $L_7 = 0$ and $L_8 = -1$ (alpha cut-off).** Five of the eight leaves were enough to pick the correct move.",
+      "key_points": [
+        "$\\alpha$ = best for MAX so far, $\\beta$ = best for MIN so far; prune when $\\alpha \\geq \\beta$",
+        "Minimax value of the root is 5, reached through $B_1$",
+        "Pruned leaves: $L_4 = 9$ by beta cut-off, $L_7 = 0$ and $L_8 = -1$ by alpha cut-off",
+        "Perfect ordering reduces leaves from $O(b^{d})$ to $O(b^{d/2})$"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "#### Given\n\nLet $C$ be the event *'the person carries the condition'* and $+$ the event *'the test is positive'*.\n\n$$P(C) = 0.01, \\qquad P(\\neg C) = 0.99$$\n$$P(+ \\mid C) = 0.90 \\quad \\text{(sensitivity)}, \\qquad P(+ \\mid \\neg C) = 0.08 \\quad \\text{(false positive rate)}$$\n\n**Required:** $P(C \\mid +)$.\n\n#### Step 1 — Total probability of a positive test\n\n$$P(+) = P(+ \\mid C) \\cdot P(C) + P(+ \\mid \\neg C) \\cdot P(\\neg C)$$\n\n$$P(+) = (0.90)(0.01) + (0.08)(0.99) = 0.009 + 0.0792 = 0.0882$$\n\n#### Step 2 — Apply Bayes' theorem\n\n$$P(C \\mid +) = \\frac{P(+ \\mid C) \\cdot P(C)}{P(+)} = \\frac{0.009}{0.0882} \\approx 0.1020$$\n\n**Result: $P(C \\mid +) \\approx 0.102$, that is about 10.2%.**\n\n#### Comment\n\nEven though the test detects 90% of true carriers, a positive result means only a **10% chance** of actually carrying the condition. The reason is the very low **prior** $P(C) = 0.01$:\n\n- True positives in 10000 people: $10000 \\times 0.01 \\times 0.90 = 90$\n- False positives: $10000 \\times 0.99 \\times 0.08 = 792$\n\nThe 792 false positives swamp the 90 true positives. This is the **base rate fallacy** — ignoring the prior leads people to read a positive result as near-certainty. It is exactly why screening tests are followed by a second, more specific confirmatory test.",
+      "key_points": [
+        "$P(+) = 0.009 + 0.0792 = 0.0882$ by the total probability rule",
+        "$P(C \\mid +) = 0.009 / 0.0882 \\approx 10.2\\%$",
+        "A low prior makes false positives dominate: 792 against 90 per 10000",
+        "This is the base rate fallacy — the prior cannot be ignored"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) The four blind search strategies\n\nAll four are **uninformed** — they use no knowledge beyond the problem definition itself.\n\n**Breadth First Search (BFS)** expands the shallowest unexpanded node, using a **FIFO queue** as the frontier. It sweeps the tree level by level, so the first goal it reaches is the shallowest one.\n\n**Depth First Search (DFS)** expands the deepest unexpanded node, using a **LIFO stack**. It plunges down one branch to the bottom and only then backtracks.\n\n**Depth Limited Search (DLS)** is DFS with a cut-off depth $l$: any node at depth $l$ is treated as having no successors. This cures DFS's failure on infinite paths, but if $l < d$ the search returns *failure* even though a solution exists.\n\n**Iterative Deepening Search (IDS)** runs DLS repeatedly with $l = 0, 1, 2, 3, \\ldots$ until a solution is found. It combines DFS's linear memory with BFS's completeness and optimality.\n\n**Comparison** (with $b$ = branching factor, $d$ = depth of shallowest solution, $m$ = maximum depth, $l$ = depth limit):\n\n| Criterion | BFS | DFS | DLS | IDS |\n|---|---|---|---|---|\n| **Complete?** | Yes (if $b$ finite) | No | Yes, only if $l \\geq d$ | Yes |\n| **Optimal?** | Yes, if step costs equal | No | No | Yes, if step costs equal |\n| **Time** | $O(b^{d})$ | $O(b^{m})$ | $O(b^{l})$ | $O(b^{d})$ |\n| **Space** | $O(b^{d})$ | $O(bm)$ | $O(bl)$ | $O(bd)$ |\n| **Frontier** | FIFO queue | LIFO stack | LIFO stack | LIFO stack |\n\nThe decisive line is **space**. BFS must hold the whole frontier in memory, and at $b = 10$ with $d = 12$ that is roughly $10^{12}$ nodes — impossible. IDS reaches the same answer in $O(bd)$ memory.\n\n#### (b) Search on the given graph\n\n**Adjacency list** (neighbours in alphabetical order, as MoveGen returns them):\n\n| Node | Neighbours |\n|---|---|\n| S | A, D |\n| A | B, C, S |\n| B | A, E |\n| C | A, E |\n| D | E, G, S |\n| E | B, C, D, G |\n| G | D, E |\n\n**Breadth First Search**\n\n| Step | Node expanded | Frontier (FIFO) after expansion |\n|---|---|---|\n| 0 | — | S |\n| 1 | S | A, D |\n| 2 | A | D, B, C |\n| 3 | D | B, C, E, **G** |\n| 4 | B | C, E, G |\n| 5 | C | E, G |\n| 6 | E | G |\n| 7 | **G** | goal reached |\n\nG is generated while expanding D at depth 2, so BFS returns the **shallowest** path:\n\n$$\\text{BFS path: } S \\rightarrow D \\rightarrow G \\quad (\\text{2 edges})$$\n\n**Depth First Search**\n\n| Step | Current node | Action |\n|---|---|---|\n| 1 | S | go to first unvisited neighbour **A** |\n| 2 | A | go to **B** |\n| 3 | B | A visited, go to **E** |\n| 4 | E | B visited, go to **C** |\n| 5 | C | A and E both visited — **dead end, backtrack to E** |\n| 6 | E | next unvisited neighbour is **D** |\n| 7 | D | next neighbour is **G** — goal reached |\n\nVisiting order: **S, A, B, E, C, D, G**\n\n$$\\text{DFS path: } S \\rightarrow A \\rightarrow B \\rightarrow E \\rightarrow D \\rightarrow G \\quad (\\text{5 edges})$$\n\n**Observation:** BFS found a path of 2 edges while DFS returned one of 5 edges, and DFS also had to backtrack once from C. This is the practical meaning of *'BFS is optimal, DFS is not'*.\n\n#### (c) Why IDS is still preferred over BFS\n\nIDS does repeat work: the nodes at depth 1 are generated $d$ times, those at depth 2 are generated $d-1$ times, and so on. The total number of node generations is\n\n$$N(\\text{IDS}) = (d)b + (d-1)b^{2} + \\cdots + (1)b^{d}$$\n\nagainst $N(\\text{BFS}) = b + b^{2} + \\cdots + b^{d}$.\n\nBut **the deepest level dominates the count**. In a tree of branching factor $b$, the bottom level holds roughly a $\\frac{b-1}{b}$ fraction of all nodes, and IDS generates that level only once. For $b = 10$, $d = 5$:\n\n- IDS: $50 + 400 + 3000 + 20000 + 100000 = 123450$ nodes\n- BFS: $10 + 100 + 1000 + 10000 + 100000 = 111100$ nodes\n\nThat is only about **11% more work**, and the overhead *shrinks* as $b$ grows. In exchange, memory falls from $O(b^{d})$ to $O(bd)$ — from 100000 nodes to 50. Since memory, not time, is what actually breaks a search on a large problem, **IDS is the preferred uninformed strategy whenever the search depth is unknown**.",
+      "key_points": [
+        "BFS: FIFO, complete and optimal, but $O(b^{d})$ space; DFS: LIFO, $O(bm)$ space, neither complete nor optimal",
+        "IDS combines DFS's $O(bd)$ memory with BFS's completeness and optimality",
+        "On the given graph BFS returns $S \\rightarrow D \\rightarrow G$ (2 edges), DFS returns $S \\rightarrow A \\rightarrow B \\rightarrow E \\rightarrow D \\rightarrow G$ (5 edges)",
+        "IDS repeats work but the deepest level dominates, costing only ~11% extra at $b = 10$",
+        "Memory, not time, is what breaks a search — hence IDS over BFS"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) A\\*, admissibility and consistency\n\n**Evaluation function.** A\\* expands the frontier node with the smallest value of\n\n$$f(n) = g(n) + h(n)$$\n\nwhere $g(n)$ is the cost already paid from the start to $n$, and $h(n)$ estimates the cost from $n$ to the goal. So $f(n)$ estimates the cost of the cheapest solution that passes through $n$.\n\n**Admissible heuristic.** $h$ is admissible when it never overestimates:\n\n$$h(n) \\leq h^{*}(n) \\quad \\text{for every node } n$$\n\n**Consistent (monotonic) heuristic.** $h$ is consistent when, for every node $n$ and every successor $n'$ reached by an action of cost $c(n, n')$:\n\n$$h(n) \\leq c(n, n') + h(n')$$\n\nThis is a form of the triangle inequality.\n\n| | Admissible | Consistent |\n|---|---|---|\n| Condition | $h(n) \\leq h^{*}(n)$ | $h(n) \\leq c(n,n') + h(n')$ |\n| Guarantees optimality for | **Tree** search | **Graph** search |\n| $f$ along a path | May decrease | Never decreases — $f$ is non-decreasing |\n| Re-expansion of closed nodes | May be needed | Never needed |\n| Relationship | Weaker | **Consistency implies admissibility** |\n\nEvery consistent heuristic is admissible, but not every admissible heuristic is consistent.\n\n**Proof that A\\* with an admissible $h$ is optimal in tree search.**\n\nLet $G$ be an optimal goal with path cost $C^{*}$, and suppose a sub-optimal goal $G_2$ with $g(G_2) > C^{*}$ sits on the frontier. Because $G_2$ is a goal, $h(G_2) = 0$, so\n\n$$f(G_2) = g(G_2) + 0 = g(G_2) > C^{*}$$\n\nNow consider any node $n$ still on the frontier that lies on the optimal path to $G$. Since $h$ never overestimates,\n\n$$f(n) = g(n) + h(n) \\leq g(n) + h^{*}(n) = C^{*}$$\n\nTherefore $f(n) \\leq C^{*} < f(G_2)$, so A\\* must expand $n$ before it ever expands $G_2$. As this holds for every node on the optimal path, A\\* works its way along that path and reaches $G$ first. Hence **A\\* never returns a sub-optimal solution**.\n\n#### (b) A\\* trace on the given graph\n\n**Problem data**\n\n| Edge | Cost | | Node | $h$ |\n|---|---|---|---|---|\n| S-A | 2 | | S | 7 |\n| S-B | 4 | | A | 6 |\n| A-C | 3 | | B | 3 |\n| A-D | 7 | | C | 6 |\n| B-D | 1 | | D | 2 |\n| C-G | 6 | | G | 0 |\n| D-G | 2 | | | |\n\nFirst check consistency, since it justifies never re-opening a closed node:\n\n$$h(S) = 7 \\leq 2 + 6 = 8 \\;\\checkmark \\qquad h(S) = 7 \\leq 4 + 3 = 7 \\;\\checkmark$$\n$$h(A) = 6 \\leq 3 + 6 = 9 \\;\\checkmark \\qquad h(A) = 6 \\leq 7 + 2 = 9 \\;\\checkmark$$\n$$h(B) = 3 \\leq 1 + 2 = 3 \\;\\checkmark \\qquad h(C) = 6 \\leq 6 + 0 = 6 \\;\\checkmark \\qquad h(D) = 2 \\leq 2 + 0 = 2 \\;\\checkmark$$\n\nThe heuristic is **consistent**, and therefore admissible.\n\n**Trace**\n\n| Step | Node expanded | $g$ | $h$ | $f = g + h$ | OPEN after the step (as $node[f]$) |\n|---|---|---|---|---|---|\n| 0 | — | — | — | — | $S[7]$ |\n| 1 | **S** | 0 | 7 | 7 | $B[7],\\; A[8]$ |\n| 2 | **B** | 4 | 3 | 7 | $D[7],\\; A[8]$ |\n| 3 | **D** | 5 | 2 | 7 | $G[7],\\; A[8]$ |\n| 4 | **G** | 7 | 0 | 7 | goal — stop |\n\nStep by step:\n\n- **Expand S** ($f = 0 + 7 = 7$). Successors: $A$ with $g = 2$, $f = 2 + 6 = 8$; $B$ with $g = 4$, $f = 4 + 3 = 7$.\n- **Expand B** ($f = 7$, the smallest). Successor $D$ with $g = 4 + 1 = 5$, $f = 5 + 2 = 7$.\n- **Expand D** ($f = 7$). Successor $G$ with $g = 5 + 2 = 7$, $f = 7 + 0 = 7$.\n- **Expand G** ($f = 7$) — it is a goal, so A\\* terminates.\n\n**Final path and cost**\n\n$$\\text{Path: } S \\rightarrow B \\rightarrow D \\rightarrow G \\qquad \\text{Cost} = 4 + 1 + 2 = \\mathbf{7}$$\n\nNode A was generated but **never expanded**, because its $f = 8$ never became the smallest value on OPEN. Compare the alternative routes: $S \\rightarrow A \\rightarrow C \\rightarrow G = 2 + 3 + 6 = 11$ and $S \\rightarrow A \\rightarrow D \\rightarrow G = 2 + 7 + 2 = 11$. A\\* found the cheapest of the three while expanding only 4 nodes.\n\n#### (c) Limits of A\\* and memory-bounded variants\n\n**Why A\\* becomes impractical:**\n\n1. **Memory.** A\\* keeps every generated node in memory — the OPEN list plus the CLOSED list. The number of nodes with $f(n) < C^{*}$ is exponential in the solution depth, so A\\* typically **runs out of memory long before it runs out of time**. This is its real limitation.\n2. **Time from a weak heuristic.** The number of nodes expanded grows exponentially with the **absolute error** of the heuristic, $|h - h^{*}|$. Unless $h$ is very nearly perfect, A\\* still explores exponentially many nodes.\n\n**Memory-bounded variants:**\n\n| Variant | Idea | Memory |\n|---|---|---|\n| **IDA\\*** (Iterative Deepening A\\*) | Repeated depth-first searches with an $f$-cost cut-off instead of a depth cut-off; the cut-off for the next round is the smallest $f$ that exceeded the current one | $O(bd)$ — linear |\n| **RBFS** (Recursive Best First Search) | Depth-first recursion that remembers the $f$ value of the best alternative branch and unwinds when the current branch exceeds it, storing that branch's best $f$ as a backed-up value | $O(bd)$ — linear |\n| **SMA\\*** (Simplified Memory Bounded A\\*) | Runs like A\\* until memory is full, then **drops the worst leaf** (highest $f$) and backs its value up to its parent, so the subtree can be regenerated later if needed | Uses exactly the memory it is given |\n\nIDA\\* and RBFS use too *little* memory — they forget results and re-expand nodes. SMA\\* uses whatever memory is available and is the best of the three when the allotted memory is reasonably large.",
+      "key_points": [
+        "$f(n) = g(n) + h(n)$; admissible means $h(n) \\leq h^{*}(n)$, consistent means $h(n) \\leq c(n,n') + h(n')$",
+        "Consistency implies admissibility; consistency is what makes graph-search A\\* optimal",
+        "Optimality proof: $f(n) \\leq C^{*} < f(G_2)$ for any sub-optimal goal $G_2$",
+        "A\\* trace returns $S \\rightarrow B \\rightarrow D \\rightarrow G$ with cost 7; node A is never expanded",
+        "A\\* runs out of memory before time; IDA\\*, RBFS and SMA\\* are the memory-bounded answers"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Representation and validity by truth table\n\n**Propositional symbols**\n\n| Symbol | Meaning |\n|---|---|\n| $R$ | It rains |\n| $C$ | The match is cancelled |\n| $D$ | The ground stays dry |\n\n**The argument**\n\n$$\\text{Premise 1: } R \\rightarrow C$$\n$$\\text{Premise 2: } C \\rightarrow D$$\n$$\\text{Premise 3: } R$$\n$$\\text{Conclusion: } D$$\n\nAn argument is **valid** when the conclusion is true in every model in which all the premises are true. Equivalently, $(R \\rightarrow C) \\wedge (C \\rightarrow D) \\wedge R \\models D$.\n\n**Truth table**\n\n| $R$ | $C$ | $D$ | $R \\rightarrow C$ | $C \\rightarrow D$ | $R$ | All premises true? | $D$ |\n|---|---|---|---|---|---|---|---|\n| T | T | T | T | T | T | **Yes** | **T** |\n| T | T | F | T | F | T | No | F |\n| T | F | T | F | T | T | No | T |\n| T | F | F | F | T | T | No | F |\n| F | T | T | T | T | F | No | T |\n| F | T | F | T | F | F | No | F |\n| F | F | T | T | T | F | No | T |\n| F | F | F | T | T | F | No | F |\n\nOnly **row 1** satisfies all three premises, and in that row $D = \\text{T}$. There is no row where the premises hold and the conclusion fails, so the argument is **valid**.\n\nThe same result follows in two inference steps without a table:\n\n$$\\frac{R \\rightarrow C, \\quad C \\rightarrow D}{R \\rightarrow D} \\;\\text{(hypothetical syllogism)} \\qquad \\frac{R \\rightarrow D, \\quad R}{D} \\;\\text{(modus ponens)}$$\n\n#### (b) Conversion to Conjunctive Normal Form\n\nCNF requires a **conjunction of clauses**, where each clause is a disjunction of literals. The implications are removed using $\\alpha \\rightarrow \\beta \\equiv \\neg \\alpha \\vee \\beta$.\n\n| Sentence | Step | CNF clause |\n|---|---|---|\n| $P \\rightarrow Q$ | $\\equiv \\neg P \\vee Q$ | $C_1 = \\{\\neg P,\\; Q\\}$ |\n| $Q \\rightarrow R$ | $\\equiv \\neg Q \\vee R$ | $C_2 = \\{\\neg Q,\\; R\\}$ |\n| $\\neg R \\vee S$ | already a clause | $C_3 = \\{\\neg R,\\; S\\}$ |\n| $P$ | already a unit clause | $C_4 = \\{P\\}$ |\n\nThe knowledge base in CNF is\n\n$$(\\neg P \\vee Q) \\wedge (\\neg Q \\vee R) \\wedge (\\neg R \\vee S) \\wedge P$$\n\nEvery clause here is a **Horn clause** — at most one positive literal — so forward chaining would also work. Forward chaining gives $P$, then $Q$, then $R$, then $S$.\n\n#### (c) Resolution refutation\n\nTo prove $KB \\models S$, add the **negated goal** $\\neg S$ and derive a contradiction.\n\n**Clause set**\n\n$$C_1 = \\{\\neg P,\\; Q\\} \\qquad C_2 = \\{\\neg Q,\\; R\\} \\qquad C_3 = \\{\\neg R,\\; S\\} \\qquad C_4 = \\{P\\} \\qquad C_5 = \\{\\neg S\\} \\;\\text{(negated goal)}$$\n\n**Derivation**\n\n| Step | Resolve | On literal | Resolvent |\n|---|---|---|---|\n| 1 | $C_3 = \\{\\neg R, S\\}$ with $C_5 = \\{\\neg S\\}$ | $S$ | $C_6 = \\{\\neg R\\}$ |\n| 2 | $C_2 = \\{\\neg Q, R\\}$ with $C_6 = \\{\\neg R\\}$ | $R$ | $C_7 = \\{\\neg Q\\}$ |\n| 3 | $C_1 = \\{\\neg P, Q\\}$ with $C_7 = \\{\\neg Q\\}$ | $Q$ | $C_8 = \\{\\neg P\\}$ |\n| 4 | $C_4 = \\{P\\}$ with $C_8 = \\{\\neg P\\}$ | $P$ | $\\square$ — **empty clause** |\n\n**Resolution tree**\n\n```\n  {¬R, S}   {¬S}\n      \\      /\n       \\    /\n       {¬R}        {¬Q, R}\n          \\        /\n           \\      /\n            {¬Q}        {¬P, Q}\n               \\        /\n                \\      /\n                 {¬P}        {P}\n                    \\        /\n                     \\      /\n                       □  (empty clause)\n```\n\nThe empty clause $\\square$ is unsatisfiable, so $KB \\cup \\{\\neg S\\}$ is unsatisfiable. Therefore\n\n$$\\mathbf{KB \\models S}$$\n\n**Note on the method.** Resolution is a **refutation-complete** inference rule: it cannot generate every sentence entailed by the KB, but if the KB entails $\\alpha$ then resolution applied to $KB \\cup \\{\\neg \\alpha\\}$ will always derive the empty clause. That is why the goal is negated rather than proved directly.",
+      "key_points": [
+        "$R \\rightarrow C$, $C \\rightarrow D$, $R \\models D$ — only one truth-table row satisfies all premises, and $D$ is true there",
+        "CNF clauses: $\\{\\neg P, Q\\}$, $\\{\\neg Q, R\\}$, $\\{\\neg R, S\\}$, $\\{P\\}$",
+        "Resolution derives $\\{\\neg R\\} \\rightarrow \\{\\neg Q\\} \\rightarrow \\{\\neg P\\} \\rightarrow \\square$",
+        "The empty clause proves $KB \\models S$",
+        "Resolution is refutation-complete, which is why the goal is negated"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Semantic network\n\nA **semantic network** represents knowledge as a labelled directed graph: **nodes** are objects, concepts or events, and **arcs** are the binary relations between them. The two structural arcs are `is-a` (class membership, an *instance* relation) and `is-a-kind-of` / `ako` (subclass relation); both support **property inheritance**.\n\n**Nodes and arcs for the given sentences**\n\n| From | Arc label | To | Source sentence |\n|---|---|---|---|\n| Tom | `is-a` | Cat | Tom is a cat |\n| Babuji | `owns` | Tom | Tom is owned by Babuji |\n| Tom | `has-colour` | Ginger | Tom is ginger in colour |\n| Cat | `likes` | Fish | Cats like fish |\n| Cat | `is-a-kind-of` | Mammal | A cat is a mammal |\n| Mammal | `is-a-kind-of` | Animal | All mammals are animals |\n| Mammal | `has-part` | Fur | Mammals have fur |\n\n**Network structure**\n\n```\n                    Animal\n                      ^\n                      | is-a-kind-of\n                      |\n   Fur <--has-part-- Mammal\n                      ^\n                      | is-a-kind-of\n                      |\n   Fish <---likes--- Cat\n                      ^\n                      | is-a\n                      |\n Babuji --owns-->    Tom    --has-colour--> Ginger\n```\n\n**Inference by inheritance.** Nothing in the input says that Tom is an animal or that Tom has fur, yet both follow by travelling up the `is-a` / `is-a-kind-of` chain:\n\n$$\\text{Tom} \\xrightarrow{\\text{is-a}} \\text{Cat} \\xrightarrow{\\text{ako}} \\text{Mammal} \\xrightarrow{\\text{ako}} \\text{Animal}$$\n\nso **Tom is an animal**, **Tom has fur** and **Tom likes fish** are all derivable. This is the central advantage of a semantic net: properties are stored once at the most general level and inherited by everything below.\n\n#### (b) Frames\n\nA **frame** is a data structure for a stereotyped object or situation, introduced by Marvin Minsky. Each frame has a name and a set of **slots**; each slot holds a **filler** (a value, a default, a range, another frame, or a procedure). Frames are essentially semantic networks reorganised so that everything known about one object is collected in one place.\n\n**Frame representation of the same knowledge**\n\n```\nFrame: Animal\n  ako        : (nothing - top of hierarchy)\n  alive      : true          (default)\n\nFrame: Mammal\n  ako        : Animal\n  has-part   : Fur\n  warm-blooded : true        (default)\n\nFrame: Cat\n  ako        : Mammal\n  likes      : Fish\n  legs       : 4             (default)\n\nFrame: Tom\n  is-a       : Cat\n  has-colour : Ginger\n  owned-by   : Babuji\n```\n\nQuerying `Tom.has-part` finds no local filler, so the `is-a` and `ako` links are followed to `Mammal`, which returns **Fur**. Slots may also carry **procedural attachments** (demons): `if-needed` computes a value on demand, `if-added` fires when a value is stored.\n\n**Semantic nets compared with frames**\n\n| Aspect | Semantic network | Frame |\n|---|---|---|\n| Unit of organisation | The **arc** — a single binary relation | The **object** — all its properties grouped together |\n| Structure | Flat labelled graph | Record with named slots |\n| Inheritance | Along `is-a` / `ako` arcs | Along the `ako` / `is-a` slot |\n| Default values | Awkward to express | Natural — a default filler in the slot |\n| Procedural knowledge | Not supported | Supported via `if-needed` / `if-added` demons |\n| Best for | Showing relationships between many concepts | Describing one complex object in depth |\n| Weakness | No standard semantics for the arcs; becomes a tangle as it grows | Rigid; a situation that breaks the stereotype fits badly |\n\nBoth belong to the family of **slot-and-filler** structures; frames are the stronger of the two because a slot can hold defaults and attached procedures.\n\n#### (c) Expert systems\n\nAn **expert system** is a program that solves problems in a narrow domain at the level of a human expert, by applying a body of domain knowledge supplied by that expert rather than by following a fixed algorithm.\n\n**Architecture**\n\n```\n       User\n        |\n  +-----------+      +------------------+\n  | User      |<---->| Explanation      |\n  | Interface |      | Facility         |\n  +-----------+      +------------------+\n        |                     ^\n        v                     |\n  +-------------------+  +----------------+\n  | Inference Engine  |<-| Knowledge Base |\n  | (forward/backward |  | (IF-THEN rules,|\n  |  chaining)        |  |  facts)        |\n  +-------------------+  +----------------+\n        |                     ^\n        v                     |\n  +-------------------+  +----------------------+\n  | Working Memory    |  | Knowledge Acquisition|\n  | (case facts)      |  | Subsystem            |\n  +-------------------+  +----------------------+\n                                ^\n                                |\n                     Domain Expert + Knowledge Engineer\n```\n\n| Component | Function |\n|---|---|\n| **Knowledge base** | Domain knowledge as IF-THEN production rules and facts |\n| **Inference engine** | Applies the rules to the case facts by forward or backward chaining, and resolves conflicts when several rules fire |\n| **Working memory** | Holds the facts of the case currently being solved |\n| **Explanation facility** | Answers *'why?'* and *'how?'* by showing the rule chain used |\n| **Knowledge acquisition subsystem** | Lets the knowledge engineer add and revise rules |\n| **User interface** | Carries the dialogue with the end user |\n\n**Phases of expert system development**\n\n1. **Identification** — fix the problem, the participants, the resources and the goals; decide whether the domain really suits an expert system\n2. **Conceptualisation** — the knowledge engineer and the domain expert work out the key concepts, relations and control strategies\n3. **Formalisation** — map those concepts onto a representation: rules, frames, semantic nets; choose the tool or shell\n4. **Implementation** — encode the knowledge base and build a working prototype\n5. **Testing and validation** — run the prototype on real cases, compare with the expert's own judgement, and refine the rules\n6. **Maintenance and evolution** — keep the knowledge base current as the domain changes\n\n**Characteristics:** high performance in a narrow domain, adequate response time, understandability through explanation, reliability, and clean **separation of the knowledge base from the inference engine** — which is what allows an empty shell to be reused for a new domain.\n\n**Well-known expert systems**\n\n| System | Domain |\n|---|---|\n| **MYCIN** | Diagnosis of bacterial infections of the blood and recommendation of antibiotics — the classic backward-chaining medical expert system |\n| **DENDRAL** | Inferring molecular structure from mass spectrometry data |\n| **XCON / R1** | Configuring VAX computer systems at Digital Equipment Corporation |\n| **PROSPECTOR** | Mineral exploration and ore deposit evaluation |\n\n**Related systems.** A **Decision Support System (DSS)** helps a manager analyse semi-structured problems with models and data but leaves the judgement to the user, while an **Executive Support System (ESS)** summarises organisation-wide data into high-level dashboards for strategic decisions. An expert system differs from both in that it *contains* the reasoning, and can explain it.",
+      "key_points": [
+        "Semantic net: nodes = concepts, arcs = relations; `is-a` / `ako` arcs give inheritance",
+        "Tom is an animal and has fur by inheritance, though neither fact is stored directly",
+        "Frame = slots and fillers; supports defaults and `if-needed` / `if-added` demons, which semantic nets do not",
+        "Expert system = knowledge base + inference engine + working memory + explanation facility",
+        "Six phases: identification, conceptualisation, formalisation, implementation, testing, maintenance; MYCIN is the classic example"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Bayesian Belief Network\n\nA **Bayesian Belief Network (BBN)** is a directed acyclic graph in which each node is a random variable and each directed arc represents a direct causal influence. Every node carries a **conditional probability table (CPT)** giving $P(X_i \\mid \\text{Parents}(X_i))$.\n\nThe network encodes the **conditional independence** assumption that each variable is independent of its non-descendants given its parents. This lets the full joint distribution be factored as\n\n$$P(X_1, X_2, \\ldots, X_n) = \\prod_{i=1}^{n} P\\big(X_i \\mid \\text{Parents}(X_i)\\big)$$\n\n**The given network**\n\n```\n          A\n         / \\\n        v   v\n       B     D\n        \\   /\n         v v\n          C\n```\n\nArcs: $A \\rightarrow B$, $A \\rightarrow D$, $B \\rightarrow C$, $D \\rightarrow C$.\n\n**Parents of each node**\n\n| Node | Parents |\n|---|---|\n| $A$ | none (root) |\n| $B$ | $A$ |\n| $D$ | $A$ |\n| $C$ | $B$, $D$ |\n\n**Joint probability distribution**\n\n$$P(A, B, C, D) = P(A) \\cdot P(B \\mid A) \\cdot P(D \\mid A) \\cdot P(C \\mid B, D)$$\n\n**Parameter count** (all four variables Boolean)\n\n| Node | CPT entries needed |\n|---|---|\n| $P(A)$ | $1$ |\n| $P(B \\mid A)$ | $2$ (one per value of $A$) |\n| $P(D \\mid A)$ | $2$ |\n| $P(C \\mid B, D)$ | $4$ (one per combination of $B, D$) |\n| **Total** | $\\mathbf{9}$ |\n\nA full joint distribution over four Boolean variables needs\n\n$$2^{4} - 1 = \\mathbf{15} \\text{ independent numbers}$$\n\n**Result: the network needs 9 parameters instead of 15 — a 40% saving on only four variables.** The saving grows dramatically with network size: for $n$ Boolean variables each with at most $k$ parents, a BBN needs $O(n \\cdot 2^{k})$ numbers against $O(2^{n})$ for the full joint. For $n = 30$ and $k = 5$ that is about 960 numbers instead of more than a billion.\n\n#### (b) Crisp sets, fuzzy sets and fuzzy inference\n\n**Crisp set.** Membership is binary. An element either belongs or it does not:\n\n$$\\mu_{A}(x) \\in \\{0, 1\\}$$\n\n**Fuzzy set.** Membership is a matter of degree, taking any value in the closed unit interval:\n\n$$\\mu_{A}(x) \\in [0, 1]$$\n\n| Aspect | Crisp set | Fuzzy set |\n|---|---|---|\n| Membership value | $\\{0, 1\\}$ | $[0, 1]$ |\n| Boundary | Sharp | Gradual |\n| Logic | Two-valued (Boolean) | Multi-valued |\n| Example | $\\text{Tall} = \\{x : \\text{height} > 180\\text{ cm}\\}$ — 179.9 cm is simply *not tall* | $\\mu_{\\text{Tall}}(179.9) = 0.85$, $\\mu_{\\text{Tall}}(185) = 0.95$ |\n| Law of excluded middle | Holds: $A \\cup A^{c} = U$ | Does **not** hold in general |\n| Models | Precise categories | Vagueness in natural language |\n\nFuzzy set operations use min and max:\n\n$$\\mu_{A \\cap B}(x) = \\min\\big(\\mu_{A}(x), \\mu_{B}(x)\\big) \\qquad \\mu_{A \\cup B}(x) = \\max\\big(\\mu_{A}(x), \\mu_{B}(x)\\big) \\qquad \\mu_{A^{c}}(x) = 1 - \\mu_{A}(x)$$\n\n**Fuzzy inference with IF-THEN rules.** A fuzzy inference system runs in four stages:\n\n1. **Fuzzification** — convert the crisp inputs into membership degrees over linguistic terms. A temperature of 28 °C might give $\\mu_{\\text{Warm}} = 0.7$ and $\\mu_{\\text{Hot}} = 0.3$.\n2. **Rule evaluation** — apply rules of the form *IF temperature is Warm AND humidity is High THEN fan speed is Medium*. The antecedent's strength is the **min** of its clause memberships, and that strength clips the consequent set.\n3. **Aggregation** — combine the clipped consequents of every rule that fired, using **max**.\n4. **Defuzzification** — collapse the aggregated fuzzy output into one crisp number, usually by the **centroid** (centre of gravity) method:\n\n$$z^{*} = \\frac{\\sum_{i} \\mu(z_i) \\cdot z_i}{\\sum_{i} \\mu(z_i)}$$\n\nThis IF-THEN structure is what distinguishes fuzzy control from conventional control: the rules are written in the engineer's own words, and no differential model of the plant is required. Fuzzy controllers run washing machines, camera autofocus, air conditioners and anti-lock braking systems.\n\n#### (c) The three kinds of machine learning\n\n| Aspect | **Supervised** | **Unsupervised** | **Reinforcement** |\n|---|---|---|---|\n| Training data | Labelled pairs $(x, y)$ | Unlabelled inputs $x$ only | No fixed dataset — an environment |\n| Feedback | Correct answer given for each example | None | Scalar **reward**, often delayed |\n| Goal | Learn a mapping $f : X \\rightarrow Y$ that generalises | Discover hidden structure in the data | Learn a **policy** $\\pi(s) \\rightarrow a$ that maximises cumulative reward |\n| Learns from | A teacher | The data itself | Trial and error |\n| Main tasks | Classification, regression | Clustering, dimensionality reduction, association | Sequential decision making, control |\n| Typical algorithms | Linear and logistic regression, decision trees, SVM, neural networks | k-means, hierarchical clustering, PCA, Apriori | Q-learning, SARSA, policy gradient, deep Q-networks |\n| Key difficulty | Labelled data is expensive to obtain | No ground truth, so results are hard to validate | Exploration against exploitation; credit assignment over time |\n\n**Real applications**\n\n- **Supervised — email spam filtering.** A classifier is trained on thousands of messages already labelled *spam* or *not spam*, and then predicts the label of each new message. Medical image diagnosis and credit scoring work the same way.\n- **Unsupervised — customer segmentation.** A retailer runs k-means over purchase histories with no labels at all, and the clusters that emerge become marketing segments. Market basket analysis and anomaly detection in network traffic are further examples.\n- **Reinforcement — game playing and robot control.** AlphaGo learned to play Go from the reward of winning or losing, with no labelled database of correct moves. The same framework is used for robot walking, self-driving car policies and data centre cooling.\n\n**The connecting idea.** All three are instances of *improving performance at a task through experience*, and they differ only in the kind of feedback the experience supplies: the right answer (supervised), no answer at all (unsupervised), or a delayed score (reinforcement).",
+      "key_points": [
+        "BBN factors the joint as $\\prod P(X_i \\mid \\text{Parents}(X_i))$ using conditional independence",
+        "$P(A,B,C,D) = P(A) P(B \\mid A) P(D \\mid A) P(C \\mid B, D)$ — 9 parameters against 15 for the full joint",
+        "Crisp membership is $\\{0,1\\}$, fuzzy membership is $[0,1]$; fuzzy sets break the law of excluded middle",
+        "Fuzzy inference: fuzzify, evaluate rules with min, aggregate with max, defuzzify by centroid",
+        "Supervised learns from labels, unsupervised from structure, reinforcement from delayed reward"
+      ]
+    }
+  }
+}
