@@ -1,0 +1,502 @@
+{
+  "subject_code": "IT501",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2026-27",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "The description of a database — its table names, column data types and constraints — that is stored in the data dictionary is called:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "Instance" },
+        { "key": "b", "text": "Snapshot" },
+        { "key": "c", "text": "View" },
+        { "key": "d", "text": "Metadata" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "The intersection $R \\cap S$ of two union-compatible relations can be expressed using only fundamental relational algebra operations as:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$R \\cup (R - S)$" },
+        { "key": "b", "text": "$R - (R - S)$" },
+        { "key": "c", "text": "$(R - S) \\cup (S - R)$" },
+        { "key": "d", "text": "$R \\times S$" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "In an E-R diagram, a multivalued attribute is represented by:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "A double ellipse" },
+        { "key": "b", "text": "A dashed ellipse" },
+        { "key": "c", "text": "A double rectangle" },
+        { "key": "d", "text": "An ellipse with the attribute name underlined" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Relation $R(A, B)$ has 20 tuples and relation $S(B, C)$ has 30 tuples. $B$ is the primary key of $S$. What is the maximum number of tuples in the natural join $R \\bowtie S$?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "20" },
+        { "key": "b", "text": "30" },
+        { "key": "c", "text": "50" },
+        { "key": "d", "text": "600" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Which SQL clause is used to place a condition on the groups formed by `GROUP BY`?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "`WHERE`" },
+        { "key": "b", "text": "`HAVING`" },
+        { "key": "c", "text": "`ORDER BY`" },
+        { "key": "d", "text": "`DISTINCT`" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Which of the following conditions correctly finds the employees whose commission is not known (NULL)?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "`WHERE commission = NULL`" },
+        { "key": "b", "text": "`WHERE commission == NULL`" },
+        { "key": "c", "text": "`WHERE commission IS NULL`" },
+        { "key": "d", "text": "`WHERE commission IN (NULL)`" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "Consider the relation $R(A, B, C, D)$ with the functional dependencies $F = \\{AB \\to C,\\ B \\to D\\}$. The highest normal form satisfied by $R$ is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "1NF" },
+        { "key": "b", "text": "2NF" },
+        { "key": "c", "text": "3NF" },
+        { "key": "d", "text": "BCNF" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "A relation $R(A, B, C, D)$ has the functional dependencies $F = \\{A \\to B,\\ B \\to C,\\ C \\to A\\}$. How many candidate keys does $R$ have?",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "1" },
+        { "key": "b", "text": "2" },
+        { "key": "c", "text": "3" },
+        { "key": "d", "text": "4" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Joy tries to transfer Rs. 500 to Smita's account. Because of a network failure Smita does not receive the amount, and the Rs. 500 returns to Joy's account. Which ACID property ensures this?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Atomicity" },
+        { "key": "b", "text": "Consistency" },
+        { "key": "c", "text": "Isolation" },
+        { "key": "d", "text": "Durability" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "The correct order of the three phases of the ARIES recovery algorithm is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Undo, Redo, Analysis" },
+        { "key": "b", "text": "Analysis, Undo, Redo" },
+        { "key": "c", "text": "Redo, Analysis, Undo" },
+        { "key": "d", "text": "Analysis, Redo, Undo" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "A clustering index is defined on:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "an ordering key field of the data file" },
+        { "key": "b", "text": "an ordering non-key field of the data file" },
+        { "key": "c", "text": "a non-ordering key field of the data file" },
+        { "key": "d", "text": "a non-ordering non-key field of the data file" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "A multilevel index is built over a first-level index that has 1,000,000 entries. If each index block can hold 100 entries, the number of levels in the multilevel index is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "2" },
+        { "key": "b", "text": "3" },
+        { "key": "c", "text": "4" },
+        { "key": "d", "text": "6" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Compare a traditional file processing system with a database management system (DBMS) in the context of data redundancy, security and cost. Also state any two other advantages of a DBMS.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Some of the entity sets relevant to a technical university are given below:\n\n(i) `STUDENT` and `ENGG_BRANCH` (students register for engineering branches)\n\n(ii) `BOOK` and `BOOK_COPY` (books have copies)\n\n(iii) `ENGG_BRANCH` and `SECTION` (branches have sections)\n\n(iv) `SECTION` and `CLASS_ROOM` (sections are scheduled in classrooms)\n\n(v) `FACULTY` and `ENGG_BRANCH` (a faculty member teaches in a particular branch)\n\nFor each pair, indicate the type of relationship that exists between the two entity sets (for example one-to-one, one-to-many or many-to-many) and draw a relationship diagram.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L4"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Consider the following relations:\n\n- `orders (order_no, order_date, unit)`\n- `order_details (order_no, order_item, quantity, delivery, price_unit, price)`\n\nWrite SQL statements for the following:\n\n(i) Create the `order_details` table with `order_no` of `order_details` as a foreign key referring to the `orders` table.\n\n(ii) Insert a row into the `orders` table with order number OC01, order date 25.05.07 and unit yard.\n\n(iii) List `order_no`, `order_date`, `order_item` and `delivery` for the order number OC02.\n\n(iv) List `order_no`, `unit` and `order_item` of the orders whose delivery is before the year 2006.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L3"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "State Armstrong's axioms. Consider the relation schema $R = (A, B, C, G, H, I)$ and the set of functional dependencies\n\n$$F = \\{A \\to B,\\ A \\to C,\\ CG \\to H,\\ CG \\to I,\\ B \\to H\\}$$\n\n(i) Compute the closure $(AG)^{+}$. Is $AG$ a super key of $R$? Is it a candidate key?\n\n(ii) Using Armstrong's axioms, show that $A \\to H$ and $AG \\to I$ hold on $R$.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "A file has 50,000 fixed-length records of 200 bytes each. The records are unspanned and the file is stored on a disk with a block size of 2048 bytes. A secondary index is built on a non-ordering key field that is 12 bytes long, and a block pointer is 8 bytes long.\n\nCalculate:\n\n(i) the blocking factor and the number of blocks of the data file,\n\n(ii) the average number of block accesses needed to search for a record on this field without using the index,\n\n(iii) the number of block accesses needed to search for a record using the secondary index, and\n\n(iv) the number of levels and the number of block accesses if the secondary index is converted into a multilevel index.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) A manufacturing company tracks its production as follows. Products are made in production lots (batches). Each lot has a unique lot number, a creation date and a cost of materials. A lot includes many production units, and every production unit belongs to exactly one lot. A production unit has a unique serial number, an exact weight, a product type, a product description and a quality-test result. A lot is created from one or more raw materials, and the same raw material may be used in many lots; the number of units of each raw material used in a lot must be recorded. A raw material has a unique material ID, a type and a unit cost.\n\nDraw an E-R diagram for this system, showing the key attributes and the cardinality constraints, and convert it into a relational database schema, indicating the primary keys and the foreign keys. [8]\n\n(b) Explain specialization, generalization and aggregation in the E-R model with a suitable example of each. [7]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L6",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Consider the following relations:\n\n- `Sailor (sid, sname, rating, age)`\n- `Boat (bid, bname, color)`\n- `Reserve (sid, bid, day)`\n\nWrite relational algebra expressions for the following queries:\n\n(i) Find the names and ages of the sailors who have reserved a red boat.\n\n(ii) Find the names of the sailors with a rating above 7 who have not reserved any boat.\n\n(iii) Find the names of the sailors who have reserved all the boats. [6]\n\n(b) Draw the initial query tree for query (i) of part (a) and show how heuristic query optimisation transforms it into a more efficient query tree. [4]\n\n(c) Construct a B+ tree of order 3 (a node has at most 3 pointers and 2 keys) by inserting the keys 12, 4, 25, 8, 30, 18 and 35 in this order. Then show the tree after deleting 30 and then 35. [5]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Consider the following relational schema. An employee can work in more than one department, and the `pct_time` field of the `Works` relation shows the percentage of time that a given employee works in a given department.\n\n- `Emp (eid, ename, age, salary)`\n- `Works (eid, did, pct_time)`\n- `Dept (did, budget, managerid)`\n\nWrite a trigger to ensure each of the following requirements, considered independently:\n\n(i) Employees must make a minimum salary of 1000.\n\n(ii) Every manager must also be an employee.\n\n(iii) The total percentage of all the appointments of an employee must not exceed 100. [6]\n\n(b) The `salesman_master` table records `salesman_no`, `name`, `rate_of_commission` and `qtd_sales`. The `commission_amount` and the `date_of_payment`, along with the `salesman_no`, are calculated and recorded in the `commission_payable` table. Write a PL/SQL block such that, depending upon the `salesman_no` entered by the user, the commission amount is calculated and inserted into the `commission_payable` table. If the user enters a `salesman_no` that is not in the `salesman_master` table, the block must display an appropriate error message. [5]\n\n(c) What is a stored procedure? Differentiate between a procedure and a function. [4]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L6"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Consider the relation $R(A, B, C, D, E)$ with the set of functional dependencies $F = \\{A \\to BC,\\ CD \\to E,\\ B \\to D,\\ E \\to A\\}$. Find all the candidate keys of $R$ and determine the highest normal form that $R$ satisfies. [6]\n\n(b) Define multivalued dependency. Explain the fourth normal form (4NF) and the fifth normal form (5NF) with suitable examples. [5]\n\n(c) What are insertion, deletion and update anomalies? Explain with a suitable example. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Consider the following schedule $S$ of three transactions $T_1$, $T_2$ and $T_3$:\n\n$$S:\\ R_1(X)\\ R_2(Y)\\ W_1(X)\\ R_3(Z)\\ W_2(Y)\\ R_1(Y)\\ W_3(Z)\\ R_2(Z)\\ W_1(Y)\\ R_3(X)\\ W_3(X)$$\n\nDraw the precedence graph of $S$ and determine whether $S$ is conflict serializable. [5]\n\n(b) \"Every conflict-serializable schedule is also view-serializable, but there are view-serializable schedules that are not conflict-serializable.\" Justify the statement. [4]\n\n(c) With suitable examples, show how recovery in a database system can be done using log files with (i) deferred update and (ii) immediate update. [6]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L5"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "d",
+      "solution": "**Metadata** means \"data about data\". It describes the structure of the database: the names of the tables, the columns and their data types, the constraints, the indexes and the users. The DBMS stores it in the **data dictionary** (system catalog) and consults it before every operation on the actual data.\n\nWhy the others are wrong:\n\n- **(a) Instance** and **(b) Snapshot** mean the same thing: the actual data present in the database at a particular moment. That is the content, not the description.\n- **(c) View** is a virtual table defined by a query. Its definition is itself one item of metadata, but a view is not the name for the description of the whole database.",
+      "key_points": [
+        "Metadata = data about data, that is, the description of the database",
+        "It is stored in the data dictionary, also called the system catalog",
+        "The schema is the description; the instance (snapshot) is the data at one moment"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "$R - S$ contains the tuples of $R$ that are **not** in $S$. Removing these from $R$ leaves exactly the tuples of $R$ that **are** in $S$:\n\n$$R \\cap S = R - (R - S)$$\n\nBecause intersection can be written with set difference alone, it adds no new power to relational algebra. That is why intersection is called an **additional operation** and not a fundamental one.\n\nWhy the others are wrong:\n\n- **(a)** $R \\cup (R - S)$ is simply $R$, since $R - S$ is already a part of $R$.\n- **(c)** $(R - S) \\cup (S - R)$ is the *symmetric difference*: the tuples that are in exactly one of the two relations, which is the opposite of the intersection.\n- **(d)** $R \\times S$ is the Cartesian product. It pairs every tuple of $R$ with every tuple of $S$ and has a different schema altogether.",
+      "key_points": [
+        "$R \\cap S = R - (R - S)$",
+        "Intersection is an additional operation because set difference alone can express it",
+        "The fundamental operations are $\\sigma$, $\\pi$, $\\cup$, $-$, $\\times$ and $\\rho$"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "a",
+      "solution": "A **multivalued attribute** can hold several values for one entity, for example the phone numbers of a person. It is drawn as a **double ellipse**.\n\n| Symbol | Meaning |\n|---|---|\n| Ellipse | Simple attribute |\n| **Double ellipse** | **Multivalued attribute** |\n| Dashed ellipse | Derived attribute, for example age derived from date of birth |\n| Ellipse with underlined name | Key attribute |\n| Rectangle | Strong entity set |\n| Double rectangle | Weak entity set |\n| Diamond | Relationship set |\n\nSo **(b)** is a derived attribute, **(c)** is a weak entity set and **(d)** is a key attribute.",
+      "key_points": [
+        "Multivalued attribute: double ellipse, for example phone numbers",
+        "Derived attribute: dashed ellipse, for example age",
+        "Key attribute: underlined; weak entity set: double rectangle",
+        "A composite attribute is drawn as an ellipse with further ellipses attached to it"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "a",
+      "solution": "The natural join matches tuples of $R$ and $S$ that have the same value of the common attribute $B$.\n\n$B$ is the **primary key of $S$**, so each value of $B$ occurs in **at most one** tuple of $S$. Therefore every tuple of $R$ can join with at most one tuple of $S$, and the result can have at most as many tuples as $R$:\n\n$$\\text{Maximum tuples in } R \\bowtie S = 20$$\n\nThe maximum is reached when every $B$ value of $R$ is present in $S$, for example when $R.B$ is a non-null foreign key referring to $S$.\n\nWhy the others are wrong:\n\n- **(b) 30** would need $B$ to be the key of $R$ instead of $S$.\n- **(c) 50** adds the sizes, which is the bound for a union, not a join.\n- **(d) 600** is $20 \\times 30$, the size of the Cartesian product. A natural join reaches it only if all tuples of both relations share one single $B$ value, which is impossible when $B$ is a key of $S$.",
+      "key_points": [
+        "In a join on a key of $S$, each tuple of $R$ matches at most one tuple of $S$",
+        "So the join has at most as many tuples as $R$, here 20",
+        "$m \\times n$ is the limit only when the join attribute is a key of neither relation"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "The `HAVING` clause filters **groups**, and its condition may contain aggregate functions:\n\n```sql\nSELECT   dept, AVG(salary)\nFROM     employee\nGROUP BY dept\nHAVING   AVG(salary) > 50000;\n```\n\nWhy the others are wrong:\n\n- **(a)** `WHERE` filters individual **rows** *before* the groups are formed, so it cannot contain an aggregate function such as `AVG(salary)`.\n- **(c)** `ORDER BY` only sorts the final result.\n- **(d)** `DISTINCT` only removes duplicate rows from the result.\n\nOrder of evaluation: `FROM`, then `WHERE`, then `GROUP BY`, then `HAVING`, then `SELECT`, then `ORDER BY`.",
+      "key_points": [
+        "`WHERE` filters rows before grouping; `HAVING` filters groups after grouping",
+        "Aggregate functions are allowed in `HAVING` but not in `WHERE`",
+        "Evaluation order: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "NULL means \"unknown\" or \"not applicable\". It is not a value, so it cannot be compared with `=`. SQL provides the special predicates `IS NULL` and `IS NOT NULL` for this test.\n\nWhy the others are wrong:\n\n- **(a)** `commission = NULL` is syntactically legal, but any comparison with NULL evaluates to **unknown**, never to true. The query runs and returns **no rows**.\n- **(b)** `==` is not an SQL operator.\n- **(d)** `IN (NULL)` is evaluated as `commission = NULL`, so it is unknown for every row as well.\n\nSQL uses **three-valued logic** (true, false, unknown), and a `WHERE` clause keeps only the rows for which the condition is **true**.",
+      "key_points": [
+        "Test for NULL with `IS NULL` or `IS NOT NULL`, never with `=`",
+        "Any comparison with NULL gives unknown, and `WHERE` discards unknown",
+        "SQL uses three-valued logic: true, false and unknown"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "a",
+      "solution": "**Find the key.** $A$ and $B$ do not appear on the right side of any FD, so both must be in every key. $(AB)^{+} = \\{A, B, C, D\\}$, so the only candidate key is $AB$. The non-prime attributes are $C$ and $D$.\n\n**Check 2NF.** 2NF does not allow a non-prime attribute to depend on a *part* of a candidate key. But $B \\to D$ makes the non-prime attribute $D$ depend on $B$ alone, which is only a part of the key $AB$. This is a **partial dependency**.\n\n**Result: $R$ violates 2NF, so its highest normal form is 1NF.**\n\nSince 3NF and BCNF both require 2NF, options **(b)**, **(c)** and **(d)** are ruled out. Decomposing into $R_1(A, B, C)$ and $R_2(B, D)$ removes the partial dependency.",
+      "key_points": [
+        "The candidate key is $AB$, because $A$ and $B$ appear on no right side",
+        "$B \\to D$ is a partial dependency of a non-prime attribute on the key",
+        "A partial dependency violates 2NF, so $R$ is only in 1NF"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "c",
+      "solution": "$D$ does not appear on the right side of any FD, so it cannot be derived and **must be part of every key**. $D^{+} = \\{D\\}$, so $D$ alone is not a key. Add one more attribute:\n\n| Attribute set | Closure | Key? |\n|---|---|---|\n| $AD$ | $A \\to B$, $B \\to C$ gives $\\{A, B, C, D\\}$ | Yes |\n| $BD$ | $B \\to C$, $C \\to A$ gives $\\{A, B, C, D\\}$ | Yes |\n| $CD$ | $C \\to A$, $A \\to B$ gives $\\{A, B, C, D\\}$ | Yes |\n\nEach of them is minimal, because removing either attribute no longer gives all of $R$. Any larger set containing $D$ includes one of these three, so it is a super key but not a candidate key.\n\n**Result: 3 candidate keys — $AD$, $BD$ and $CD$.**\n\nThe dependencies $A \\to B \\to C \\to A$ form a cycle, so $A$, $B$ and $C$ are equivalent to one another, and any one of them together with $D$ is a key.",
+      "key_points": [
+        "An attribute that appears on no right side must be in every candidate key",
+        "$A \\to B \\to C \\to A$ is a cycle, so $A$, $B$ and $C$ determine one another",
+        "The candidate keys are $AD$, $BD$ and $CD$"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "a",
+      "solution": "The transfer is one transaction made of two steps: debit Joy's account and credit Smita's account. **Atomicity** requires that either **all** the operations of a transaction are reflected in the database or **none** are.\n\nThe failure happened after the debit and before the credit, so the transaction could not complete. The recovery manager therefore **rolls it back**, using the old value stored in the log, and Joy's balance is restored.\n\nWhy the others are wrong:\n\n- **(b) Consistency** says that a completed transaction leaves the database in a consistent state. The total amount is indeed preserved here, but that is the *effect*; the property that forces a half-finished transaction to be undone is atomicity.\n- **(c) Isolation** deals with transactions that run concurrently. Only one transaction is involved here.\n- **(d) Durability** protects the changes of a transaction that has **committed**. This transaction never committed.",
+      "key_points": [
+        "Atomicity = all or nothing",
+        "A transaction that cannot complete is rolled back using the old values in the log",
+        "Atomicity and durability are ensured by the recovery manager"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "d",
+      "solution": "After a crash, ARIES restarts in three phases, in this order:\n\n1. **Analysis** — scans the log forward from the last checkpoint to find the pages that were dirty and the transactions that were active at the time of the crash, and the point from which redo must begin.\n2. **Redo** — **repeats history**: it reapplies every logged update from that point onwards, including those of uncommitted transactions, so that the database is brought to exactly the state it had at the crash.\n3. **Undo** — scans the log backward and rolls back the transactions that were still active at the crash, writing compensation log records as it goes.\n\nAnalysis must come first, because redo and undo need its results. Redo comes before undo, because undo assumes that the database already reflects everything recorded in the log. Options **(a)**, **(b)** and **(c)** break one of these two requirements.",
+      "key_points": [
+        "ARIES phases in order: Analysis, Redo, Undo",
+        "Analysis finds the dirty pages and the active transactions",
+        "Redo repeats history for all transactions; undo then rolls back the incomplete ones"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "A **clustering index** is used when the data file is physically **ordered on a non-key field**, that is, a field on which several records can have the same value, such as department number in an employee file. The index has one entry for each **distinct value** of that field, pointing to the first block that contains a record with that value.\n\nWhy the others are wrong:\n\n- **(a)** An index on an ordering **key** field is a **primary** index.\n- **(c)** and **(d)** An index on any **non-ordering** field, whether key or non-key, is a **secondary** index.\n\n| | File ordered on the field | File not ordered on the field |\n|---|---|---|\n| **Key field** | Primary index | Secondary index (key) |\n| **Non-key field** | **Clustering index** | Secondary index (non-key) |",
+      "key_points": [
+        "Clustering index: the file is ordered on a non-key field",
+        "It has one entry per distinct value of the field, so it is sparse",
+        "Primary index: ordering key field; secondary index: any non-ordering field"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "Each level of a multilevel index has one entry for every block of the level below it. With a fan-out of $fo = 100$ entries per block:\n\n| Level | Entries | Blocks $= \\lceil \\text{entries} / 100 \\rceil$ |\n|---|---|---|\n| 1 | 1,000,000 | 10,000 |\n| 2 | 10,000 | 100 |\n| 3 | 100 | 1 |\n\nThe top level must fit in a single block, which happens at level 3.\n\n$$t = \\lceil \\log_{fo} r_1 \\rceil = \\lceil \\log_{100} 1000000 \\rceil = 3$$\n\n**Result: 3 levels.** A search then needs $t + 1 = 4$ block accesses: one at each index level and one for the data block.\n\nOption **(d) 6** uses $\\log_{10}$ instead of $\\log_{100}$. Option **(a) 2** stops while the top level still has 100 blocks, and option **(c) 4** adds a level that is not needed.",
+      "key_points": [
+        "Each index level reduces the number of blocks by a factor equal to the fan-out",
+        "Number of levels $t = \\lceil \\log_{fo} r_1 \\rceil = \\lceil \\log_{100} 10^{6} \\rceil = 3$",
+        "A search costs $t + 1$ block accesses, here 4"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "In a **traditional file processing system**, every application program owns its own data files, and the operating system only stores them. In a **DBMS**, all the data of the organisation is kept in one integrated database, and every program reaches the data through the DBMS software.\n\n| Basis | File processing system | DBMS |\n|---|---|---|\n| **Data redundancy** | High. Each application keeps its own files, so the same data is stored in several places. | Controlled. The data is integrated, so each fact is stored once and shared by all applications. |\n| **Consistency** | The copies can disagree when one file is updated and another is not. | A single copy is updated, so the data stays consistent. |\n| **Security** | Weak. Protection is only at the level of a whole file, through operating system passwords. | Strong. User accounts, privileges given with `GRANT` and `REVOKE`, and views that hide sensitive columns. |\n| **Cost** | Low initial cost. No special software, hardware or trained staff is needed. | High initial cost: the DBMS licence, more powerful hardware, a database administrator, training and data conversion. |\n\n#### Data redundancy\n\nSuppose the accounts section and the library of a college each keep their own student file. The name and address of every student are then stored twice. This wastes storage and, more seriously, causes **inconsistency**: when a student changes address and only the accounts file is updated, the two files disagree. In a DBMS there is one `student` table that both applications use, so the address is stored and updated in one place.\n\n#### Security\n\nIn a file system, a clerk who is allowed to open the salary file can see every field of every record, because access is granted for the whole file. A DBMS can restrict a user to particular tables, particular columns (through a view) and particular operations (for example `SELECT` but not `UPDATE`), and it can keep an audit trail of who changed what.\n\n#### Cost\n\nA DBMS is more expensive to buy and set up, and it adds processing overhead. However, the cost of writing and maintaining application programs falls, because storage, searching, security and recovery are handled once by the DBMS instead of being coded again in every program. For a small, single-user application with simple and fixed data, a file system can still be the cheaper choice.\n\n#### Other advantages of a DBMS\n\n1. **Data independence** — the storage structure can be changed without rewriting the application programs.\n2. **Concurrent access** — many users can work at the same time, and the concurrency-control manager keeps the data correct.\n3. **Backup and recovery** — after a crash, the recovery manager restores the database to a consistent state.\n4. **Integrity constraints** — rules such as primary keys, foreign keys and `CHECK` conditions are enforced centrally.\n\n**Result: a DBMS gives controlled redundancy and much stronger security than a file system, at a higher initial cost.**",
+      "key_points": [
+        "File system: every application has its own files, so data is duplicated and can become inconsistent",
+        "DBMS: one integrated, shared database with controlled redundancy",
+        "DBMS security works at the level of tables, columns and operations through `GRANT`, `REVOKE` and views",
+        "A DBMS has a higher initial cost but a lower cost of developing and maintaining applications",
+        "Other advantages: data independence, concurrent access, backup and recovery, integrity constraints"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "The type of a relationship is its **mapping cardinality**: the number of entities of one set that can be associated with one entity of the other set. It is decided by asking the question in both directions, for example \"how many branches for one student?\" and \"how many students for one branch?\".\n\n| Pair | Relationship | Type | Reasoning and assumption |\n|---|---|---|---|\n| (i) `STUDENT` and `ENGG_BRANCH` | registers | **Many-to-one** ($N : 1$) | A student registers for exactly one branch, while one branch has many students. |\n| (ii) `BOOK` and `BOOK_COPY` | has_copy | **One-to-many** ($1 : N$) | A book (title) has many copies, while each copy belongs to exactly one book. |\n| (iii) `ENGG_BRANCH` and `SECTION` | has_section | **One-to-many** ($1 : N$) | A branch is divided into several sections, while a section belongs to exactly one branch. |\n| (iv) `SECTION` and `CLASS_ROOM` | scheduled_in | **Many-to-many** ($M : N$) | A section uses different classrooms in different periods, and a classroom is used by different sections at different times. |\n| (v) `FACULTY` and `ENGG_BRANCH` | teaches_in | **Many-to-one** ($N : 1$) | A faculty member teaches in one particular branch, while a branch has many faculty members. |\n\n#### Relationship diagrams\n\n```text\n(i)   +---------+  N   /-----------\\   1   +-------------+\n      | STUDENT |======| registers |-------| ENGG_BRANCH |\n      +---------+      \\-----------/       +-------------+\n\n(ii)  +------+  1   /==========\\   N   +===========+\n      | BOOK |------| has_copy |=======| BOOK_COPY |\n      +------+      \\==========/       +===========+\n\n(iii) +-------------+  1   /-------------\\   N   +---------+\n      | ENGG_BRANCH |------| has_section |=======| SECTION |\n      +-------------+      \\-------------/       +---------+\n\n(iv)  +---------+  M   /--------------\\   N   +------------+\n      | SECTION |------| scheduled_in |-------| CLASS_ROOM |\n      +---------+      \\--------------/       +------------+\n\n(v)   +---------+  N   /------------\\   1   +-------------+\n      | FACULTY |======| teaches_in |-------| ENGG_BRANCH |\n      +---------+      \\------------/       +-------------+\n\n+---+ box = entity set        /---\\ box = relationship set (diamond)\n===== line = total participation (every entity must take part)\nBox drawn with = : weak entity set and its identifying relationship\n```\n\nIn the examination, draw each entity set as a rectangle and each relationship as a diamond, and write the cardinality on each side of the diamond.\n\n#### Points to note\n\n- In (ii), `BOOK_COPY` is a **weak entity set**. A copy number such as 1 or 2 is repeated for every book, so a copy is identified only together with the key of its book. It is drawn as a double rectangle, joined to `BOOK` through a double diamond.\n- In (iv), the day and the period of the class are **attributes of the relationship** scheduled_in, because they belong to the combination of a section and a classroom and not to either of them alone.\n- Cardinalities depend on the rules of the enterprise. If the university allowed a faculty member to teach in several branches, (v) would become many-to-many.\n- None of the pairs is one-to-one. An example of a one-to-one relationship in the same university is `ENGG_BRANCH` and its head of department: a branch has one head, and a faculty member heads at most one branch.\n\n**Result: (i) many-to-one, (ii) one-to-many, (iii) one-to-many, (iv) many-to-many, (v) many-to-one.**",
+      "key_points": [
+        "Mapping cardinality is found by asking \"how many?\" in both directions",
+        "`STUDENT` to `ENGG_BRANCH` and `FACULTY` to `ENGG_BRANCH` are many-to-one",
+        "`BOOK` to `BOOK_COPY` and `ENGG_BRANCH` to `SECTION` are one-to-many",
+        "`SECTION` and `CLASS_ROOM` are many-to-many, with day and period as relationship attributes",
+        "`BOOK_COPY` is a weak entity set that depends on `BOOK`"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**Assumptions:** `order_no` is the primary key of `orders`; `delivery` is the delivery date; one order can contain several items, so the primary key of `order_details` is the pair (`order_no`, `order_item`).\n\n#### (i) Creating `order_details` with a foreign key\n\nThe parent table must exist before the child table can refer to it:\n\n```sql\nCREATE TABLE orders (\n    order_no    VARCHAR(10) PRIMARY KEY,\n    order_date  DATE,\n    unit        VARCHAR(10)\n);\n\nCREATE TABLE order_details (\n    order_no    VARCHAR(10),\n    order_item  VARCHAR(10),\n    quantity    INT,\n    delivery    DATE,\n    price_unit  DECIMAL(10,2),\n    price       DECIMAL(12,2),\n    PRIMARY KEY (order_no, order_item),\n    FOREIGN KEY (order_no) REFERENCES orders (order_no)\n);\n```\n\nThe `FOREIGN KEY` clause enforces **referential integrity**: a row can be inserted into `order_details` only if its `order_no` is already present in `orders`.\n\n#### (ii) Inserting a row into `orders`\n\n```sql\nINSERT INTO orders (order_no, order_date, unit)\nVALUES ('OC01', DATE '2007-05-25', 'yard');\n```\n\n`DATE '2007-05-25'` is the standard SQL date literal. In Oracle the same date can be written in the given format as `TO_DATE('25.05.07', 'DD.MM.YY')`.\n\n#### (iii) Details of order OC02\n\n`order_date` is in `orders` while `order_item` and `delivery` are in `order_details`, so the two tables are joined on `order_no`:\n\n```sql\nSELECT o.order_no, o.order_date, d.order_item, d.delivery\nFROM   orders o\n       JOIN order_details d ON o.order_no = d.order_no\nWHERE  o.order_no = 'OC02';\n```\n\n#### (iv) Orders delivered before the year 2006\n\n```sql\nSELECT o.order_no, o.unit, d.order_item\nFROM   orders o\n       JOIN order_details d ON o.order_no = d.order_no\nWHERE  d.delivery < DATE '2006-01-01';\n```\n\n\"Before the year 2006\" means on or before 31 December 2005, which is the same as *earlier than* 1 January 2006. The condition can also be written as `EXTRACT(YEAR FROM d.delivery) < 2006`.\n\n**Result: (i) uses `FOREIGN KEY ... REFERENCES`, (ii) uses `INSERT INTO ... VALUES`, and (iii) and (iv) join the two tables on `order_no`.**",
+      "key_points": [
+        "A foreign key is declared with `FOREIGN KEY (order_no) REFERENCES orders (order_no)`",
+        "The parent table `orders` must be created, and the parent row inserted, before the child rows",
+        "Columns from two tables are combined with a join on the common column `order_no`",
+        "\"Before the year 2006\" is the condition `delivery < DATE '2006-01-01'`"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### Armstrong's axioms\n\nFor sets of attributes $\\alpha$, $\\beta$ and $\\gamma$:\n\n1. **Reflexivity:** if $\\beta \\subseteq \\alpha$, then $\\alpha \\to \\beta$.\n2. **Augmentation:** if $\\alpha \\to \\beta$, then $\\gamma\\alpha \\to \\gamma\\beta$.\n3. **Transitivity:** if $\\alpha \\to \\beta$ and $\\beta \\to \\gamma$, then $\\alpha \\to \\gamma$.\n\nThe axioms are **sound** (they never produce an incorrect dependency) and **complete** (they produce every dependency in $F^{+}$). The union, decomposition and pseudotransitivity rules are derived from them.\n\n#### (i) Closure of $AG$\n\nStart with the set $\\{A, G\\}$ and keep adding the right side of every FD whose left side is already inside the set:\n\n| Step | FD used | Reason | Closure so far |\n|---|---|---|---|\n| Start | — | — | $\\{A, G\\}$ |\n| 1 | $A \\to B$ | $A$ is in the set | $\\{A, B, G\\}$ |\n| 2 | $A \\to C$ | $A$ is in the set | $\\{A, B, C, G\\}$ |\n| 3 | $CG \\to H$ | $C$ and $G$ are in the set | $\\{A, B, C, G, H\\}$ |\n| 4 | $CG \\to I$ | $C$ and $G$ are in the set | $\\{A, B, C, G, H, I\\}$ |\n\n$B \\to H$ adds nothing new, and no further change is possible.\n\n$$(AG)^{+} = \\{A, B, C, G, H, I\\} = R$$\n\n**$AG$ is a super key**, because its closure contains every attribute of $R$.\n\nTo be a **candidate key** it must also be minimal, so check its proper subsets:\n\n$$A^{+} = \\{A, B, C, H\\} \\qquad G^{+} = \\{G\\}$$\n\nNeither $A$ nor $G$ alone determines all of $R$, so no attribute can be removed from $AG$.\n\n**Result: $(AG)^{+} = R$, so $AG$ is a super key, and since it is minimal it is also a candidate key.** In fact it is the only candidate key, because $A$ and $G$ do not appear on the right side of any FD and so must be part of every key.\n\n#### (ii) Derivations using the axioms\n\n**To show $A \\to H$:**\n\n1. $A \\to B$ (given)\n2. $B \\to H$ (given)\n3. $A \\to H$ (transitivity on 1 and 2)\n\n**To show $AG \\to I$:**\n\n1. $A \\to C$ (given)\n2. $AG \\to CG$ (augmentation of 1 with $G$)\n3. $CG \\to I$ (given)\n4. $AG \\to I$ (transitivity on 2 and 3)\n\nThe second derivation is exactly the **pseudotransitivity rule**: if $\\alpha \\to \\beta$ and $\\gamma\\beta \\to \\delta$, then $\\alpha\\gamma \\to \\delta$.",
+      "key_points": [
+        "Armstrong's axioms are reflexivity, augmentation and transitivity, and they are sound and complete",
+        "$(AG)^{+} = \\{A, B, C, G, H, I\\}$, so $AG$ is a super key",
+        "$A^{+} = \\{A, B, C, H\\}$ and $G^{+} = \\{G\\}$, so $AG$ is minimal and is a candidate key",
+        "$A \\to H$ follows from $A \\to B$ and $B \\to H$ by transitivity",
+        "$AG \\to I$ follows by augmenting $A \\to C$ with $G$ and then using $CG \\to I$"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Given:** $r = 50000$ records, record length $R = 200$ bytes, block size $B = 2048$ bytes, key length $V = 12$ bytes, block pointer $P = 8$ bytes.\n\n#### (i) Blocking factor and blocks of the data file\n\n$$bfr = \\left\\lfloor \\frac{B}{R} \\right\\rfloor = \\left\\lfloor \\frac{2048}{200} \\right\\rfloor = 10 \\text{ records per block}$$\n\n$$b = \\left\\lceil \\frac{r}{bfr} \\right\\rceil = \\left\\lceil \\frac{50000}{10} \\right\\rceil = 5000 \\text{ blocks}$$\n\n#### (ii) Search without the index\n\nThe file is **not ordered** on this field, so binary search is impossible and a **linear search** is the only option. The field is a key, so exactly one record matches, and on average half of the file is read before it is found:\n\n$$\\frac{b}{2} = \\frac{5000}{2} = 2500 \\text{ block accesses on average}$$\n\nIn the worst case all 5000 blocks are read.\n\n#### (iii) Search with the secondary index\n\nThe data file is not ordered on the indexing field, so the index cannot use block anchors. A secondary index on a key field is therefore **dense**: it has **one entry for every record**.\n\n$$r_i = 50000 \\text{ entries}, \\qquad R_i = V + P = 12 + 8 = 20 \\text{ bytes}$$\n\n$$bfr_i = \\left\\lfloor \\frac{2048}{20} \\right\\rfloor = 102 \\text{ entries per block}$$\n\n$$b_i = \\left\\lceil \\frac{50000}{102} \\right\\rceil = 491 \\text{ blocks}$$\n\nsince $102 \\times 490 = 49980$ is less than 50000. The index itself is ordered, so a binary search is done on it:\n\n$$\\lceil \\log_2 491 \\rceil = 9 \\text{ block accesses}$$\n\nsince $2^{8} = 256 < 491 \\leq 512 = 2^{9}$. One more access reads the data block:\n\n$$9 + 1 = 10 \\text{ block accesses}$$\n\n#### (iv) Multilevel index\n\nThe fan-out is $fo = bfr_i = 102$. Each level indexes the blocks of the level below it:\n\n| Level | Entries | Blocks $= \\lceil \\text{entries} / 102 \\rceil$ |\n|---|---|---|\n| 1 | 50,000 | 491 |\n| 2 | 491 | 5 |\n| 3 | 5 | 1 |\n\nThe third level fits in one block, so it is the top level and the index has $t = 3$ levels. A search reads one block at each level and then the data block:\n\n$$t + 1 = 3 + 1 = 4 \\text{ block accesses}$$\n\n#### Summary\n\n| Method | Block accesses |\n|---|---|\n| Linear search of the data file | 2500 on average |\n| Single-level secondary index | $9 + 1 = 10$ |\n| Multilevel secondary index (3 levels) | $3 + 1 = 4$ |\n\n**Result: $bfr = 10$ and $b = 5000$ blocks; 2500 block accesses on average without the index; 10 with the secondary index; 3 levels and 4 block accesses with the multilevel index.**",
+      "key_points": [
+        "$bfr = \\lfloor 2048 / 200 \\rfloor = 10$, so the data file occupies 5000 blocks",
+        "Without an index, a non-ordering field needs a linear search: $b / 2 = 2500$ block accesses on average",
+        "A secondary index on a key field is dense: 50,000 entries of 20 bytes in 491 blocks",
+        "Single-level index: $\\lceil \\log_2 491 \\rceil + 1 = 10$ block accesses",
+        "Multilevel index: 491, 5 and 1 blocks give 3 levels and $3 + 1 = 4$ block accesses"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) E-R diagram and relational schema\n\n**Step 1: Entity sets and attributes.** Each \"thing\" that has its own list of properties becomes an entity set, and the attribute stated to be unique becomes its key.\n\n| Entity set | Key | Other attributes |\n|---|---|---|\n| LOT | **lotNumber** | createDate, costOfMaterials |\n| PRODUCTION UNIT | **serialNo** | exactWeight, productType, productDesc, qualityTest |\n| RAW MATERIAL | **materialID** | type, unitCost |\n\n**Step 2: Relationship sets and cardinalities.**\n\n| Relationship | Between | Cardinality | Reasoning from the text |\n|---|---|---|---|\n| **Includes** | LOT and PRODUCTION UNIT | One-to-many ($1 : N$) | A lot \"includes **many** production units\", while a unit belongs to \"**exactly one** lot\" |\n| **CreatedFrom** | LOT and RAW MATERIAL | Many-to-many ($M : N$) | A lot uses \"**one or more** raw materials\", and a raw material \"may be used in **many** lots\" |\n\nThe number of units of a raw material used in a lot depends on *both* the lot and the raw material. So **units** is an attribute of the relationship CreatedFrom and not of either entity set.\n\n**Step 3: Participation.** Every production unit must belong to a lot, and every lot is created from at least one raw material. So PRODUCTION UNIT participates **totally** in Includes and LOT participates **totally** in CreatedFrom. A raw material can exist before it has been used in any lot, so its participation is **partial**.\n\n**Step 4: The diagram.**\n\n```text\n+---------+  1   /----------\\   N   +-------------------+\n|   LOT   |------| Includes |=======|  PRODUCTION UNIT  |\n+---------+      \\----------/       +-------------------+\n    ||\n    || M\n/-------------\\\n| CreatedFrom |------ ( units )\n\\-------------/\n     |\n     | N\n+----------------+\n|  RAW MATERIAL  |\n+----------------+\n\nRectangle = entity set          /---\\ box = relationship set (diamond)\nDouble line = total participation     ( units ) = attribute of the relationship\n```\n\nIn the examination, draw each entity as a rectangle, each relationship as a diamond and each attribute as an oval attached to its entity or relationship, and **underline the key attributes** lotNumber, serialNo and materialID.\n\n**Step 5: Relational schema.** Mapping rules used:\n\n- Each **strong entity set** becomes a relation with the same attributes and the same key.\n- A **one-to-many** relationship is represented by a **foreign key on the \"many\" side**; no separate relation is needed.\n- A **many-to-many** relationship becomes a **separate relation** whose primary key is the combination of the two participating keys. The attributes of the relationship become its columns.\n\n```text\nLOT (lotNumber, createDate, costOfMaterials)\n    Primary key : lotNumber\n\nRAW_MATERIAL (materialID, type, unitCost)\n    Primary key : materialID\n\nPRODUCTION_UNIT (serialNo, exactWeight, productType, productDesc,\n                 qualityTest, lotNumber)\n    Primary key : serialNo\n    Foreign key : lotNumber references LOT(lotNumber), NOT NULL\n\nCREATED_FROM (lotNumber, materialID, units)\n    Primary key : (lotNumber, materialID)\n    Foreign key : lotNumber  references LOT(lotNumber)\n    Foreign key : materialID references RAW_MATERIAL(materialID)\n```\n\n- **Includes** ($1 : N$) is absorbed into PRODUCTION_UNIT as the foreign key `lotNumber`. It is declared NOT NULL because every unit must belong to a lot (total participation).\n- **CreatedFrom** ($M : N$) becomes the relation CREATED_FROM, which also carries the relationship attribute `units`.\n\n**Result: four relations — three for the entity sets and one for the many-to-many relationship — with three foreign keys.**\n\n#### (b) Specialization, generalization and aggregation\n\n**Specialization** is a **top-down** design process. An entity set may contain sub-groups of entities that have attributes of their own, which the other entities do not have. Specialization is the process of defining these sub-groups as lower-level entity sets.\n\n*Example:* PERSON (personID, name, address) is specialised into EMPLOYEE, which has the extra attribute salary, and STUDENT, which has the extra attribute totalCredits.\n\n**Generalization** is the **bottom-up** process. Several entity sets that share common attributes are combined into one higher-level entity set, and the common attributes are moved up to it.\n\n*Example:* CAR (regNo, price, seats) and TRUCK (regNo, price, loadCapacity) are generalised into VEHICLE (regNo, price). CAR keeps only seats and TRUCK keeps only loadCapacity.\n\nBoth are drawn with a triangle labelled **ISA** (\"an employee *is a* person\"):\n\n```text\n     Specialization (top-down)            Generalization (bottom-up)\n\n           +----------+                        +-----------+\n           |  PERSON  |                        |  VEHICLE  |\n           +----------+                        +-----------+\n                |                                    |\n              /ISA\\                                /ISA\\\n             /-----\\                              /-----\\\n             /     \\                              /     \\\n  +----------+     +---------+           +-------+     +-------+\n  | EMPLOYEE |     | STUDENT |           |  CAR  |     | TRUCK |\n  +----------+     +---------+           +-------+     +-------+\n```\n\n| Point | Specialization | Generalization |\n|---|---|---|\n| **Direction** | Top-down | Bottom-up |\n| **Starts from** | One higher-level entity set | Several lower-level entity sets |\n| **Emphasis** | Differences between the sub-groups | Similarities between the entity sets |\n| **Result** | New lower-level entity sets are created | A new higher-level entity set is created |\n\nTwo features are common to both:\n\n- **Attribute inheritance:** a lower-level entity set inherits all the attributes and relationships of its higher-level entity set. EMPLOYEE therefore has personID, name and address in addition to salary.\n- **Constraints:** the lower-level sets may be **disjoint** (a vehicle is either a car or a truck) or **overlapping** (a person can be both an employee and a student). The specialization may be **total** (every higher-level entity belongs to some lower-level set) or **partial**.\n\n**Aggregation.** The basic E-R model cannot express a **relationship among relationships**. Aggregation is an abstraction in which a relationship set, together with the entity sets it connects, is treated as a single **higher-level entity set**. This higher-level entity set can then take part in other relationships.\n\n*Example:* EMPLOYEE works_on PROJECT. A MANAGER supervises particular (employee, project) combinations. The relationship works_on is aggregated, and MANAGER is connected to the aggregate through the relationship manages:\n\n```text\n+------------------------------------------------------+\n|  +----------+     /----------\\     +-----------+     |\n|  | EMPLOYEE |-----| works_on |-----|  PROJECT  |     |\n|  +----------+     \\----------/     +-----------+     |\n+------------------------------------------------------+\n                          |\n                     /---------\\\n                     | manages |\n                     \\---------/\n                          |\n                    +-----------+\n                    |  MANAGER  |\n                    +-----------+\n```\n\nA single ternary relationship among EMPLOYEE, PROJECT and MANAGER is not a good substitute, because some (employee, project) pairs may have no manager at all. With aggregation, works_on records every such pair once, and manages records only the pairs that are supervised.\n\n**Result: specialization and generalization build an ISA hierarchy from opposite directions, while aggregation lets a relationship take part in another relationship.**",
+      "key_points": [
+        "Entity sets LOT, PRODUCTION UNIT and RAW MATERIAL; Includes is one-to-many and CreatedFrom is many-to-many with the attribute units",
+        "A one-to-many relationship maps to a foreign key on the many side; a many-to-many relationship maps to a separate relation",
+        "Specialization is top-down and generalization is bottom-up; both give an ISA hierarchy with attribute inheritance",
+        "ISA constraints: disjoint or overlapping, and total or partial",
+        "Aggregation treats a relationship set as a higher-level entity set so that it can take part in another relationship"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Relational algebra expressions\n\n`Reserve` shares `sid` with `Sailor` and `bid` with `Boat`, so natural joins connect the three relations.\n\n**(i) Names and ages of the sailors who have reserved a red boat**\n\nSelect the red boats first, join them with `Reserve` to find who reserved them, and join with `Sailor` to get the names and ages:\n\n$$\\pi_{\\text{sname},\\ \\text{age}}\\big(\\sigma_{\\text{color} = \\text{'red'}}(\\text{Boat}) \\bowtie \\text{Reserve} \\bowtie \\text{Sailor}\\big)$$\n\n**(ii) Names of the sailors with a rating above 7 who have not reserved any boat**\n\n\"Have not\" calls for **set difference**. From the `sid` values of the sailors rated above 7, remove every `sid` that appears in `Reserve`, and join the result back with `Sailor` to get the names:\n\n$$\\pi_{\\text{sname}}\\Big(\\big(\\pi_{\\text{sid}}(\\sigma_{\\text{rating} > 7}(\\text{Sailor})) - \\pi_{\\text{sid}}(\\text{Reserve})\\big) \\bowtie \\text{Sailor}\\Big)$$\n\nThe difference is taken on `sid` and not on `sname`, because two different sailors can have the same name.\n\n**(iii) Names of the sailors who have reserved all the boats**\n\n\"All\" calls for **division**:\n\n$$\\pi_{\\text{sname}}\\Big(\\big(\\pi_{\\text{sid},\\ \\text{bid}}(\\text{Reserve}) \\div \\pi_{\\text{bid}}(\\text{Boat})\\big) \\bowtie \\text{Sailor}\\Big)$$\n\nThe attribute `day` is projected away before dividing. Otherwise the division would look for sailors who reserved all the boats on the *same day*.\n\n*Illustration:* if $\\pi_{\\text{sid},\\ \\text{bid}}(\\text{Reserve}) = \\{(1, 101),\\ (1, 102),\\ (1, 103),\\ (2, 102),\\ (3, 101)\\}$ and $\\pi_{\\text{bid}}(\\text{Boat}) = \\{101,\\ 102,\\ 103\\}$, the division returns only `sid` 1, the one sailor who is paired with every `bid`.\n\nDivision is not a fundamental operation. With $X = \\pi_{\\text{sid},\\ \\text{bid}}(\\text{Reserve})$ and $Y = \\pi_{\\text{bid}}(\\text{Boat})$, it can be written as:\n\n$$X \\div Y = \\pi_{\\text{sid}}(X) - \\pi_{\\text{sid}}\\big((\\pi_{\\text{sid}}(X) \\times Y) - X\\big)$$\n\nHere $\\pi_{\\text{sid}}(X) \\times Y$ lists every (sailor, boat) pair that would exist if each sailor had reserved every boat. Subtracting $X$ leaves the *missing* pairs, and any sailor who has a missing pair is removed.\n\n#### (b) Query tree and heuristic optimisation\n\nA **query tree** represents a relational algebra expression: the leaves are the relations, the internal nodes are the operations, and the tree is executed from the bottom upwards.\n\n**Initial (canonical) tree.** It is obtained directly from the query: the Cartesian product of all the relations, then one selection holding all the conditions, then the projection.\n\n```text\n                    PROJECT  sname, age\n                           |\n      SELECT  color = 'red'  AND  Boat.bid = Reserve.bid\n                             AND  Reserve.sid = Sailor.sid\n                           |\n                        PRODUCT\n                       /       \\\n                  PRODUCT      Sailor\n                 /       \\\n              Boat      Reserve\n```\n\nThis tree is correct but very slow. If `Boat` has 100 tuples, `Reserve` has 10,000 and `Sailor` has 1,000, the two products build $100 \\times 10000 \\times 1000 = 10^{9}$ tuples before a single one is rejected.\n\n**Heuristic rules applied:**\n\n1. **Push selections down.** Break up the selection and move each condition as far down the tree as possible. The condition on color moves directly above `Boat`.\n2. **Replace a product and the selection above it by a join.** The two equality conditions turn the two products into joins.\n3. **Do the most restrictive operation first.** The red boats are selected first, so the first join has a very small input.\n4. **Push projections down.** Keep only the attributes that are needed later: the join attributes and the output attributes.\n\n**Optimised tree.**\n\n```text\n                       PROJECT  sname, age\n                              |\n                  JOIN  Reserve.sid = Sailor.sid\n                 /                              \\\n          PROJECT  sid                  PROJECT  sid, sname, age\n              |                                  |\n     JOIN  Boat.bid = Reserve.bid              Sailor\n      /                    \\\n PROJECT  bid          PROJECT  sid, bid\n     |                      |\n SELECT  color = 'red'    Reserve\n     |\n    Boat\n```\n\nIf 10 of the 100 boats are red, the first join now produces only about 1,000 tuples, and no intermediate result is larger than the `Reserve` relation.\n\nAfter these heuristic steps, a **cost-based optimiser** uses the statistics kept in the catalog (number of tuples and blocks, number of distinct values, available indexes) to estimate the cost of the alternative plans. It then chooses the join order and the join algorithm (nested-loop, sort-merge or hash join) with the lowest estimated cost.\n\n#### (c) B+ tree of order 3\n\nRules for order 3:\n\n- A node has at most 3 pointers and so at most 2 keys. A leaf must hold at least 1 key, and an internal node must have at least 2 pointers.\n- All the leaves are at the same level and are linked from left to right. Keys smaller than a separator are in its left subtree; keys greater than or equal to it are in its right subtree.\n- **Leaf split:** when a leaf receives a third key, the first two keys stay, the third goes to a new leaf, and the smallest key of the new leaf is **copied** up to the parent.\n- **Internal split:** when an internal node receives a third key, the middle key **moves** up to the parent and the other two keys go to two separate nodes.\n\n**Insert 12 and 4.** The root is a leaf:\n\n```text\n[ 4 | 12 ]\n```\n\n**Insert 25.** The leaf would hold 4, 12, 25, so it splits into `[ 4 | 12 ]` and `[ 25 ]`, and 25 is copied up into a new root:\n\n```text\n           [ 25 ]\n          /      \\\n[ 4 | 12 ] --> [ 25 ]\n```\n\n**Insert 8.** 8 is less than 25, so it goes to the left leaf, which would hold 4, 8, 12. It splits into `[ 4 | 8 ]` and `[ 12 ]`, and 12 is copied up:\n\n```text\n           [ 12 | 25 ]\n          /     |     \\\n[ 4 | 8 ] --> [ 12 ] --> [ 25 ]\n```\n\n**Insert 30 and 18.** 30 goes to the leaf `[ 25 ]` and 18 goes to the leaf `[ 12 ]`. Both leaves have room, so there is no split:\n\n```text\n              [ 12 | 25 ]\n             /     |     \\\n[ 4 | 8 ] --> [ 12 | 18 ] --> [ 25 | 30 ]\n```\n\n**Insert 35.** The leaf `[ 25 | 30 ]` would hold 25, 30, 35, so it splits into `[ 25 | 30 ]` and `[ 35 ]`, and 35 is copied up. The root would now hold 12, 25, 35, so it splits as well: 12 stays in the left node, 35 goes to a new right node, and the middle key 25 moves up into a new root. The height grows to 3:\n\n```text\n                         [ 25 ]\n                       /        \\\n                 [ 12 ]          [ 35 ]\n                /      \\        /      \\\n        [ 4 | 8 ] --> [ 12 | 18 ] --> [ 25 | 30 ] --> [ 35 ]\n```\n\n**Delete 30.** 30 is removed from the leaf `[ 25 | 30 ]`. The leaf still holds one key, which is the minimum, so nothing else changes:\n\n```text\n                         [ 25 ]\n                       /        \\\n                 [ 12 ]          [ 35 ]\n                /      \\        /      \\\n        [ 4 | 8 ] --> [ 12 | 18 ] --> [ 25 ] --> [ 35 ]\n```\n\n**Delete 35.** The leaf `[ 35 ]` becomes empty, which is an **underflow**. Its sibling `[ 25 ]` holds only the minimum, so no key can be borrowed and the two leaves are **merged** into `[ 25 ]`; the separator 35 is deleted from the parent. That parent is now left with one pointer and no key, so it underflows too. Its sibling `[ 12 ]` is also at the minimum, so the two internal nodes are merged and the separator 25 is pulled down from the root, giving `[ 12 | 25 ]`. The old root is left with a single pointer, so it is removed and the merged node becomes the new root. The height falls back to 2:\n\n```text\n              [ 12 | 25 ]\n             /     |     \\\n[ 4 | 8 ] --> [ 12 | 18 ] --> [ 25 ]\n```\n\n**Result: after the seven insertions the tree has height 3 with root `[ 25 ]`; after deleting 30 and 35 it has height 2 with root `[ 12 | 25 ]` and leaves `[ 4 | 8 ]`, `[ 12 | 18 ]` and `[ 25 ]`.**",
+      "key_points": [
+        "\"Reserved a red boat\" needs a selection on `Boat` followed by natural joins through `Reserve`",
+        "\"Have not reserved\" needs set difference on `sid`, and \"reserved all the boats\" needs division",
+        "Heuristic optimisation pushes selections and projections down and turns products into joins",
+        "A leaf split copies the smallest key of the new leaf up; an internal split moves the middle key up",
+        "After the insertions the root is 25; after deleting 30 and 35 the root holds 12 and 25 above three leaves"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Triggers\n\nA **trigger** is a stored block of code that the DBMS executes automatically when a specified event (`INSERT`, `UPDATE` or `DELETE`) occurs on a table. The triggers below are written in Oracle PL/SQL. `:NEW` refers to the row being inserted or the new version of the row being updated, and `RAISE_APPLICATION_ERROR` cancels the statement that fired the trigger.\n\n**(i) Minimum salary of 1000.** A row-level trigger checks each new salary before it is stored:\n\n```sql\nCREATE OR REPLACE TRIGGER trg_min_salary\nBEFORE INSERT OR UPDATE OF salary ON Emp\nFOR EACH ROW\nBEGIN\n    IF :NEW.salary < 1000 THEN\n        RAISE_APPLICATION_ERROR(-20001, 'Salary must be at least 1000');\n    END IF;\nEND;\n/\n```\n\n**(ii) Every manager must also be an employee.** Before a manager is assigned to a department, the trigger looks for the manager's id in `Emp`:\n\n```sql\nCREATE OR REPLACE TRIGGER trg_manager_is_emp\nBEFORE INSERT OR UPDATE OF managerid ON Dept\nFOR EACH ROW\nDECLARE\n    v_count NUMBER;\nBEGIN\n    SELECT COUNT(*) INTO v_count\n    FROM   Emp\n    WHERE  eid = :NEW.managerid;\n\n    IF :NEW.managerid IS NOT NULL AND v_count = 0 THEN\n        RAISE_APPLICATION_ERROR(-20002, 'The manager must be an existing employee');\n    END IF;\nEND;\n/\n```\n\n**(iii) Total appointment of an employee must not exceed 100.** The check needs the **sum over several rows** of `Works`, so a statement-level trigger (without `FOR EACH ROW`) is used. It runs once after the statement and looks for any employee whose total is above 100:\n\n```sql\nCREATE OR REPLACE TRIGGER trg_pct_time\nAFTER INSERT OR UPDATE ON Works\nDECLARE\n    v_count NUMBER;\nBEGIN\n    SELECT COUNT(*) INTO v_count\n    FROM  (SELECT   eid\n           FROM     Works\n           GROUP BY eid\n           HAVING   SUM(pct_time) > 100);\n\n    IF v_count > 0 THEN\n        RAISE_APPLICATION_ERROR(-20003, 'Total appointment of an employee exceeds 100 percent');\n    END IF;\nEND;\n/\n```\n\nA row-level trigger cannot be used here, because in Oracle a row-level trigger on `Works` is not allowed to query `Works` itself (the *mutating table* error).\n\n*Note:* requirement (i) can also be enforced by the constraint `CHECK (salary >= 1000)`, and requirement (ii) by declaring `managerid` as a foreign key that refers to `Emp(eid)`. Declarative constraints are simpler and are preferred when they are sufficient; triggers are needed for rules such as (iii) that constraints cannot express.\n\n#### (b) PL/SQL block for the commission\n\n**Assumption:** `rate_of_commission` is stored as a percentage, so a rate of 5 means 5 percent of the sales.\n\n```sql\nSET SERVEROUTPUT ON\n\nDECLARE\n    v_salesman_no  salesman_master.salesman_no%TYPE := '&salesman_no';\n    v_rate         salesman_master.rate_of_commission%TYPE;\n    v_sales        salesman_master.qtd_sales%TYPE;\n    v_commission   NUMBER(12,2);\nBEGIN\n    SELECT rate_of_commission, qtd_sales\n    INTO   v_rate, v_sales\n    FROM   salesman_master\n    WHERE  salesman_no = v_salesman_no;\n\n    v_commission := v_sales * v_rate / 100;\n\n    INSERT INTO commission_payable (salesman_no, commission_amount, date_of_payment)\n    VALUES (v_salesman_no, v_commission, SYSDATE);\n\n    COMMIT;\n    DBMS_OUTPUT.PUT_LINE('Commission of ' || v_commission || ' recorded for salesman ' || v_salesman_no);\nEXCEPTION\n    WHEN NO_DATA_FOUND THEN\n        DBMS_OUTPUT.PUT_LINE('Error: salesman number ' || v_salesman_no || ' does not exist');\nEND;\n/\n```\n\nHow the block works:\n\n1. **Declaration section.** `&salesman_no` is a substitution variable, so the user is prompted to enter a value. `%TYPE` gives each variable the same data type as the corresponding table column.\n2. **Executable section.** `SELECT ... INTO` fetches the rate and the sales of that salesman. The commission is calculated as sales multiplied by rate and divided by 100, and one row is inserted into `commission_payable` with today's date (`SYSDATE`).\n3. **Exception section.** If no row has the entered number, `SELECT ... INTO` raises the predefined exception `NO_DATA_FOUND`. Control jumps to the handler, the insert is skipped and the error message is displayed.\n\n*Example:* for a salesman with `qtd_sales` = 200000 and `rate_of_commission` = 5, the commission inserted is $200000 \\times 5 / 100 = 10000$.\n\n#### (c) Stored procedure; procedure versus function\n\nA **stored procedure** is a named PL/SQL block that is compiled once and **stored inside the database**. It can accept parameters (`IN`, `OUT` or `IN OUT`) and is executed simply by calling its name.\n\nAdvantages: the code is written once and reused by every application; only the call travels over the network, so traffic is reduced; it runs faster because it is already compiled; and users can be given permission to execute the procedure without direct access to the tables.\n\n| Basis | Procedure | Function |\n|---|---|---|\n| **Purpose** | Performs an action, such as updating tables | Computes and returns a value |\n| **Return value** | No `RETURN` clause in the header; results, if any, come back through `OUT` parameters | Must return exactly one value; the header has a `RETURN` data type |\n| **How it is called** | As a statement on its own, for example `EXECUTE raise_salary(101, 10);` | Inside an expression, for example `v := annual_salary(101);` |\n| **Use in SQL** | Cannot be called from a `SELECT` statement | Can be called from a `SELECT` statement |\n\n```sql\nCREATE OR REPLACE PROCEDURE raise_salary (p_eid IN NUMBER, p_pct IN NUMBER) AS\nBEGIN\n    UPDATE Emp\n    SET    salary = salary * (1 + p_pct / 100)\n    WHERE  eid = p_eid;\nEND;\n/\n\nCREATE OR REPLACE FUNCTION annual_salary (p_eid IN NUMBER) RETURN NUMBER AS\n    v_salary NUMBER;\nBEGIN\n    SELECT salary * 12 INTO v_salary FROM Emp WHERE eid = p_eid;\n    RETURN v_salary;\nEND;\n/\n```\n\n**Result: three triggers (two row-level, one statement-level), a PL/SQL block with a `NO_DATA_FOUND` handler, and the distinction that a function must return a value while a procedure need not.**",
+      "key_points": [
+        "A row-level `BEFORE` trigger with `:NEW` checks a condition on the row being inserted or updated",
+        "A rule over several rows, such as a total of at most 100, needs a statement-level trigger",
+        "`SELECT ... INTO` raises `NO_DATA_FOUND` when no row matches, and the `EXCEPTION` section handles it",
+        "A stored procedure is a named, precompiled PL/SQL block stored in the database",
+        "A function must return exactly one value and can be used in SQL; a procedure is called as a statement"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Candidate keys and highest normal form\n\n**Step 1: Closures of the single attributes.**\n\n| Attribute | Closure | Key? |\n|---|---|---|\n| $A$ | $A \\to BC$ gives $\\{A, B, C\\}$; $B \\to D$ adds $D$; $CD \\to E$ adds $E$. So $A^{+} = \\{A, B, C, D, E\\}$ | Yes |\n| $B$ | $B^{+} = \\{B, D\\}$ | No |\n| $C$ | $C^{+} = \\{C\\}$ | No |\n| $D$ | $D^{+} = \\{D\\}$ | No |\n| $E$ | $E \\to A$ adds $A$, and $A$ gives everything. So $E^{+} = \\{A, B, C, D, E\\}$ | Yes |\n\n**Step 2: Pairs that contain neither $A$ nor $E$.** Any larger set containing $A$ or $E$ is a super key but is not minimal, so only $B$, $C$ and $D$ need to be combined.\n\n| Attribute set | Closure | Key? |\n|---|---|---|\n| $BC$ | $B \\to D$ adds $D$; $CD \\to E$ adds $E$; $E \\to A$ adds $A$. So $(BC)^{+} = \\{A, B, C, D, E\\}$ | Yes |\n| $BD$ | $(BD)^{+} = \\{B, D\\}$ | No |\n| $CD$ | $CD \\to E$ adds $E$; $E \\to A$ adds $A$; $A \\to BC$ adds $B$. So $(CD)^{+} = \\{A, B, C, D, E\\}$ | Yes |\n\n$BC$ and $CD$ are minimal, because $B$, $C$ and $D$ alone are not keys. The only remaining set, $BCD$, contains $BC$ and so is not minimal.\n\n**Result: the candidate keys are $A$, $E$, $BC$ and $CD$.**\n\n**Step 3: Prime attributes.** Every attribute belongs to at least one candidate key, so $A$, $B$, $C$, $D$ and $E$ are all **prime**. $R$ has no non-prime attribute.\n\n**Step 4: Test the normal forms.**\n\n- **2NF** forbids a non-prime attribute that depends on a part of a candidate key. There is no non-prime attribute, so $R$ is in 2NF.\n- **3NF** requires, for every non-trivial FD $X \\to Y$, that $X$ is a super key **or** every attribute of $Y$ is prime. All the attributes are prime, so $R$ is in 3NF.\n- **BCNF** requires the left side of every non-trivial FD to be a super key:\n\n| FD | Is the left side a super key? |\n|---|---|\n| $A \\to BC$ | Yes, $A$ is a candidate key |\n| $CD \\to E$ | Yes, $CD$ is a candidate key |\n| $E \\to A$ | Yes, $E$ is a candidate key |\n| $B \\to D$ | **No**, $B^{+} = \\{B, D\\}$ |\n\n$B \\to D$ violates BCNF.\n\n**Result: $R$ is in 3NF but not in BCNF, so its highest normal form is 3NF.**\n\n*Remark:* decomposing on $B \\to D$ gives $R_1(B, D)$ and $R_2(A, B, C, E)$, which are both in BCNF and form a lossless decomposition. However, the dependency $CD \\to E$ can no longer be checked within one relation, so it is not preserved. This is the usual reason for stopping at 3NF.\n\n#### (b) Multivalued dependency, 4NF and 5NF\n\n**Multivalued dependency (MVD).** The MVD $\\alpha \\twoheadrightarrow \\beta$ holds on $R$ if the set of $\\beta$ values associated with a value of $\\alpha$ is **independent** of the values of the remaining attributes. Formally, whenever two tuples agree on $\\alpha$, the two tuples obtained by swapping their $\\beta$ values must also be present in the relation. An MVD is **trivial** if $\\beta \\subseteq \\alpha$ or $\\alpha \\cup \\beta = R$. Every functional dependency is also a multivalued dependency.\n\n*Example:* in EMP (ename, project, dependent), an employee works on several projects and has several dependents, and the two facts have nothing to do with each other.\n\n| ename | project | dependent |\n|---|---|---|\n| Smith | X | John |\n| Smith | Y | Anna |\n| Smith | X | Anna |\n| Smith | Y | John |\n\nHere $\\text{ename} \\twoheadrightarrow \\text{project}$ and $\\text{ename} \\twoheadrightarrow \\text{dependent}$. Every project has to be repeated with every dependent. This is redundancy, yet EMP is in BCNF: its only key is all three attributes together, and no non-trivial FD holds.\n\n**Fourth normal form.** $R$ is in 4NF if, for every non-trivial MVD $\\alpha \\twoheadrightarrow \\beta$ that holds on $R$, $\\alpha$ is a **super key** of $R$.\n\nEMP is not in 4NF, because ename is not a super key. It is decomposed into:\n\n- EMP_PROJECT (ename, project)\n- EMP_DEPENDENT (ename, dependent)\n\nThe decomposition is lossless, both relations are in 4NF, and an employee with $m$ projects and $n$ dependents now needs $m + n$ rows in place of $m \\times n$.\n\n**Join dependency and fifth normal form.** A **join dependency** $*(R_1, R_2, \\ldots, R_n)$ holds on $R$ if $R$ is always equal to the natural join of its projections on $R_1, R_2, \\ldots, R_n$. An MVD is the special case $n = 2$.\n\n$R$ is in **5NF**, also called project-join normal form (PJNF), if every non-trivial join dependency that holds on $R$ is implied by the candidate keys of $R$, that is, every $R_i$ in it is a super key of $R$.\n\n*Example:* SUPPLY (sname, part, project) with the business rule: \"if a supplier supplies a part, the part is used in a project, and the supplier supplies something to that project, then the supplier supplies that part to that project\". The rule is the join dependency\n\n$$*\\big((\\text{sname}, \\text{part}),\\ (\\text{part}, \\text{project}),\\ (\\text{sname}, \\text{project})\\big)$$\n\nSUPPLY is all-key and has no non-trivial MVD, so it is in 4NF. It is not in 5NF, because none of the three components is a super key. It is decomposed into $R_1$ (sname, part), $R_2$ (part, project) and $R_3$ (sname, project). Joining only two of them produces spurious tuples; all three are needed to get SUPPLY back.\n\n**Result: 4NF removes the redundancy caused by multivalued dependencies and 5NF removes the redundancy caused by join dependencies; every relation in 5NF is in 4NF, and every relation in 4NF is in BCNF.**\n\n#### (c) Insertion, deletion and update anomalies\n\nAnomalies are the problems that appear when one relation stores facts about more than one kind of entity, so that data is repeated. Consider EMP_DEPT (ENO, ENAME, DNO, DNAME, DMGRNO) with the key ENO:\n\n| ENO | ENAME | DNO | DNAME | DMGRNO |\n|---|---|---|---|---|\n| E1 | Asha | D1 | Research | E7 |\n| E2 | Bikram | D1 | Research | E7 |\n| E3 | Chitra | D2 | Sales | E9 |\n\nThe department details depend on DNO and not on the key ENO, so they are repeated for every employee of the department.\n\n- **Insertion anomaly:** a new department D3 that has no employees yet cannot be inserted, because the key ENO cannot be null. Also, every new employee of D1 must be given exactly the same DNAME and DMGRNO again.\n- **Deletion anomaly:** if E3, the only employee of D2, is deleted, the information that D2 is the Sales department managed by E9 is lost as well.\n- **Update (modification) anomaly:** if the manager of D1 changes, every row of D1 must be updated. If one row is missed, the relation shows two different managers for the same department.\n\n**Removal:** decompose the relation so that each relation describes one kind of entity:\n\n- EMP (ENO, ENAME, DNO)\n- DEPT (DNO, DNAME, DMGRNO)\n\nEach department is now stored exactly once, and all three anomalies disappear.\n\n**Result: the anomalies are caused by redundancy and are removed by decomposing the relation into normalised relations.**",
+      "key_points": [
+        "$A^{+}$, $E^{+}$, $(BC)^{+}$ and $(CD)^{+}$ all equal $R$, so the candidate keys are $A$, $E$, $BC$ and $CD$",
+        "All the attributes are prime, so $R$ is in 3NF; $B \\to D$ has a left side that is not a super key, so $R$ is not in BCNF",
+        "4NF: for every non-trivial MVD $\\alpha \\twoheadrightarrow \\beta$, $\\alpha$ must be a super key",
+        "5NF (PJNF): every non-trivial join dependency must be implied by the candidate keys",
+        "Insertion, deletion and update anomalies come from redundancy and are removed by decomposition"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) Precedence graph of $S$\n\nTwo operations **conflict** if they belong to different transactions, work on the same data item, and at least one of them is a write. For every conflicting pair, an edge is drawn from the transaction of the earlier operation to the transaction of the later one.\n\n| Step | $T_1$ | $T_2$ | $T_3$ |\n|---|---|---|---|\n| 1 | $R_1(X)$ | | |\n| 2 | | $R_2(Y)$ | |\n| 3 | $W_1(X)$ | | |\n| 4 | | | $R_3(Z)$ |\n| 5 | | $W_2(Y)$ | |\n| 6 | $R_1(Y)$ | | |\n| 7 | | | $W_3(Z)$ |\n| 8 | | $R_2(Z)$ | |\n| 9 | $W_1(Y)$ | | |\n| 10 | | | $R_3(X)$ |\n| 11 | | | $W_3(X)$ |\n\n**Conflicting pairs:**\n\n| Data item | Earlier operation | Later operation | Edge |\n|---|---|---|---|\n| $X$ | $R_1(X)$ | $W_3(X)$ | $T_1 \\to T_3$ |\n| $X$ | $W_1(X)$ | $R_3(X)$ | $T_1 \\to T_3$ |\n| $X$ | $W_1(X)$ | $W_3(X)$ | $T_1 \\to T_3$ |\n| $Y$ | $R_2(Y)$ | $W_1(Y)$ | $T_2 \\to T_1$ |\n| $Y$ | $W_2(Y)$ | $R_1(Y)$ | $T_2 \\to T_1$ |\n| $Y$ | $W_2(Y)$ | $W_1(Y)$ | $T_2 \\to T_1$ |\n| $Z$ | $W_3(Z)$ | $R_2(Z)$ | $T_3 \\to T_2$ |\n\n$R_3(Z)$ and $R_2(Z)$ are both reads, so they do not conflict.\n\n**Precedence graph:**\n\n```text\n      T1 ----------> T3\n       ^              |\n       |              |\n       +----- T2 <----+\n```\n\nThe graph has the three edges $T_1 \\to T_3$, $T_3 \\to T_2$ and $T_2 \\to T_1$, which form the **cycle** $T_1 \\to T_3 \\to T_2 \\to T_1$.\n\nA serial order would have to place $T_1$ before $T_3$ (because of $X$), $T_3$ before $T_2$ (because of $Z$) and $T_2$ before $T_1$ (because of $Y$). No such order exists.\n\n**Result: the precedence graph is cyclic, so $S$ is not conflict serializable.**\n\n*Remark:* every write in $S$ is preceded by a read of the same item by the same transaction, so $S$ has no blind writes. Without blind writes a schedule is view serializable only if it is conflict serializable, so $S$ is not view serializable either.\n\n#### (b) Conflict serializability and view serializability\n\nTwo schedules $S$ and $S'$ of the same transactions are **view equivalent** if, for every data item $Q$:\n\n1. **Initial read:** the transaction that reads the initial value of $Q$ in $S$ also reads the initial value of $Q$ in $S'$.\n2. **Updated read:** if $T_i$ reads a value of $Q$ written by $T_j$ in $S$, it reads the value written by the same $T_j$ in $S'$.\n3. **Final write:** the transaction that performs the final write of $Q$ in $S$ also performs the final write of $Q$ in $S'$.\n\nA schedule is **view serializable** if it is view equivalent to some serial schedule.\n\n**Every conflict-serializable schedule is view-serializable.** A conflict-serializable schedule is turned into a serial schedule by swapping adjacent *non-conflicting* operations only. Such swaps never change the relative order of a read and a write, or of two writes, on the same item. Therefore every read still sees the value written by the same transaction as before, and the last write on every item is still made by the same transaction. All three conditions continue to hold, so the schedule is view equivalent to that serial schedule.\n\n**The converse is false.** Consider:\n\n$$S_1:\\ R_1(Q)\\ W_2(Q)\\ W_1(Q)\\ W_3(Q)$$\n\n| $T_1$ | $T_2$ | $T_3$ |\n|---|---|---|\n| $R_1(Q)$ | | |\n| | $W_2(Q)$ | |\n| $W_1(Q)$ | | |\n| | | $W_3(Q)$ |\n\n- *Not conflict serializable:* $R_1(Q)$ before $W_2(Q)$ gives the edge $T_1 \\to T_2$, and $W_2(Q)$ before $W_1(Q)$ gives the edge $T_2 \\to T_1$. The precedence graph has a cycle.\n- *View serializable:* compare $S_1$ with the serial schedule $T_1, T_2, T_3$. In both, $T_1$ reads the initial value of $Q$, no transaction reads a value written by another transaction, and $T_3$ performs the final write. So $S_1$ is view equivalent to this serial schedule.\n\n$T_2$ and $T_3$ write $Q$ without reading it first. Such writes are called **blind writes**, and every view-serializable schedule that is not conflict-serializable contains them.\n\n**Result: conflict serializability implies view serializability, but $S_1$ shows that the converse does not hold.**\n\n#### (c) Log-based recovery\n\nThe **log** is a sequence of records kept on stable storage that describes every update made by the transactions. After a failure, the recovery manager reads the log to bring the database back to a consistent state.\n\n*Example used:* initially A = 1000, B = 2000 and C = 700. $T_0$ transfers 50 from A to B, and then $T_1$ withdraws 100 from C.\n\n**(i) Deferred update.** All the writes of a transaction are only recorded in the log; the database itself is changed **after the transaction commits**. A log record therefore needs only the **new value**.\n\n```text\n<T0 start>\n<T0, A, 950>\n<T0, B, 2050>\n<T0 commit>\n<T1 start>\n<T1, C, 600>\n<T1 commit>\n```\n\nRecovery: **redo** every transaction that has both a start record and a commit record in the log. A transaction with no commit record is simply ignored, because it never touched the database. Nothing ever has to be undone, so the scheme is called **NO-UNDO / REDO**.\n\n| The system crashes just after | Recovery action | Values after recovery |\n|---|---|---|\n| `<T0, B, 2050>` | None. $T_0$ has not committed and is ignored | A = 1000, B = 2000, C = 700 |\n| `<T1, C, 600>` | redo($T_0$); $T_1$ is ignored | A = 950, B = 2050, C = 700 |\n| `<T1 commit>` | redo($T_0$) and redo($T_1$) | A = 950, B = 2050, C = 600 |\n\n**(ii) Immediate update.** The database may be changed **while the transaction is still active**. Each log record holds both the **old value and the new value**, and it must be written to stable storage *before* the database item is changed (write-ahead logging).\n\n```text\n<T0 start>\n<T0, A, 1000, 950>\n<T0, B, 2000, 2050>\n<T0 commit>\n<T1 start>\n<T1, C, 700, 600>\n<T1 commit>\n```\n\nRecovery uses two operations:\n\n- **undo($T_i$)** restores the **old values**, scanning the log backwards. It is applied to every transaction that has a start record but no commit record.\n- **redo($T_i$)** sets the **new values**, scanning the log forwards. It is applied to every transaction that has both a start record and a commit record.\n\n| The system crashes just after | Recovery action | Values after recovery |\n|---|---|---|\n| `<T0, B, 2000, 2050>` | undo($T_0$): B is restored to 2000 and A to 1000 | A = 1000, B = 2000, C = 700 |\n| `<T1, C, 700, 600>` | undo($T_1$): C is restored to 700; then redo($T_0$) | A = 950, B = 2050, C = 700 |\n| `<T1 commit>` | redo($T_0$) and redo($T_1$) | A = 950, B = 2050, C = 600 |\n\nBoth undo and redo are **idempotent**: applying them several times has the same effect as applying them once, so a crash during recovery does no harm.\n\n| Point | Deferred update | Immediate update |\n|---|---|---|\n| **When the database is changed** | Only after the transaction commits | At any time while the transaction is active |\n| **Log record** | New value only | Old value and new value |\n| **Recovery operations** | Redo only (NO-UNDO / REDO) | Undo and redo (UNDO / REDO) |\n| **Uncommitted transaction at a crash** | Ignored | Undone |\n\n**Result: with deferred update a failure is handled by redoing the committed transactions; with immediate update the uncommitted transactions are undone as well.**",
+      "key_points": [
+        "The edges $T_1 \\to T_3$ (on $X$), $T_3 \\to T_2$ (on $Z$) and $T_2 \\to T_1$ (on $Y$) form a cycle, so $S$ is not conflict serializable",
+        "Swapping non-conflicting operations preserves every read-from relation and every final write, so conflict serializable implies view serializable",
+        "A schedule that is view serializable but not conflict serializable always contains blind writes",
+        "Deferred update: the log holds new values only and recovery only redoes the committed transactions",
+        "Immediate update: the log holds old and new values, uncommitted transactions are undone and committed ones are redone"
+      ]
+    }
+  }
+}

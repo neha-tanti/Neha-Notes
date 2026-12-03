@@ -1,0 +1,505 @@
+{
+  "subject_code": "IT501",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2026-27",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "The capacity to change the internal (physical) schema of a database without having to change the conceptual schema is called:",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "Logical data independence" },
+        { "key": "b", "text": "Physical data independence" },
+        { "key": "c", "text": "Data abstraction" },
+        { "key": "d", "text": "Data integrity" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "Joy and Raja both have accounts in the same bank and access the same bank database with their own passwords, yet each of them sees only his own account details. Which level of the three-schema architecture makes this possible?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Internal level" },
+        { "key": "b", "text": "Conceptual level" },
+        { "key": "c", "text": "External (view) level" },
+        { "key": "d", "text": "Physical level" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Which of the following is **not** a fundamental (basic) operation of relational algebra?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Selection ($\\sigma$)" },
+        { "key": "b", "text": "Set difference ($-$)" },
+        { "key": "c", "text": "Natural join ($\\bowtie$)" },
+        { "key": "d", "text": "Cartesian product ($\\times$)" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "A relation $R(A, B, C, D)$ has $A$ as its only candidate key. How many super keys does $R$ have?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "1" },
+        { "key": "b", "text": "4" },
+        { "key": "c", "text": "8" },
+        { "key": "d", "text": "16" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "A table `EMP` has 6 rows. The column `commission` is NULL in 2 of these rows. What does the following query return?\n\n```sql\nSELECT COUNT(*), COUNT(commission) FROM EMP;\n```",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "6 and 6" },
+        { "key": "b", "text": "6 and 4" },
+        { "key": "c", "text": "4 and 4" },
+        { "key": "d", "text": "4 and 6" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "`GRANT` and `REVOKE` are commands of:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Data Definition Language (DDL)" },
+        { "key": "b", "text": "Data Manipulation Language (DML)" },
+        { "key": "c", "text": "Data Control Language (DCL)" },
+        { "key": "d", "text": "Transaction Control Language (TCL)" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "For the relation $R(A, B, C, D, E)$ with the functional dependencies $F = \\{A \\to B,\\ B \\to C,\\ CD \\to E\\}$, the closure $(AD)^{+}$ is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "$\\{A, D\\}$" },
+        { "key": "b", "text": "$\\{A, B, C, D\\}$" },
+        { "key": "c", "text": "$\\{A, B, C, D, E\\}$" },
+        { "key": "d", "text": "$\\{A, B, D, E\\}$" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "A relation schema that has exactly two attributes is always in:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "1NF, but not necessarily 2NF" },
+        { "key": "b", "text": "2NF, but not necessarily 3NF" },
+        { "key": "c", "text": "3NF, but not necessarily BCNF" },
+        { "key": "d", "text": "BCNF" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Transaction $T_2$ reads a data item that has been updated by $T_1$ before $T_1$ commits, and $T_1$ later fails and is rolled back. This problem is called:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "Lost update problem" },
+        { "key": "b", "text": "Dirty read (temporary update) problem" },
+        { "key": "c", "text": "Phantom read problem" },
+        { "key": "d", "text": "Incorrect summary problem" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "In the **strict** two-phase locking protocol, a transaction:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "releases every lock immediately after its last read or write of that item" },
+        { "key": "b", "text": "holds all its exclusive locks until it commits or aborts" },
+        { "key": "c", "text": "is never allowed to acquire shared locks" },
+        { "key": "d", "text": "may acquire new locks after it has released some locks" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "A file has fixed-length records of 60 bytes stored in an unspanned organisation in blocks of 512 bytes. The blocking factor of the file is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "7" },
+        { "key": "b", "text": "8" },
+        { "key": "c", "text": "9" },
+        { "key": "d", "text": "10" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which of the following statements about a **primary index** is correct?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "It is a dense index with one entry for every record of the data file" },
+        { "key": "b", "text": "It is a sparse index with one entry for every block of the data file" },
+        { "key": "c", "text": "It is built on a non-ordering field of the data file" },
+        { "key": "d", "text": "A data file can have several primary indexes" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "With a neat diagram, explain the three-schema architecture of a DBMS. Also explain logical and physical data independence.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Consider the relational database given below:\n\n- `Student (id, name)`\n- `Enrolledin (id, subject_code)`\n- `Subjects (subject_code, lecturer)`\n\nWrite relational algebra expressions for the following queries:\n\n(i) Who teaches C100 or C200?\n\n(ii) Who teaches at least two different subjects?\n\n(iii) What are the names of the students taking a subject taught by Raja?",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Consider the relation schema $R(A, B, C)$ and the set of functional dependencies $F = \\{A \\to BC,\\ B \\to C,\\ A \\to B,\\ AB \\to C\\}$. Define canonical cover and compute the canonical cover $F_c$ of $F$. Also find the candidate key of $R$.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "What do you mean by serializability? Consider two transactions $T_1$ and $T_2$ such that\n\n- $T_1$: $R_1(A)\\ W_1(A)\\ R_1(B)\\ W_1(B)$\n- $T_2$: $R_2(A)\\ W_2(A)\\ R_2(C)\\ W_2(C)$\n\nLet the schedule $S$ be:\n\n$$S:\\ R_1(A)\\ W_1(A)\\ R_2(A)\\ W_2(A)\\ R_1(B)\\ W_1(B)\\ R_2(C)\\ W_2(C)$$\n\nFind out whether the schedule $S$ is conflict serializable or not.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Suppose we have an ordered file with 30,000 records stored on a disk with block size 1024 bytes. File records are of fixed size and are unspanned, with a record length of 100 bytes. The ordering key field of the file is 9 bytes long and a block pointer is 6 bytes long.\n\nCalculate:\n\n(i) the blocking factor of the file,\n\n(ii) the number of block accesses needed to search for a record without using any index, and\n\n(iii) the number of block accesses needed to search for a record using a primary index.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) UPS prides itself on having up-to-date information on the processing and current location of each shipped item. Shipped items are the heart of the UPS product tracking information system. A shipped item is characterised by item number (unique), weight, dimensions, insurance amount, destination and final delivery date. Shipped items are received into the UPS system at a single retail center. Retail centers are characterised by their type, unique ID and address. Shipped items make their way to their destination via one or more standard UPS transportation events (i.e., flights, truck deliveries). These transportation events are characterised by a unique schedule number, a type (e.g., flight, truck) and a delivery route. Design an Entity-Relationship diagram that captures this information about the UPS system. Be certain to indicate identifiers and cardinality constraints. [8]\n\n(b) Convert your E-R diagram into a relational database schema. Indicate the primary keys and the referential integrity constraints. [4]\n\n(c) Differentiate between a strong entity set and a weak entity set with an example. [3]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L6",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Consider the relational database given below:\n\n- `employees (person_name, street, city)`\n- `works (person_name, company_name, salary)`\n- `company (company_name, city)`\n- `manager (person_name, manager_name)`\n\nWrite expressions in relational algebra for the following: [10]\n\n(i) Find the names of all employees who live in the same city and on the same street as do their managers.\n\n(ii) Find the names of all employees in this database who do not work for First Bank Corporation (FBC).\n\n(iii) Find the names of all employees who earn more than every employee of Small Bank Corporation (SBC).\n\n(iv) Modify the database so that Jones now lives in Newtown.\n\n(v) Give all managers in this database a 10% salary raise.\n\n(b) Differentiate between primary, clustering and secondary indexes. Also distinguish between dense and sparse indexes. [5]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Consider the following relations and write the queries in SQL: [8]\n\n- `flights (flno, from, to, distance, departs, arrives, price)`\n- `aircraft (aid, aname, cruising_range)`\n- `certified (eid, aid)`\n- `employees (eid, ename, salary)`\n\nThe `employees` relation describes pilots and other kinds of employees as well. Every pilot is certified for some aircraft, and only pilots are certified to fly.\n\n(i) Identify the flights that can be piloted by every pilot whose salary is more than Rs. 1,00,000.\n\n(ii) Find the eids of employees who make the second highest salary.\n\n(iii) Print the names and salary of every non-pilot whose salary is more than the average salary for pilots.\n\n(iv) For all aircraft with cruising range over 1000 miles, find the name of the aircraft and the average salary of all pilots certified for this aircraft.\n\n(b) What is a trigger? Instead of allowing negative account balances, a bank deals with an overdraft by setting the account balance to zero and creating a loan in the amount of the overdraft. The bank gives this loan a loan number identical to the account number of the overdrawn account. Write a trigger for this scenario. [5]\n\n(c) Define a view. Write an SQL statement to create a view. [2]",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L3"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Consider the relation $R = \\{A, B, C, D, E, F, G, H, I, J\\}$ and the set of functional dependencies\n\n$$F = \\{\\ \\{A, B\\} \\to \\{C\\},\\ \\ \\{A\\} \\to \\{D, E\\},\\ \\ \\{B\\} \\to \\{F\\},\\ \\ \\{F\\} \\to \\{G, H\\},\\ \\ \\{D\\} \\to \\{I, J\\}\\ \\}$$\n\nWhat is the key for $R$? Decompose $R$ into 3NF. [7]\n\n(b) Given $R(A, B, C, D)$ with the functional dependencies $F = \\{A \\to B,\\ A \\to C,\\ C \\to D\\}$. Consider the decomposition of $R$ into $R_1(A, B, C)$ with $F_1 = \\{A \\to B,\\ A \\to C\\}$ and $R_2(C, D)$ with $F_2 = \\{C \\to D\\}$. Is this decomposition lossless and dependency preserving? Explain. [4]\n\n(c) \"Every relation which is in BCNF must be in 3NF, but if a relation is in 3NF it may not be in BCNF.\" Justify. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L5"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Briefly discuss the ACID properties of a transaction with a suitable example. [5]\n\n(b) State the two-phase locking protocol. How does it ensure serializability? Write the disadvantages of the two-phase locking protocol. [5]\n\n(c) The following requests for **exclusive** locks arrive in the order shown, and no lock is released in between:\n\n| Time | Request |\n|---|---|\n| 1 | $T_1$ requests a lock on $A$ |\n| 2 | $T_2$ requests a lock on $B$ |\n| 3 | $T_3$ requests a lock on $C$ |\n| 4 | $T_1$ requests a lock on $B$ |\n| 5 | $T_2$ requests a lock on $C$ |\n| 6 | $T_3$ requests a lock on $A$ |\n\nConstruct the wait-for graph and check for deadlock. Assuming that $T_1$ is the oldest transaction and $T_3$ the youngest, explain how the wait-die and wound-wait schemes would handle these requests. [5]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "**Physical data independence** is the capacity to change the **internal schema** — for example adding an index, reorganising a file or moving the data to a different storage device — without changing the conceptual schema. Only the **conceptual/internal mapping** has to be updated, so the external schemas and the application programs are untouched.\n\nWhy the others are wrong:\n\n- **(a) Logical data independence** works one level higher: it is the capacity to change the *conceptual* schema (add an attribute, add a table) without changing the external schemas or application programs.\n- **(c) Data abstraction** is the general idea of hiding storage details from users. The three levels provide it, but it is not the name of this capacity.\n- **(d) Data integrity** is about the correctness of the stored data, enforced through constraints. It has nothing to do with schema changes.",
+      "key_points": [
+        "Physical data independence: the internal schema changes, the conceptual schema does not",
+        "Logical data independence: the conceptual schema changes, the external schemas do not",
+        "Only the mapping between the two levels is rewritten",
+        "Physical data independence is easier to achieve than logical data independence"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "The **external level** (view level) holds many **external schemas**, also called user views. Each view describes only the part of the database that one user or user group is allowed to see and hides the rest.\n\nJoy's view exposes only the tuples of Joy's account and Raja's view exposes only Raja's. Both views are defined over the **same conceptual schema** and the **same stored data**, which is why two users of one database see different things.\n\nWhy the others are wrong:\n\n- **(b) Conceptual level** is the single community view of the *whole* database: all accounts, all customers, all constraints. There is only one conceptual schema, so it cannot differ between users.\n- **(a) Internal level** and **(d) Physical level** are the same level. It describes how the data is physically stored (record formats, indexes, access paths) and is hidden from end users altogether.",
+      "key_points": [
+        "External level: many user views defined over one conceptual schema",
+        "A view shows only the relevant part of the database and hides the rest, which also gives security",
+        "There is exactly one conceptual schema and one internal schema per database"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "c",
+      "solution": "Relational algebra has **six fundamental operations**: select ($\\sigma$), project ($\\pi$), union ($\\cup$), set difference ($-$), Cartesian product ($\\times$) and rename ($\\rho$). Every other operation can be written using only these six.\n\n**Natural join** is an **additional (derived) operation**. It adds no expressive power; it is only a convenient shorthand. For $R(A, B)$ and $S(B, C)$:\n\n$$R \\bowtie S = \\pi_{A,\\ R.B,\\ C}\\big(\\sigma_{R.B = S.B}(R \\times S)\\big)$$\n\nSo selection **(a)**, set difference **(b)** and Cartesian product **(d)** are fundamental, while natural join **(c)** is not.\n\nThe other additional operations are intersection, $R \\cap S = R - (R - S)$, division and assignment.",
+      "key_points": [
+        "Fundamental operations: $\\sigma$, $\\pi$, $\\cup$, $-$, $\\times$, $\\rho$",
+        "Natural join = Cartesian product, then selection on the common attributes, then projection",
+        "Intersection, division and assignment are additional operations as well",
+        "Additional operations simplify queries but add no expressive power"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "c",
+      "solution": "A **super key** is any set of attributes that contains a candidate key. Here every super key must contain $A$, and each of the remaining three attributes $B$, $C$, $D$ may be either included or left out:\n\n$$\\text{Number of super keys} = 2^{3} = 8$$\n\nThey are $A$, $AB$, $AC$, $AD$, $ABC$, $ABD$, $ACD$ and $ABCD$.\n\nWhy the others are wrong:\n\n- **(a) 1** counts only the candidate key itself.\n- **(b) 4** counts the attributes, not the attribute sets.\n- **(d) 16** is $2^{4}$, the number of *all* subsets of $R$. Half of them (for example $BCD$) do not contain $A$ and so are not super keys.",
+      "key_points": [
+        "Super key = any superset of a candidate key",
+        "With one candidate key of $k$ attributes in a relation of $n$ attributes there are $2^{n-k}$ super keys",
+        "Here $n = 4$ and $k = 1$, so $2^{3} = 8$"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "b",
+      "solution": "- `COUNT(*)` counts **rows**, whether or not they contain NULLs, so it returns **6**.\n- `COUNT(commission)` counts only the rows in which `commission` **is not NULL**, so it returns $6 - 2 = 4$.\n\n**Result: 6 and 4.**\n\nAll aggregate functions except `COUNT(*)` ignore NULL values. For the same reason `AVG(commission)` would divide by 4, not by 6.\n\nOptions **(a)** and **(c)** treat the two counts as equal, which is true only when the column has no NULLs. Option **(d)** swaps them.",
+      "key_points": [
+        "`COUNT(*)` counts every row",
+        "`COUNT(column)` skips rows where that column is NULL",
+        "SUM, AVG, MIN and MAX ignore NULLs too"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "`GRANT` gives a user privileges on database objects and `REVOKE` takes them back. Commands that control **access rights** form the **Data Control Language (DCL)**.\n\n| Language | Purpose | Commands |\n|---|---|---|\n| DDL | Defines and changes the structure (schema) | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` |\n| DML | Retrieves and changes the data | `SELECT`, `INSERT`, `UPDATE`, `DELETE` |\n| **DCL** | **Controls access and privileges** | **`GRANT`, `REVOKE`** |\n| TCL | Controls transactions | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |",
+      "key_points": [
+        "DCL = `GRANT` and `REVOKE`, used to control privileges",
+        "DDL defines structure, DML works on data, TCL controls transactions",
+        "DCL is the language behind database security and authorisation"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "c",
+      "solution": "Apply the attribute closure algorithm, starting from $\\{A, D\\}$:\n\n| Step | FD used | Closure so far |\n|---|---|---|\n| Start | — | $\\{A, D\\}$ |\n| 1 | $A \\to B$ | $\\{A, B, D\\}$ |\n| 2 | $B \\to C$ | $\\{A, B, C, D\\}$ |\n| 3 | $CD \\to E$ (both $C$ and $D$ are present) | $\\{A, B, C, D, E\\}$ |\n\n**Result: $(AD)^{+} = \\{A, B, C, D, E\\}$**, which is all of $R$, so $AD$ is a super key.\n\nIt is also a candidate key, because neither part works alone: $A^{+} = \\{A, B, C\\}$ and $D^{+} = \\{D\\}$.\n\nOption **(a)** applies no FD, **(b)** stops before using $CD \\to E$, and **(d)** misses $C$, without which $E$ could not have been derived.",
+      "key_points": [
+        "Keep adding the right side of every FD whose left side is already inside the closure",
+        "$(AD)^{+} = \\{A, B, C, D, E\\}$, so $AD$ is a super key",
+        "$A^{+}$ and $D^{+}$ are not all of $R$, so $AD$ is a candidate key"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "d",
+      "solution": "Take $R(A, B)$. The only possible non-trivial functional dependencies are $A \\to B$ and $B \\to A$.\n\n- If $A \\to B$ holds, then $A \\to AB$, so $A$ is a key. The left side of the FD is a super key.\n- If $B \\to A$ holds, then by the same argument $B$ is a key.\n- If neither holds, the key is $AB$ and there is no non-trivial FD at all.\n\nIn every case each non-trivial FD has a **super key on its left side**, which is exactly the definition of **BCNF**. A relation in BCNF is automatically in 3NF, 2NF and 1NF, so options **(a)**, **(b)** and **(c)** understate the result.\n\nThis fact is useful during decomposition: any binary relation produced is already in BCNF.",
+      "key_points": [
+        "BCNF: for every non-trivial FD $X \\to Y$, $X$ is a super key",
+        "In a two-attribute relation any non-trivial FD has a key on its left side",
+        "Every binary relation is in BCNF, and therefore in 3NF, 2NF and 1NF"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "b",
+      "solution": "$T_2$ has read a value written by an **uncommitted** transaction. When $T_1$ rolls back, that value never officially existed, yet $T_2$ has already used it. This is the **dirty read** problem, also called the **temporary update** problem.\n\nWhy the others are wrong:\n\n- **(a) Lost update** — two transactions read the same item and both write it, so one update overwrites the other.\n- **(c) Phantom read** — a transaction runs the same query twice and the second run returns extra rows inserted by another transaction in between.\n- **(d) Incorrect summary** — an aggregate such as a sum is computed while another transaction is updating the values, so some values are read before the update and some after.",
+      "key_points": [
+        "Dirty read = reading data written by a transaction that has not committed",
+        "It becomes a real error when the writing transaction rolls back",
+        "Strict two-phase locking prevents it by holding write locks until commit"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "Strict 2PL is basic two-phase locking with one extra rule: **exclusive (write) locks are released only after the transaction commits or aborts**.\n\nBecause no other transaction can read or overwrite an item written by an uncommitted transaction, strict 2PL produces **strict schedules**. These are recoverable and free of **cascading rollbacks**.\n\nWhy the others are wrong:\n\n- **(a)** Releasing a write lock early is what lets other transactions see uncommitted data. Strict 2PL forbids it.\n- **(c)** Shared locks are used normally and may be released in the shrinking phase.\n- **(d)** Acquiring a lock after releasing one breaks the two-phase rule itself, so it is not allowed in any form of 2PL.\n\n*Rigorous* 2PL goes one step further and holds **all** locks, shared ones included, until commit.",
+      "key_points": [
+        "Strict 2PL = 2PL + exclusive locks held until commit or abort",
+        "It guarantees strict schedules, so there are no cascading rollbacks",
+        "Rigorous 2PL holds shared locks until commit as well",
+        "Deadlock is still possible under strict 2PL"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "The blocking factor is the number of records that fit in one block. With block size $B$ and record size $R$ in an **unspanned** organisation:\n\n$$bfr = \\left\\lfloor \\frac{B}{R} \\right\\rfloor = \\left\\lfloor \\frac{512}{60} \\right\\rfloor = \\lfloor 8.53 \\rfloor = 8$$\n\n**Result: 8 records per block.**\n\nUnspanned means a record may not cross a block boundary, so we take the floor. The unused space in each block is $512 - 8 \\times 60 = 32$ bytes.\n\nOption **(c) 9** rounds up, but 9 records need 540 bytes, which is more than one block. Options **(a)** and **(d)** do not follow from the formula.",
+      "key_points": [
+        "Blocking factor $bfr = \\lfloor B / R \\rfloor$ for unspanned fixed-length records",
+        "$\\lfloor 512 / 60 \\rfloor = 8$ records per block",
+        "Unused space per block $= B - bfr \\times R = 32$ bytes"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "A **primary index** is defined on the **ordering key field** of an ordered data file. It has one entry per data block, of the form (key of the first record in the block, pointer to the block). The first record of a block is called its **anchor record**.\n\nThe number of index entries equals the number of data **blocks**, not the number of records, so the index is **sparse** (non-dense).\n\nWhy the others are wrong:\n\n- **(a)** One entry per record describes a dense index, for example a secondary index on a key field.\n- **(c)** An index on a non-ordering field is a **secondary** index.\n- **(d)** A file can be physically ordered on only one field, so it can have at most **one** primary index (or one clustering index, but not both).",
+      "key_points": [
+        "Primary index: built on the ordering key field of an ordered file",
+        "One entry per data block, pointing to the block's anchor record",
+        "It is sparse, so it is much smaller than the data file",
+        "A file can have at most one primary index"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "The **three-schema architecture** (ANSI/SPARC architecture) separates the user applications from the physical database by describing the same database at three levels.\n\n```text\n              User 1        User 2     ...     User n\n                 |             |                 |\n           +-----------+ +-----------+     +-----------+\nEXTERNAL   | External  | | External  | ... | External  |\nLEVEL      |  view 1   | |  view 2   |     |  view n   |\n           +-----------+ +-----------+     +-----------+\n                  \\            |               /\n                   external / conceptual mapping\n                               |\n                    +---------------------+\nCONCEPTUAL          |  Conceptual schema  |\nLEVEL               +---------------------+\n                               |\n                   conceptual / internal mapping\n                               |\n                    +---------------------+\nINTERNAL            |   Internal schema   |\nLEVEL               +---------------------+\n                               |\n                        Stored database\n```\n\n#### The three levels\n\n1. **Internal level (physical level)** — has one **internal schema**. It describes *how* the data is physically stored: record formats, file organisation, indexes and access paths.\n2. **Conceptual level (logical level)** — has one **conceptual schema**. It describes *what* data is stored for the whole community of users: entities, data types, relationships and constraints. It hides all physical storage details.\n3. **External level (view level)** — has many **external schemas** or user views. Each view describes only the part of the database that one user group needs and hides the rest, which also provides security.\n\nThe three schemas are only *descriptions*; the actual data exists at the physical level only. The DBMS converts a request on an external schema into a request on the conceptual schema and then on the internal schema. These conversions are called **mappings**.\n\n#### Data independence\n\nData independence is the capacity to change the schema at one level without having to change the schema at the next higher level.\n\n| | Logical data independence | Physical data independence |\n|---|---|---|\n| **Meaning** | Change the conceptual schema without changing external schemas or application programs | Change the internal schema without changing the conceptual schema |\n| **Typical change** | Adding a new attribute or table, changing a constraint | Creating an index, reorganising a file, changing the storage device |\n| **Mapping that absorbs the change** | External / conceptual mapping | Conceptual / internal mapping |\n| **Difficulty** | Harder to achieve, because programs depend on the logical structure | Easier to achieve |\n\n**Result: three levels (external, conceptual, internal) connected by two mappings give two kinds of data independence.**",
+      "key_points": [
+        "Three levels: external (many user views), conceptual (one logical schema), internal (one physical schema)",
+        "Two mappings connect them: external/conceptual and conceptual/internal",
+        "Logical data independence: the conceptual schema changes, the views and programs do not",
+        "Physical data independence: the internal schema changes, the conceptual schema does not",
+        "Physical data independence is easier to achieve than logical data independence"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "`Student` and `Enrolledin` share the attribute `id`, while `Enrolledin` and `Subjects` share `subject_code`, so natural joins connect the three relations.\n\n#### (i) Who teaches C100 or C200?\n\nSelect the two subjects from `Subjects` and project the lecturer:\n\n$$\\pi_{\\text{lecturer}}\\big(\\sigma_{\\text{subject\\_code} = \\text{'C100'}\\ \\lor\\ \\text{subject\\_code} = \\text{'C200'}}(\\text{Subjects})\\big)$$\n\n#### (ii) Who teaches at least two different subjects?\n\nPair every tuple of `Subjects` with every other tuple by taking the Cartesian product of two renamed copies, $S_1$ and $S_2$. A lecturer teaches at least two subjects when some pair has the **same lecturer** but **different subject codes**:\n\n$$\\pi_{S_1.\\text{lecturer}}\\big(\\sigma_{S_1.\\text{lecturer} = S_2.\\text{lecturer}\\ \\land\\ S_1.\\text{subject\\_code} \\neq S_2.\\text{subject\\_code}}(\\rho_{S_1}(\\text{Subjects}) \\times \\rho_{S_2}(\\text{Subjects}))\\big)$$\n\nThe rename operator $\\rho$ is necessary because a relation cannot be combined with itself unless its two copies have different names.\n\nThe same query using the aggregate operator $\\mathcal{G}$ of extended relational algebra:\n\n$$\\pi_{\\text{lecturer}}\\big(\\sigma_{\\text{cnt} \\geq 2}({}_{\\text{lecturer}}\\mathcal{G}_{\\text{count-distinct}(\\text{subject\\_code})\\ \\text{as cnt}}(\\text{Subjects}))\\big)$$\n\n#### (iii) Names of the students taking a subject taught by Raja\n\nFirst pick Raja's subjects, then join through `Enrolledin` to reach `Student`:\n\n$$\\pi_{\\text{name}}\\big(\\text{Student} \\bowtie \\text{Enrolledin} \\bowtie \\sigma_{\\text{lecturer} = \\text{'Raja'}}(\\text{Subjects})\\big)$$\n\nDoing the selection before the joins keeps the intermediate result small.\n\n**Result: (i) needs only $\\sigma$ and $\\pi$, (ii) needs a self-join using $\\rho$, and (iii) needs two natural joins.**",
+      "key_points": [
+        "A condition on a single relation needs only selection and projection",
+        "\"At least two\" is expressed by a self-join of two renamed copies with a $\\neq$ condition",
+        "Natural join links `Student`, `Enrolledin` and `Subjects` through `id` and `subject_code`",
+        "Apply the selection before the join to keep intermediate results small"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Definition\n\nA **canonical cover** $F_c$ of $F$ is a set of functional dependencies such that:\n\n1. $F$ logically implies every dependency in $F_c$, and $F_c$ logically implies every dependency in $F$ (the two sets are equivalent).\n2. No functional dependency in $F_c$ contains an **extraneous attribute**.\n3. Each left side in $F_c$ is **unique**.\n\nIt is the smallest set of FDs that still enforces everything $F$ enforces.\n\n#### Step 1: Combine FDs that have the same left side (union rule)\n\n$A \\to BC$ and $A \\to B$ combine into $A \\to BC$, so $A \\to B$ is dropped.\n\n$$F = \\{A \\to BC,\\ B \\to C,\\ AB \\to C\\}$$\n\n#### Step 2: Look for an extraneous attribute on a left side\n\nIn $AB \\to C$, test whether $A$ is extraneous by computing $B^{+}$ under $F$:\n\n$$B^{+} = \\{B, C\\}$$\n\n$B^{+}$ already contains $C$, so $B \\to C$ holds without $A$. Hence $A$ is **extraneous**, and $AB \\to C$ reduces to $B \\to C$, which is already present.\n\n$$F = \\{A \\to BC,\\ B \\to C\\}$$\n\n#### Step 3: Look for an extraneous attribute on a right side\n\nIn $A \\to BC$, test whether $C$ is extraneous. Remove it and compute $A^{+}$ under $F' = \\{A \\to B,\\ B \\to C\\}$:\n\n$$A^{+} = \\{A, B, C\\}$$\n\n$A^{+}$ still contains $C$, so $C$ is **extraneous** and $A \\to BC$ becomes $A \\to B$.\n\nNow test $B$ in the original $A \\to BC$. Under $\\{A \\to C,\\ B \\to C\\}$ we get $A^{+} = \\{A, C\\}$, which does not contain $B$, so $B$ is **not** extraneous.\n\n#### Step 4: Result\n\nNo left side is repeated and no attribute is extraneous any more.\n\n**Result: $F_c = \\{A \\to B,\\ B \\to C\\}$**\n\n*Check:* under $F_c$, $A^{+} = \\{A, B, C\\}$ and $B^{+} = \\{B, C\\}$, so $A \\to BC$, $A \\to B$, $B \\to C$ and $AB \\to C$ can all be derived. $F_c$ is equivalent to $F$.\n\n#### Candidate key\n\n$A^{+} = \\{A, B, C\\} = R$, while $B^{+} = \\{B, C\\}$ and $C^{+} = \\{C\\}$ do not give all of $R$.\n\n**Result: the only candidate key of $R$ is $A$.**",
+      "key_points": [
+        "Canonical cover: equivalent to $F$, no extraneous attributes, every left side unique",
+        "Union rule merges $A \\to BC$ and $A \\to B$",
+        "$A$ is extraneous in $AB \\to C$ because $B \\to C$ already holds",
+        "$C$ is extraneous in $A \\to BC$ because $A \\to B$ and $B \\to C$ give $A \\to C$",
+        "$F_c = \\{A \\to B,\\ B \\to C\\}$ and the candidate key is $A$"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### Serializability\n\nA **serial schedule** runs the transactions one after another with no interleaving, so it always leaves the database consistent. A concurrent schedule is **serializable** if its effect on the database is the same as that of *some* serial schedule of the same transactions. Serializability is the standard correctness criterion for concurrent execution.\n\nA schedule is **conflict serializable** if it can be turned into a serial schedule by swapping adjacent **non-conflicting** operations. Two operations **conflict** when all three of these hold:\n\n1. they belong to **different transactions**,\n2. they access the **same data item**, and\n3. **at least one** of them is a write.\n\n**Test:** build the **precedence graph**. Draw an edge $T_i \\to T_j$ whenever an operation of $T_i$ conflicts with a *later* operation of $T_j$. The schedule is conflict serializable **if and only if the graph has no cycle**.\n\n#### The schedule\n\n| Step | $T_1$ | $T_2$ |\n|---|---|---|\n| 1 | $R_1(A)$ | |\n| 2 | $W_1(A)$ | |\n| 3 | | $R_2(A)$ |\n| 4 | | $W_2(A)$ |\n| 5 | $R_1(B)$ | |\n| 6 | $W_1(B)$ | |\n| 7 | | $R_2(C)$ |\n| 8 | | $W_2(C)$ |\n\n#### Conflicting pairs\n\n| Data item | Earlier operation | Later operation | Edge |\n|---|---|---|---|\n| $A$ | $R_1(A)$ | $W_2(A)$ | $T_1 \\to T_2$ |\n| $A$ | $W_1(A)$ | $R_2(A)$ | $T_1 \\to T_2$ |\n| $A$ | $W_1(A)$ | $W_2(A)$ | $T_1 \\to T_2$ |\n| $B$ | used only by $T_1$ | — | no edge |\n| $C$ | used only by $T_2$ | — | no edge |\n\n#### Precedence graph\n\n```text\n   T1 ----------> T2\n```\n\nThere is only the edge $T_1 \\to T_2$ and no edge from $T_2$ back to $T_1$, so the graph is **acyclic**.\n\n#### Equivalent serial schedule\n\n$R_1(B)$ and $W_1(B)$ do not conflict with $R_2(A)$ or $W_2(A)$, because they work on different data items. Swapping them to the left gives:\n\n$$R_1(A)\\ W_1(A)\\ R_1(B)\\ W_1(B)\\ R_2(A)\\ W_2(A)\\ R_2(C)\\ W_2(C)$$\n\nThis is the serial schedule in which $T_1$ runs completely before $T_2$.\n\n**Result: $S$ is conflict serializable, and it is conflict equivalent to the serial schedule $T_1$ followed by $T_2$.**",
+      "key_points": [
+        "A schedule is serializable if it is equivalent to some serial schedule",
+        "Operations conflict when they are from different transactions, on the same item, and at least one is a write",
+        "Conflict serializable if and only if the precedence graph is acyclic",
+        "All conflicts in $S$ are on item $A$ and all give the edge $T_1 \\to T_2$",
+        "$S$ is conflict serializable and equivalent to $T_1$ followed by $T_2$"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "**Given:** $r = 30000$ records, block size $B = 1024$ bytes, record length $R = 100$ bytes, key length $V = 9$ bytes, block pointer $P = 6$ bytes.\n\n#### (i) Blocking factor\n\nThe records are unspanned, so a record cannot cross a block boundary:\n\n$$bfr = \\left\\lfloor \\frac{B}{R} \\right\\rfloor = \\left\\lfloor \\frac{1024}{100} \\right\\rfloor = 10 \\text{ records per block}$$\n\nNumber of blocks needed for the data file:\n\n$$b = \\left\\lceil \\frac{r}{bfr} \\right\\rceil = \\left\\lceil \\frac{30000}{10} \\right\\rceil = 3000 \\text{ blocks}$$\n\n#### (ii) Search without an index\n\nThe file is ordered on the key, so a **binary search** can be done directly on the data blocks:\n\n$$\\lceil \\log_2 b \\rceil = \\lceil \\log_2 3000 \\rceil = 12 \\text{ block accesses}$$\n\nsince $2^{11} = 2048 < 3000 \\leq 4096 = 2^{12}$.\n\n#### (iii) Search with a primary index\n\nA primary index has **one entry per data block**. Each entry holds a key value and a block pointer:\n\n$$R_i = V + P = 9 + 6 = 15 \\text{ bytes}$$\n\nBlocking factor of the index:\n\n$$bfr_i = \\left\\lfloor \\frac{1024}{15} \\right\\rfloor = 68 \\text{ entries per block}$$\n\nNumber of index entries $r_i$ = number of data blocks = 3000. Number of index blocks:\n\n$$b_i = \\left\\lceil \\frac{3000}{68} \\right\\rceil = 45 \\text{ blocks}$$\n\nBinary search on the index:\n\n$$\\lceil \\log_2 45 \\rceil = 6 \\text{ block accesses}$$\n\nsince $2^{5} = 32 < 45 \\leq 64 = 2^{6}$. One more access is needed to read the data block that the index entry points to:\n\n$$6 + 1 = 7 \\text{ block accesses}$$\n\n#### Summary\n\n| Quantity | Value |\n|---|---|\n| Blocking factor of the data file | 10 records per block |\n| Data blocks | 3000 |\n| Block accesses without an index (binary search) | 12 |\n| Index entry size | 15 bytes |\n| Index blocks | 45 |\n| Block accesses with the primary index | $6 + 1 = 7$ |\n\n**Result: blocking factor = 10; 12 block accesses without an index; 7 block accesses with the primary index.**",
+      "key_points": [
+        "Blocking factor $bfr = \\lfloor 1024 / 100 \\rfloor = 10$, giving 3000 data blocks",
+        "Without an index: binary search on the data file costs $\\lceil \\log_2 3000 \\rceil = 12$ block accesses",
+        "A primary index has one 15-byte entry per data block, so it needs only 45 blocks",
+        "With the index: $\\lceil \\log_2 45 \\rceil + 1 = 7$ block accesses",
+        "The index is far smaller than the data file, which is why searching it is cheaper"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) E-R diagram for the UPS tracking system\n\n**Step 1: Entity sets and attributes.** Each \"thing\" that is described by its own list of properties becomes an entity set. The attribute stated to be unique becomes the identifier (key).\n\n| Entity set | Identifier (key) | Other attributes |\n|---|---|---|\n| SHIPPED ITEM | **itemNumber** | weight, dimensions, insuranceAmt, destination, finalDeliveryDate |\n| RETAIL CENTER | **uniqueID** | type, address |\n| TRANSPORTATION EVENT | **scheduleNumber** | type, deliveryRoute |\n\n**Step 2: Relationship sets and cardinalities.**\n\n| Relationship | Between | Cardinality | Reasoning from the text |\n|---|---|---|---|\n| **ReceivedAt** | SHIPPED ITEM and RETAIL CENTER | Many-to-one ($N : 1$) | An item is received \"at a **single** retail center\", while one center receives many items |\n| **ShippedVia** | SHIPPED ITEM and TRANSPORTATION EVENT | Many-to-many ($M : N$) | An item travels \"via **one or more**\" events, and one flight or truck carries many items |\n\n**Step 3: Participation.** Every shipped item must be received at a retail center and must use at least one transportation event, so SHIPPED ITEM participates **totally** in both relationships. A retail center or a transportation event may exist with no items yet, so their participation is **partial**.\n\n**Step 4: The diagram.**\n\n```text\n                         N                1\n+----------------+      /------------\\      +-----------------+\n|  SHIPPED ITEM  |======| ReceivedAt |------|  RETAIL CENTER  |\n+----------------+      \\------------/      +-----------------+\n        ||\n        || M\n  /------------\\\n  | ShippedVia |\n  \\------------/\n        |\n        | N\n+------------------------+\n|  TRANSPORTATION EVENT  |\n+------------------------+\n\nRectangle = entity set          /---\\ box = relationship set (diamond)\nDouble line = total participation     Single line = partial participation\n```\n\nIn the examination, draw each entity as a rectangle, each relationship as a diamond and each attribute as an oval attached to its entity, and **underline the key attributes** itemNumber, uniqueID and scheduleNumber.\n\n**Assumptions:** (1) every retail center and every transportation event has its own unique identifier, as stated; (2) no descriptive attribute is needed on either relationship; (3) *destination* is stored as a simple attribute of the item.\n\n#### (b) Relational schema\n\nMapping rules used:\n\n- Each **strong entity set** becomes a relation with the same attributes and the same key.\n- A **many-to-one** relationship is represented by a **foreign key on the \"many\" side**.\n- A **many-to-many** relationship becomes a **separate relation** whose primary key is the combination of the two participating keys.\n\n```text\nRETAIL_CENTER (uniqueID, type, address)\n    Primary key : uniqueID\n\nSHIPPED_ITEM (itemNumber, weight, dimensions, insuranceAmt,\n              destination, finalDeliveryDate, centerID)\n    Primary key : itemNumber\n    Foreign key : centerID references RETAIL_CENTER(uniqueID), NOT NULL\n\nTRANSPORTATION_EVENT (scheduleNumber, type, deliveryRoute)\n    Primary key : scheduleNumber\n\nSHIPPED_VIA (itemNumber, scheduleNumber)\n    Primary key : (itemNumber, scheduleNumber)\n    Foreign key : itemNumber     references SHIPPED_ITEM(itemNumber)\n    Foreign key : scheduleNumber references TRANSPORTATION_EVENT(scheduleNumber)\n```\n\n- **ReceivedAt** ($N : 1$) is absorbed into SHIPPED_ITEM as the foreign key `centerID`. It is declared NOT NULL because every item must be received at a center (total participation).\n- **ShippedVia** ($M : N$) becomes the relation SHIPPED_VIA.\n\n**Result: four relations — three for the entity sets and one for the many-to-many relationship — with three referential integrity constraints.**\n\n#### (c) Strong entity set versus weak entity set\n\n| Point | Strong entity set | Weak entity set |\n|---|---|---|\n| **Key** | Has enough attributes of its own to form a primary key | Does not have enough attributes to form a primary key; has only a **discriminator** (partial key) |\n| **Existence** | Exists independently | **Existence-dependent** on an owner (identifying) strong entity set |\n| **Relationship** | Ordinary relationship, drawn as a single diamond | **Identifying relationship**, drawn as a double diamond |\n| **Participation** | May be partial or total | Always **total** in the identifying relationship |\n| **E-R notation** | Single rectangle, key underlined with a solid line | Double rectangle, discriminator underlined with a dashed line |\n| **Primary key of its table** | Its own key | Key of the owner + its discriminator |\n\n**Example:** LOAN(loan_number, amount) is a strong entity set, because loan_number alone identifies a loan. PAYMENT(payment_number, payment_date, payment_amount) is a weak entity set: payment number 1 exists for every loan, so payment_number is only a discriminator. PAYMENT is identified through the identifying relationship *loan-payment*, and the table for PAYMENT has the primary key (loan_number, payment_number).",
+      "key_points": [
+        "Three entity sets: SHIPPED ITEM, RETAIL CENTER and TRANSPORTATION EVENT, with keys itemNumber, uniqueID and scheduleNumber",
+        "ReceivedAt is many-to-one (\"a single retail center\"); ShippedVia is many-to-many (\"one or more events\")",
+        "Many-to-one maps to a foreign key on the many side; many-to-many maps to a separate relation with a composite key",
+        "The schema has four relations and three referential integrity constraints",
+        "A weak entity set has only a discriminator and is identified through its owner entity set"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Relational algebra expressions\n\nThe assignment operator $\\leftarrow$ is used to build long expressions in steps.\n\n**(i) Employees who live in the same city and on the same street as their managers**\n\nThe street and city of an employee and of the employee's manager are both stored in `employees`, so `employees` must be used twice.\n\n$$T_1 \\leftarrow \\text{employees} \\bowtie \\text{manager}$$\n\n$T_1$ has the attributes (person_name, street, city, manager_name). Next, rename `employees` so that each tuple describes a *manager*:\n\n$$T_2 \\leftarrow \\rho_{M(\\text{manager\\_name},\\ \\text{m\\_street},\\ \\text{m\\_city})}(\\text{employees})$$\n\n$T_1$ and $T_2$ share only manager_name, so their natural join attaches the manager's address to every employee. Finally, compare the two addresses:\n\n$$\\pi_{\\text{person\\_name}}\\big(\\sigma_{\\text{street} = \\text{m\\_street}\\ \\land\\ \\text{city} = \\text{m\\_city}}(T_1 \\bowtie T_2)\\big)$$\n\n**(ii) Employees who do not work for FBC**\n\nSubtract the FBC employees from all employees:\n\n$$\\pi_{\\text{person\\_name}}(\\text{employees}) - \\pi_{\\text{person\\_name}}\\big(\\sigma_{\\text{company\\_name} = \\text{'FBC'}}(\\text{works})\\big)$$\n\nIf every employee is known to work for exactly one company, the shorter form $\\pi_{\\text{person\\_name}}(\\sigma_{\\text{company\\_name} \\neq \\text{'FBC'}}(\\text{works}))$ gives the same answer. The set-difference form is safer, because it also handles people with no job or with several jobs.\n\n**(iii) Employees who earn more than every employee of SBC**\n\n\"More than **every**\" cannot be tested by a single selection. Instead, find the employees who earn *less than or equal to* **some** SBC employee and remove them:\n\n$$\\pi_{\\text{person\\_name}}(\\text{works}) - \\pi_{\\text{works.person\\_name}}\\big(\\text{works} \\bowtie_{\\text{works.salary} \\leq w_2.\\text{salary}\\ \\land\\ w_2.\\text{company\\_name} = \\text{'SBC'}} \\rho_{w_2}(\\text{works})\\big)$$\n\nWhoever remains earns more than every SBC employee.\n\n**(iv) Jones now lives in Newtown**\n\nAn update is written as an assignment to the relation. Rebuild Jones's tuple with the new city using generalised projection and keep all other tuples unchanged:\n\n$$\\text{employees} \\leftarrow \\pi_{\\text{person\\_name},\\ \\text{street},\\ \\text{'Newtown'}}\\big(\\sigma_{\\text{person\\_name} = \\text{'Jones'}}(\\text{employees})\\big)\\ \\cup\\ \\sigma_{\\text{person\\_name} \\neq \\text{'Jones'}}(\\text{employees})$$\n\n**(v) Give all managers a 10% salary raise**\n\nFirst collect the `works` tuples of the people who appear as a manager of someone:\n\n$$t_1 \\leftarrow \\pi_{\\text{works.person\\_name},\\ \\text{company\\_name},\\ \\text{salary}}\\big(\\sigma_{\\text{works.person\\_name} = \\text{manager.manager\\_name}}(\\text{works} \\times \\text{manager})\\big)$$\n\nThen raise their salary and put the new tuples back in place of the old ones:\n\n$$t_2 \\leftarrow \\pi_{\\text{person\\_name},\\ \\text{company\\_name},\\ \\text{salary} * 1.1}(t_1)$$\n\n$$\\text{works} \\leftarrow (\\text{works} - t_1) \\cup t_2$$\n\n| Query | Key idea |\n|---|---|\n| (i) | Use `employees` twice with rename $\\rho$ |\n| (ii) | Set difference for \"do not\" |\n| (iii) | Set difference for \"every\" |\n| (iv), (v) | Assignment $\\leftarrow$ with generalised projection for updates |\n\n#### (b) Types of indexes\n\n| Feature | Primary index | Clustering index | Secondary index |\n|---|---|---|---|\n| **Built on** | Ordering **key** field of an ordered file | Ordering **non-key** field of an ordered file | Any **non-ordering** field, key or non-key |\n| **Is the file sorted on this field?** | Yes | Yes | No |\n| **Values of the field** | Unique | May repeat | Unique or repeating |\n| **Number of entries** | One per data **block** | One per **distinct value** | One per **record** (on a key field) |\n| **An entry points to** | The block, through its first (anchor) record | The first block that contains that value | The record, or the block that holds it |\n| **Dense or sparse** | Sparse | Sparse | Dense |\n| **How many per file** | At most one | At most one | Any number |\n\nA file is physically ordered on only one field, so it can have a primary index **or** a clustering index, but not both. A secondary index is larger and slower to search than a primary index, yet it saves the most time, because without it a search on a non-ordering field needs a linear scan of the whole file.\n\n**Dense versus sparse index**\n\n| Point | Dense index | Sparse index |\n|---|---|---|\n| **Entries** | One entry for **every** search-key value, that is, every record | Entries for only **some** search-key values, usually one per block |\n| **Requirement** | Works on any file | The file must be **ordered** on the search key |\n| **Space** | Larger | Smaller, so more of it fits in main memory |\n| **Search** | The entry leads straight to the record; existence can be checked without reading the data file | Find the largest entry not greater than the key, then scan that block |\n| **Insert and delete cost** | Higher, since every record change touches the index | Lower, since the index changes only when the first record of a block changes |\n\n**Result: dense indexes are faster to search, sparse indexes take less space and less maintenance. A sparse index with one entry per block is the usual compromise.**",
+      "key_points": [
+        "Use rename $\\rho$ whenever a relation must be compared with itself",
+        "\"Do not\" and \"more than every\" are expressed with set difference",
+        "Updates are written with the assignment operator $\\leftarrow$ and generalised projection",
+        "Primary index: ordering key field, sparse; clustering index: ordering non-key field, sparse; secondary index: non-ordering field, dense",
+        "A sparse index needs an ordered file but takes less space; a dense index is faster to search"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) SQL queries\n\nA **pilot** is an employee whose `eid` appears in `certified`. A pilot **can fly a flight** if the pilot is certified for at least one aircraft whose `cruising_range` is not less than the `distance` of the flight.\n\n**(i) Flights that can be piloted by every pilot earning more than Rs. 1,00,000**\n\nSQL has no \"for all\" operator, so \"every\" is written as a **double `NOT EXISTS`**: select a flight if there is *no* highly paid pilot for whom there is *no* suitable aircraft.\n\n```sql\nSELECT F.flno\nFROM   flights F\nWHERE  NOT EXISTS (\n         SELECT *\n         FROM   employees E\n         WHERE  E.salary > 100000\n           AND  E.eid IN (SELECT C1.eid FROM certified C1)\n           AND  NOT EXISTS (\n                  SELECT *\n                  FROM   certified C, aircraft A\n                  WHERE  C.eid = E.eid\n                    AND  C.aid = A.aid\n                    AND  A.cruising_range >= F.distance));\n```\n\n**(ii) Employees who make the second highest salary**\n\nThe second highest salary is the largest salary that is smaller than the maximum:\n\n```sql\nSELECT E.eid\nFROM   employees E\nWHERE  E.salary = (SELECT MAX(E2.salary)\n                   FROM   employees E2\n                   WHERE  E2.salary < (SELECT MAX(E3.salary)\n                                       FROM   employees E3));\n```\n\n**(iii) Non-pilots who earn more than the average pilot salary**\n\n```sql\nSELECT E.ename, E.salary\nFROM   employees E\nWHERE  E.eid NOT IN (SELECT C.eid FROM certified C)\n  AND  E.salary > (SELECT AVG(E2.salary)\n                   FROM   employees E2\n                   WHERE  E2.eid IN (SELECT C2.eid FROM certified C2));\n```\n\nThe inner query uses `IN` rather than a join so that a pilot certified for several aircraft is counted only **once** in the average.\n\n**(iv) Aircraft with cruising range over 1000 miles and the average salary of their pilots**\n\n```sql\nSELECT   A.aname, AVG(E.salary) AS avg_salary\nFROM     aircraft A, certified C, employees E\nWHERE    A.aid = C.aid\n  AND    C.eid = E.eid\n  AND    A.cruising_range > 1000\nGROUP BY A.aid, A.aname;\n```\n\nGrouping by `aid` as well as `aname` keeps two different aircraft that happen to share a name in separate groups.\n\n#### (b) Trigger for overdrafts\n\nA **trigger** is a statement that the database system executes **automatically** as a side effect of a modification to the database. It follows the **Event-Condition-Action** model:\n\n- **Event** — the `INSERT`, `UPDATE` or `DELETE` that causes the trigger to be checked,\n- **Condition** — a test that must be true for the trigger to fire, and\n- **Action** — the statements executed when it fires.\n\nTriggers are used to enforce rules that ordinary constraints cannot express and to carry out automatic follow-up actions.\n\nAssume the banking schema `account (account_number, branch_name, balance)`, `depositor (customer_name, account_number)`, `loan (loan_number, branch_name, amount)` and `borrower (customer_name, loan_number)`.\n\nHere the **event** is an update of `account`, the **condition** is a negative new balance, and the **action** is to create the loan, link the account holders to it as borrowers, and reset the balance to zero.\n\n```sql\nCREATE TRIGGER overdraft_trigger\nAFTER UPDATE ON account\nREFERENCING NEW ROW AS nrow\nFOR EACH ROW\nWHEN (nrow.balance < 0)\nBEGIN ATOMIC\n    INSERT INTO loan\n        VALUES (nrow.account_number, nrow.branch_name, -nrow.balance);\n\n    INSERT INTO borrower\n        (SELECT customer_name, account_number\n         FROM   depositor\n         WHERE  depositor.account_number = nrow.account_number);\n\n    UPDATE account\n       SET balance = 0\n     WHERE account.account_number = nrow.account_number;\nEND;\n```\n\nThe loan amount is `-nrow.balance`, the size of the overdraft, and the loan number is the account number, as the bank requires.\n\nThe same trigger in **Oracle PL/SQL**, written as a `BEFORE` row trigger so that the new balance can be changed directly:\n\n```sql\nCREATE OR REPLACE TRIGGER overdraft_trigger\nBEFORE UPDATE OF balance ON account\nFOR EACH ROW\nWHEN (NEW.balance < 0)\nBEGIN\n    INSERT INTO loan\n        VALUES (:NEW.account_number, :NEW.branch_name, -:NEW.balance);\n\n    INSERT INTO borrower\n        SELECT customer_name, account_number\n        FROM   depositor\n        WHERE  account_number = :NEW.account_number;\n\n    :NEW.balance := 0;\nEND;\n/\n```\n\n#### (c) View\n\nA **view** is a **virtual relation** defined by a query on one or more base tables. Only its definition is stored in the data dictionary; its tuples are computed from the base tables each time the view is used. Views hide data that a user should not see, simplify complex queries and support logical data independence.\n\n```sql\nCREATE VIEW high_paid_employee AS\nSELECT eid, ename, salary\nFROM   employees\nWHERE  salary > 100000;\n```\n\nThe view can then be queried like a table, for example `SELECT ename FROM high_paid_employee;`.",
+      "key_points": [
+        "\"Every\" is written in SQL as a double `NOT EXISTS`",
+        "Second highest salary = `MAX` of the salaries below the overall `MAX`",
+        "A pilot is an employee whose `eid` appears in `certified`; use `IN` so each pilot is counted once in the average",
+        "A trigger follows the Event-Condition-Action model and fires automatically",
+        "A view is a virtual relation: only its defining query is stored, not its tuples"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Key of $R$ and decomposition into 3NF\n\n**Finding the key.** $A$ and $B$ never appear on the right side of any FD, so nothing can derive them and they must be part of every key. Compute the closure of $\\{A, B\\}$:\n\n| Step | FD used | Closure so far |\n|---|---|---|\n| Start | — | $\\{A, B\\}$ |\n| 1 | $AB \\to C$ | $\\{A, B, C\\}$ |\n| 2 | $A \\to DE$ | $\\{A, B, C, D, E\\}$ |\n| 3 | $B \\to F$ | $\\{A, B, C, D, E, F\\}$ |\n| 4 | $F \\to GH$ | $\\{A, B, C, D, E, F, G, H\\}$ |\n| 5 | $D \\to IJ$ | $\\{A, B, C, D, E, F, G, H, I, J\\}$ |\n\n$(AB)^{+} = R$, so $AB$ is a super key. It is minimal, because $A^{+} = \\{A, D, E, I, J\\}$ and $B^{+} = \\{B, F, G, H\\}$ are both smaller than $R$.\n\n**Result: the only candidate key of $R$ is $\\{A, B\\}$.** The prime attributes are $A$ and $B$; all the others are non-prime.\n\n**Present normal form.** $A \\to DE$ and $B \\to F$ make non-prime attributes depend on only a *part* of the key. These are **partial dependencies**, so $R$ is in 1NF but **not in 2NF**.\n\n**Step 1: Remove the partial dependencies (2NF).** Place each part of the key with everything it determines:\n\n| Relation | Attributes | Key | FDs that hold |\n|---|---|---|---|\n| $R_1$ | $(A, D, E, I, J)$ | $A$ | $A \\to DE$, $D \\to IJ$ |\n| $R_2$ | $(B, F, G, H)$ | $B$ | $B \\to F$, $F \\to GH$ |\n| $R_3$ | $(A, B, C)$ | $AB$ | $AB \\to C$ |\n\n**Step 2: Remove the transitive dependencies (3NF).** In $R_1$ we have $A \\to D$ and $D \\to IJ$, so $I$ and $J$ depend on the key transitively. In $R_2$ we have $B \\to F$ and $F \\to GH$, so $G$ and $H$ depend on the key transitively. Split each of them:\n\n| Relation | Attributes | Key | FD |\n|---|---|---|---|\n| $R_{11}$ | $(A, D, E)$ | $A$ | $A \\to DE$ |\n| $R_{12}$ | $(D, I, J)$ | $D$ | $D \\to IJ$ |\n| $R_{21}$ | $(B, F)$ | $B$ | $B \\to F$ |\n| $R_{22}$ | $(F, G, H)$ | $F$ | $F \\to GH$ |\n| $R_3$ | $(A, B, C)$ | $AB$ | $AB \\to C$ |\n\n**Result: the 3NF decomposition is $R_{11}(A, D, E)$, $R_{12}(D, I, J)$, $R_{21}(B, F)$, $R_{22}(F, G, H)$ and $R_3(A, B, C)$.**\n\n**Check.** The 3NF synthesis algorithm gives the same answer: $F$ is already a minimal cover, one relation is created for each distinct left side, and $R_3$ contains the key $AB$. Therefore the decomposition is **lossless** and **dependency preserving**. In every relation the left side of the only FD is its key, so each relation is in BCNF as well.\n\n#### (b) Lossless and dependency-preserving test\n\n**Lossless-join test.** A decomposition of $R$ into $R_1$ and $R_2$ is lossless if the common attributes form a super key of at least one of them:\n\n$$R_1 \\cap R_2 \\to R_1 \\quad \\text{or} \\quad R_1 \\cap R_2 \\to R_2$$\n\nHere $R_1 \\cap R_2 = \\{A, B, C\\} \\cap \\{C, D\\} = \\{C\\}$, and\n\n$$C^{+} = \\{C, D\\} = R_2$$\n\nSo $C \\to R_2$ holds; $C$ is the key of $R_2$.\n\n**Result: the decomposition is lossless.** Joining $R_1$ and $R_2$ on $C$ returns exactly the tuples of $R$, with no spurious tuples.\n\n**Dependency-preservation test.** A decomposition preserves dependencies if $(F_1 \\cup F_2)^{+} = F^{+}$.\n\n$$F_1 \\cup F_2 = \\{A \\to B,\\ A \\to C\\} \\cup \\{C \\to D\\} = \\{A \\to B,\\ A \\to C,\\ C \\to D\\} = F$$\n\nEvery FD of $F$ can be checked inside a single relation: $A \\to B$ and $A \\to C$ in $R_1$, and $C \\to D$ in $R_2$. No join is needed to enforce any of them.\n\n**Result: the decomposition is dependency preserving.**\n\nSo the decomposition is **both lossless and dependency preserving**. In addition, $R_1$ (key $A$) and $R_2$ (key $C$) are in BCNF, whereas the original $R$ was not even in 3NF because of the transitive dependency $A \\to C \\to D$.\n\n#### (c) BCNF versus 3NF\n\n**Definitions.** For every non-trivial functional dependency $X \\to A$ that holds on $R$:\n\n- **3NF** requires that $X$ is a super key **or** $A$ is a prime attribute (part of some candidate key).\n- **BCNF** requires that $X$ is a super key. There is no second alternative.\n\n**BCNF implies 3NF.** The BCNF condition is one of the two alternatives allowed by 3NF. If every non-trivial FD has a super key on its left side, the 3NF condition is automatically satisfied. Hence every BCNF relation is in 3NF, and BCNF is the **stronger** (stricter) form.\n\n**3NF does not imply BCNF.** Consider $R(\\text{Student}, \\text{Subject}, \\text{Teacher})$, where each teacher teaches only one subject, and for a given subject a student has only one teacher:\n\n$$\\{\\text{Student}, \\text{Subject}\\} \\to \\text{Teacher} \\qquad \\text{Teacher} \\to \\text{Subject}$$\n\nThe candidate keys are $\\{\\text{Student}, \\text{Subject}\\}$ and $\\{\\text{Student}, \\text{Teacher}\\}$, so **all three attributes are prime**.\n\n| FD | Left side a super key? | Right side prime? | 3NF | BCNF |\n|---|---|---|---|---|\n| $\\{\\text{Student}, \\text{Subject}\\} \\to \\text{Teacher}$ | Yes | Yes | Satisfied | Satisfied |\n| $\\text{Teacher} \\to \\text{Subject}$ | **No** | Yes | Satisfied | **Violated** |\n\n$R$ is in 3NF, because Subject is a prime attribute, but it is not in BCNF, because Teacher is not a super key. The relation still has redundancy: the subject of a teacher is repeated for every student of that teacher.\n\nDecomposing into $R_1(\\text{Teacher}, \\text{Subject})$ and $R_2(\\text{Student}, \\text{Teacher})$ gives BCNF and is lossless, but the dependency $\\{\\text{Student}, \\text{Subject}\\} \\to \\text{Teacher}$ can no longer be checked in one relation.\n\n**Result: BCNF is stronger than 3NF. Every BCNF relation is in 3NF, but a 3NF relation with overlapping candidate keys may violate BCNF. A 3NF decomposition that is lossless and dependency preserving always exists; a BCNF decomposition may lose dependencies.**",
+      "key_points": [
+        "$A$ and $B$ appear on no right side and $(AB)^{+} = R$, so the only candidate key is $AB$",
+        "Partial dependencies $A \\to DE$ and $B \\to F$ put $R$ in 1NF only; remove them for 2NF, then remove the transitive ones for 3NF",
+        "3NF result: $(A, D, E)$, $(D, I, J)$, $(B, F)$, $(F, G, H)$, $(A, B, C)$",
+        "A binary decomposition is lossless when the common attributes are a key of one part; here $C$ is the key of $R_2$",
+        "BCNF demands a super key on every left side; 3NF also accepts a prime attribute on the right side"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "#### (a) ACID properties\n\nA **transaction** is a unit of program execution that accesses and possibly updates data items. To preserve the integrity of the data, the database system must guarantee four properties, known as **ACID**.\n\n**Example.** Transaction $T$ transfers Rs. 500 from account $A$ (balance 5000) to account $B$ (balance 3000):\n\n```text\nT:  read(A)\n    A := A - 500\n    write(A)\n    read(B)\n    B := B + 500\n    write(B)\n```\n\n| Property | Meaning | In the example | Ensured by |\n|---|---|---|---|\n| **Atomicity** | Either all operations of the transaction are reflected in the database, or none are | If the system fails after `write(A)` but before `write(B)`, Rs. 500 has left $A$ and not reached $B$. The partial update must be undone, restoring $A = 5000$ | Recovery manager, using the log |\n| **Consistency** | A transaction run alone takes the database from one consistent state to another | $A + B = 8000$ before the transfer and $4500 + 3500 = 8000$ after it | The programmer and the integrity constraints |\n| **Isolation** | Although transactions run concurrently, each one appears to run alone; intermediate results are hidden | Between `write(A)` and `write(B)` the sum is temporarily 7500. Another transaction computing $A + B$ must not see this value | Concurrency control manager |\n| **Durability** | Once a transaction commits, its changes persist even if the system fails afterwards | After the customer is told that the transfer is complete, a crash must not lose the new balances | Recovery manager, by writing the log to stable storage before commit |\n\n#### (b) Two-phase locking protocol\n\n**Statement.** Every transaction must issue its lock and unlock requests in two phases:\n\n1. **Growing phase** — the transaction may **obtain** locks but may **not release** any lock.\n2. **Shrinking phase** — the transaction may **release** locks but may **not obtain** any new lock.\n\nA transaction starts in the growing phase. As soon as it releases its first lock, it enters the shrinking phase and can never lock anything again. The point at which it obtains its **last** lock is its **lock point**.\n\n```text\nT1:  lock-X(A)     |\n     read(A)       |  growing phase\n     lock-X(B)     |  <-- lock point\n     write(A)\n     unlock(A)     |\n     read(B)       |  shrinking phase\n     write(B)      |\n     unlock(B)     |\n```\n\n**How it ensures serializability.** If every transaction follows 2PL, the schedule is **conflict serializable**, and the transactions can be serialised in the order of their **lock points**.\n\n*Reason:* an edge $T_i \\to T_j$ in the precedence graph means that $T_i$ released a lock on some item before $T_j$ locked the same item in a conflicting mode. $T_i$ was already shrinking at that moment while $T_j$ was still growing, so the lock point of $T_i$ comes before the lock point of $T_j$. A cycle $T_1 \\to T_2 \\to \\cdots \\to T_1$ would then require the lock point of $T_1$ to come before itself, which is impossible. So the precedence graph is always acyclic.\n\n**Disadvantages of two-phase locking**\n\n1. **Deadlock is possible.** Two transactions may each hold a lock that the other needs. 2PL does not prevent this, so deadlock detection or prevention is needed in addition.\n2. **Cascading rollback is possible.** In basic 2PL a transaction may release a write lock before it commits. Others can then read the uncommitted value, and if the first transaction aborts they must all be rolled back. Strict 2PL removes this problem.\n3. **Reduced concurrency.** Locks are often held longer than needed, and some schedules that are conflict serializable are still not allowed by 2PL.\n4. **Starvation is possible.** A transaction may wait indefinitely, for example if it is chosen as the deadlock victim again and again.\n5. **Overhead.** The lock manager must maintain a lock table and process every lock and unlock request.\n\n#### (c) Wait-for graph and deadlock handling\n\n**Granting the requests.** At times 1, 2 and 3 the items are free, so $T_1$ holds $A$, $T_2$ holds $B$ and $T_3$ holds $C$. The next three requests are for items that are already locked:\n\n| Time | Request | Item held by | Edge added |\n|---|---|---|---|\n| 4 | $T_1$ wants $B$ | $T_2$ | $T_1 \\to T_2$ |\n| 5 | $T_2$ wants $C$ | $T_3$ | $T_2 \\to T_3$ |\n| 6 | $T_3$ wants $A$ | $T_1$ | $T_3 \\to T_1$ |\n\nIn a **wait-for graph** each node is a transaction, and an edge $T_i \\to T_j$ means that $T_i$ is waiting for $T_j$ to release a lock.\n\n```text\n        T1 ---------> T2\n         ^            |\n         |            |\n         |            v\n         +----------- T3\n```\n\nThe graph contains the cycle $T_1 \\to T_2 \\to T_3 \\to T_1$.\n\n**Result: the system is in a deadlock.** None of the three transactions can proceed unless one of them is rolled back.\n\n**Deadlock prevention with timestamps.** $T_1$ is the oldest and $T_3$ the youngest, so $TS(T_1) < TS(T_2) < TS(T_3)$. Suppose $T_i$ requests an item held by $T_j$.\n\n**Wait-die (non-preemptive):** if $T_i$ is **older** it **waits**; if $T_i$ is **younger** it **dies** (is rolled back).\n\n- Time 4: $T_1$ is older than $T_2$, so $T_1$ **waits**.\n- Time 5: $T_2$ is older than $T_3$, so $T_2$ **waits**.\n- Time 6: $T_3$ is younger than $T_1$, so $T_3$ **dies** and releases $C$.\n\n$T_2$ now obtains $C$ and finishes, then $T_1$ obtains $B$ and finishes. The cycle is never formed.\n\n**Wound-wait (preemptive):** if $T_i$ is **older** it **wounds** $T_j$ (forces $T_j$ to roll back); if $T_i$ is **younger** it **waits**.\n\n- Time 4: $T_1$ is older than $T_2$, so $T_1$ **wounds** $T_2$. $T_2$ is rolled back and releases $B$, and $T_1$ obtains $B$.\n- Time 5: $T_2$ has been rolled back, so its request for $C$ is not made now.\n- Time 6: $T_3$ is younger than $T_1$, so $T_3$ **waits** for $T_1$.\n\nThe only edge is $T_3 \\to T_1$, so there is no cycle. $T_1$ finishes, and then $T_3$ continues.\n\nIn both schemes a rolled-back transaction is restarted with its **original timestamp**, so it eventually becomes the oldest and cannot starve. Under wait-die only older transactions wait for younger ones, and under wound-wait only younger transactions wait for older ones. Waiting happens in one direction only, so a cycle can never form.",
+      "key_points": [
+        "ACID: atomicity and durability come from the recovery manager, isolation from concurrency control, consistency from the programmer and constraints",
+        "2PL: a growing phase in which locks are only acquired, then a shrinking phase in which locks are only released",
+        "2PL guarantees conflict serializability in the order of the lock points, but allows deadlock and cascading rollback",
+        "The wait-for graph has the cycle $T_1 \\to T_2 \\to T_3 \\to T_1$, so there is a deadlock",
+        "Wait-die: older waits, younger dies; wound-wait: older wounds, younger waits; both make waiting one-directional"
+      ]
+    }
+  }
+}
