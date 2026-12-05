@@ -1,0 +1,515 @@
+{
+  "subject_code": "IT502",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "A walkie-talkie allows only one person to speak at a time. Which data flow mode does it use?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "Simplex" },
+        { "key": "b", "text": "Half-duplex" },
+        { "key": "c", "text": "Full-duplex" },
+        { "key": "d", "text": "Multiplex" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "A noiseless channel has a bandwidth of 4 kHz and carries a signal with 4 discrete levels. Using Nyquist's formula, the maximum bit rate is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "4 kbps" },
+        { "key": "b", "text": "8 kbps" },
+        { "key": "c", "text": "32 kbps" },
+        { "key": "d", "text": "16 kbps" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "A crossbar switch connects 10 input lines to 10 output lines. The number of crosspoints required is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "10" },
+        { "key": "b", "text": "20" },
+        { "key": "c", "text": "100" },
+        { "key": "d", "text": "45" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "To correct up to $t$ bit errors in a received codeword, the minimum Hamming distance of the code must be at least:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "$t + 1$" },
+        { "key": "b", "text": "$2t$" },
+        { "key": "c", "text": "$2t + 1$" },
+        { "key": "d", "text": "$t$" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "In Go-Back-N ARQ, if the sequence number field is 5 bits wide, the maximum sender window size is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "5" },
+        { "key": "b", "text": "16" },
+        { "key": "c", "text": "31" },
+        { "key": "d", "text": "32" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "The maximum channel utilisation (throughput) of Slotted ALOHA is approximately:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "18.4%" },
+        { "key": "b", "text": "50%" },
+        { "key": "c", "text": "100%" },
+        { "key": "d", "text": "36.8%" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The network address of the host 192.168.20.75/28 is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "192.168.20.64" },
+        { "key": "b", "text": "192.168.20.72" },
+        { "key": "c", "text": "192.168.20.0" },
+        { "key": "d", "text": "192.168.20.80" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "ICMP messages are carried inside:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "IP datagrams" },
+        { "key": "b", "text": "Ethernet frames directly" },
+        { "key": "c", "text": "TCP segments" },
+        { "key": "d", "text": "UDP datagrams" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "Which traffic shaping algorithm allows a limited burst of traffic to be sent?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Leaky bucket" },
+        { "key": "b", "text": "Choke packet" },
+        { "key": "c", "text": "Sliding window" },
+        { "key": "d", "text": "Token bucket" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "The minimum size of a TCP header (without options) is:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "8 bytes" },
+        { "key": "b", "text": "20 bytes" },
+        { "key": "c", "text": "16 bytes" },
+        { "key": "d", "text": "40 bytes" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "SMTP uses which well-known port number by default?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "21" },
+        { "key": "b", "text": "25" },
+        { "key": "c", "text": "53" },
+        { "key": "d", "text": "80" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Which DNS resource record maps a host name to an IPv4 address?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "MX" },
+        { "key": "b", "text": "CNAME" },
+        { "key": "c", "text": "A" },
+        { "key": "d", "text": "PTR" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "(i) Name and explain the five components of a data communication system. [3]\n(ii) State the four fundamental characteristics that determine the effectiveness of a data communication system. [2]",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "(i) State Shannon's channel capacity formula and explain each term. [2]\n(ii) A telephone line has a bandwidth of 3 kHz and a signal-to-noise ratio of 1023. Calculate the maximum channel capacity, and the number of signal levels needed to achieve it. [3]",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain the checksum method of error detection as performed at the sender and at the receiver. Illustrate your answer using the 8-bit data blocks 10101001 and 00111001.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "A host in a network has the IP address 172.20.130.45/22. Determine (i) the subnet mask in dotted decimal notation, (ii) the network address, (iii) the broadcast address, (iv) the first and last usable host addresses, and (v) the total number of usable hosts.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Compare the leaky bucket and token bucket algorithms used for traffic shaping. Explain with suitable diagrams how each one controls the output rate.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Draw the OSI reference model and explain the function of each of its seven layers. [8]\n(b) Compare the OSI model with the TCP/IP protocol suite. [4]\n(c) Differentiate between LAN, MAN and WAN. [3]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Classify transmission media and compare twisted pair, coaxial cable and optical fibre in terms of bandwidth, attenuation, noise immunity, cost and typical application. [6]\n(b) Explain FDM, TDM and WDM with suitable diagrams. [6]\n(c) Four channels, each of 1 Mbps, are multiplexed using synchronous TDM. Each frame carries one byte from every channel plus one extra framing bit. Calculate the frame rate, the frame duration and the output link rate. [3]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) The 7-bit dataword 1011001 is to be transmitted using Hamming code with even parity. Determine the number of redundant bits required, compute each parity bit and write the complete codeword. [8]\n(b) Compare Stop-and-Wait ARQ, Go-Back-N ARQ and Selective Repeat ARQ with respect to sender window, receiver window, retransmission strategy and efficiency. [7]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) An ISP is granted the address block 203.16.48.0/20. It must allocate addresses to three groups of customers:\n- Group 1: 2 customers, each needing 1024 addresses\n- Group 2: 4 customers, each needing 256 addresses\n- Group 3: 8 customers, each needing 64 addresses\nDesign the sub-blocks, giving the first and last address of each allocation, and find how many addresses remain unallocated. [9]\n(b) Compare distance vector routing and link state routing, naming one protocol that uses each. [6]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "Write short notes on any three of the following:\n(a) UDP datagram format\n(b) TCP congestion control\n(c) DNS\n(d) Firewalls and IP filtering\n(e) Token Ring",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L2"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "**Half-duplex** allows transmission in both directions, but only one direction at a time. The entire channel capacity is given to whichever device is currently transmitting.\n\n| Mode | Direction | Example |\n|---|---|---|\n| Simplex | One direction only | Keyboard, monitor |\n| Half-duplex | Both directions, one at a time | Walkie-talkie |\n| Full-duplex | Both directions simultaneously | Telephone |\n\nA walkie-talkie user must release the *push-to-talk* button before the other party can speak, which is exactly half-duplex behaviour.\n\n**Why the others are wrong:** simplex would prevent the listener from ever replying; full-duplex would let both talk at once (a telephone); *multiplex* is not a data flow mode at all, it is a technique for sharing one link among several signals.",
+      "key_points": [
+        "Half-duplex = both directions, but only one at a time",
+        "Simplex is one-way only (keyboard, monitor)",
+        "Full-duplex is simultaneous two-way (telephone)",
+        "Multiplexing is link sharing, not a data flow mode"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "d",
+      "solution": "Nyquist's formula applies to a **noiseless** channel:\n\n$$C = 2B \\log_2 L$$\n\nSubstituting $B = 4000$ Hz and $L = 4$:\n\n$$C = 2 \\times 4000 \\times \\log_2 4$$\n\n$$C = 2 \\times 4000 \\times 2 = 16000 \\text{ bps}$$\n\n**Result: $C = 16$ kbps.**\n\nOption (b) comes from forgetting the factor $\\log_2 4 = 2$; option (c) from doubling twice. Note that Nyquist applies only to noiseless channels — for a noisy channel Shannon's formula $C = B \\log_2 (1 + \\text{SNR})$ is used instead.",
+      "key_points": [
+        "Nyquist (noiseless): $C = 2B \\log_2 L$",
+        "$\\log_2 4 = 2$, so $C = 2 \\times 4000 \\times 2$",
+        "Answer is 16 kbps",
+        "Shannon's formula is used for noisy channels instead"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "c",
+      "solution": "A crossbar switch places one **crosspoint** at every intersection of an input line and an output line:\n\n$$\\text{Crosspoints} = n \\times m$$\n\n$$= 10 \\times 10 = 100$$\n\n**Result: 100 crosspoints.**\n\nThis is the main drawback of the crossbar — the crosspoint count grows as $O(n^2)$ and most crosspoints stay idle at any instant. Multistage switches reduce the count substantially, at the cost of possible blocking.\n\nOption (d) 45 is $\\binom{10}{2}$, the number of links in a mesh *topology* — a different problem entirely.",
+      "key_points": [
+        "Crossbar crosspoints $= n \\times m$",
+        "$10 \\times 10 = 100$ crosspoints",
+        "Crosspoint count grows as $O(n^2)$ — the crossbar's main limitation",
+        "Multistage switches trade blocking for fewer crosspoints"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "c",
+      "solution": "For a linear block code with minimum Hamming distance $d_{\\min}$:\n\n- To **detect** up to $s$ errors: $d_{\\min} \\geq s + 1$\n- To **correct** up to $t$ errors: $d_{\\min} \\geq 2t + 1$\n\nCorrection needs the larger distance because the received word must remain strictly closer to the original codeword than to any other valid codeword. With $d_{\\min} = 2t + 1$, a word corrupted in $t$ positions is still at distance $t$ from the correct codeword but at least $t + 1$ from every other one, so the nearest-codeword decision is unambiguous.\n\nOption (a) $t + 1$ is the *detection* condition, which is why it is the common distractor.",
+      "key_points": [
+        "Detect $s$ errors: $d_{\\min} \\geq s + 1$",
+        "Correct $t$ errors: $d_{\\min} \\geq 2t + 1$",
+        "Correction needs the received word to stay nearest to the original codeword",
+        "$t + 1$ is the detection condition, not correction"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "c",
+      "solution": "In Go-Back-N the sender window must be at most one less than the sequence-number space, otherwise the receiver cannot distinguish a retransmitted frame from a brand-new one:\n\n$$W_{\\max} = 2^{m} - 1$$\n\nWith $m = 5$:\n\n$$W_{\\max} = 2^{5} - 1 = 32 - 1 = 31$$\n\n**Result: 31 frames.**\n\nOption (d) 32 is the full sequence-number space $2^m$, which is exactly the unsafe value. Option (b) 16 is $2^{m-1}$, the limit that applies to **Selective Repeat**, where both sender and receiver windows must fit within half the sequence space.",
+      "key_points": [
+        "Go-Back-N: $W_{\\max} = 2^m - 1$",
+        "$m = 5 \\Rightarrow W_{\\max} = 31$",
+        "Selective Repeat uses $2^{m-1}$ instead",
+        "Using the full $2^m$ makes retransmissions ambiguous"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "d",
+      "solution": "Slotted ALOHA forces every station to begin transmission only at slot boundaries, which halves the vulnerable period from $2T_{\\text{fr}}$ to $T_{\\text{fr}}$. The throughput becomes:\n\n$$S = G e^{-G}$$\n\nThis is maximised at $G = 1$:\n\n$$S_{\\max} = 1 \\times e^{-1} \\approx 0.368$$\n\n**Result: 36.8%.**\n\nThis is exactly twice the throughput of Pure ALOHA, whose throughput is $S = G e^{-2G}$, maximised at $G = 0.5$ giving $S_{\\max} \\approx 0.184$ (18.4%) — which is option (a), the standard distractor.",
+      "key_points": [
+        "Slotted ALOHA: $S = Ge^{-G}$, maximum at $G = 1$",
+        "$S_{\\max} = e^{-1} \\approx 36.8\\%$",
+        "Pure ALOHA: $S = Ge^{-2G}$, maximum $\\approx 18.4\\%$",
+        "Slotting halves the vulnerable time and doubles throughput"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "a",
+      "solution": "A $/28$ mask leaves $32 - 28 = 4$ host bits, so each block holds $2^4 = 16$ addresses and block boundaries in the last octet fall at multiples of 16: 0, 16, 32, 48, 64, 80, ...\n\nFor the last octet 75:\n\n$$\\lfloor 75 / 16 \\rfloor = 4$$\n\n$$4 \\times 16 = 64$$\n\n**Result: network address = 192.168.20.64.**\n\nThe block runs from **192.168.20.64** to **192.168.20.79**, so the broadcast address is 192.168.20.79 and the usable hosts are .65 to .78 (14 hosts).\n\nOption (d) 192.168.20.80 is the *next* block's network address — a common off-by-one slip.",
+      "key_points": [
+        "$/28 \\Rightarrow$ block size $2^4 = 16$ addresses",
+        "$\\lfloor 75/16 \\rfloor \\times 16 = 64$",
+        "Network = 192.168.20.64, broadcast = 192.168.20.79",
+        "14 usable hosts per /28 block"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "a",
+      "solution": "ICMP is a **network-layer** protocol, but it has no delivery mechanism of its own. Every ICMP message is encapsulated in the data field of an **IP datagram**, carried with protocol number 1.\n\nThis is why ICMP is described as a *companion* to IP rather than a higher-layer protocol: it reports problems about IP delivery (destination unreachable, time exceeded, redirect) while itself depending on IP to be delivered.\n\n**Why the others are wrong:** ICMP never rides directly in an Ethernet frame — that would skip the network layer entirely. It does not use TCP or UDP, because those are transport-layer protocols that sit *above* IP; placing ICMP inside them would make error reporting depend on the very delivery path that may have failed.",
+      "key_points": [
+        "ICMP messages are encapsulated in IP datagrams (protocol number 1)",
+        "ICMP is a network-layer companion to IP, not a transport protocol",
+        "It reports IP delivery errors: unreachable, time exceeded, redirect",
+        "It does not use TCP or UDP"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "d",
+      "solution": "The **token bucket** accumulates tokens at a fixed rate while the host is idle. A host that has saved up $n$ tokens may then send a burst of $n$ packets at once, so idle capacity is not wasted.\n\n| Algorithm | Output pattern | Burst allowed? |\n|---|---|---|\n| Leaky bucket | Strictly constant rate | No |\n| Token bucket | Variable, bounded by tokens held | Yes |\n\nThe **leaky bucket** smooths traffic to a strictly constant rate and discards anything that overflows the bucket, so capacity saved during idle periods is lost permanently.\n\nOption (b) choke packet is a *congestion control* feedback mechanism, not a shaper; option (c) sliding window is a flow control mechanism at the data link and transport layers.",
+      "key_points": [
+        "Token bucket accumulates tokens when idle and permits bursts",
+        "Leaky bucket enforces a strictly constant output rate",
+        "Leaky bucket loses unused idle capacity; token bucket saves it",
+        "Choke packets and sliding windows are not traffic shapers"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "The TCP header is **20 bytes** when no options are present, and can grow to 60 bytes when options are included.\n\nThe 4-bit *header length* (HLEN) field stores the length in 32-bit words:\n\n$$5 \\times 4 = 20 \\text{ bytes (minimum)}$$\n\n$$15 \\times 4 = 60 \\text{ bytes (maximum)}$$\n\n**Result: 20 bytes.**\n\nOption (a) 8 bytes is the **UDP** header size, which is fixed — UDP has only four fields (source port, destination port, length, checksum) of 2 bytes each. Option (d) 40 bytes is the fixed IPv6 header size.",
+      "key_points": [
+        "TCP header: 20 bytes minimum, 60 bytes maximum",
+        "HLEN field counts 32-bit words, range 5 to 15",
+        "UDP header is a fixed 8 bytes",
+        "IPv6 header is a fixed 40 bytes"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "b",
+      "solution": "SMTP (Simple Mail Transfer Protocol) listens on **TCP port 25** and is used to relay mail from a client to its mail server and between mail servers.\n\n| Protocol | Well-known port |\n|---|---|\n| FTP | 20 (data), 21 (control) |\n| SMTP | 25 |\n| DNS | 53 |\n| HTTP | 80 |\n| POP3 | 110 |\n| HTTPS | 443 |\n\nNote that SMTP only *pushes* mail towards the destination server. Retrieving mail from a mailbox requires a pull protocol such as POP3 (port 110) or IMAP (port 143).",
+      "key_points": [
+        "SMTP uses TCP port 25",
+        "FTP uses 20/21, DNS 53, HTTP 80, HTTPS 443",
+        "SMTP pushes mail; POP3/IMAP pull mail from the mailbox",
+        "Well-known ports are in the range 0 to 1023"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "c",
+      "solution": "An **A record** (address record) maps a host name to a 32-bit IPv4 address — this is the most common DNS lookup performed on the Internet.\n\n| Record type | Maps |\n|---|---|\n| **A** | Name $\\rightarrow$ IPv4 address |\n| AAAA | Name $\\rightarrow$ IPv6 address |\n| MX | Domain $\\rightarrow$ mail exchanger |\n| CNAME | Alias $\\rightarrow$ canonical name |\n| PTR | IP address $\\rightarrow$ name (reverse lookup) |\n| NS | Domain $\\rightarrow$ authoritative name server |\n\nOption (d) PTR performs the *reverse* mapping and is used in reverse-lookup zones; option (b) CNAME maps one name to another name, never directly to an address.",
+      "key_points": [
+        "A record maps a host name to an IPv4 address",
+        "AAAA record is the IPv6 equivalent",
+        "PTR performs the reverse mapping (address to name)",
+        "CNAME maps an alias to another name, not to an address"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### (i) The five components of a data communication system [3]\n\n1. **Message** — the information to be communicated. It may be text, numbers, pictures, audio or video.\n2. **Sender** — the device that originates and transmits the message: a computer, telephone, video camera and so on.\n3. **Receiver** — the device that accepts the message from the medium.\n4. **Transmission medium** — the physical path that carries the message from sender to receiver: twisted pair cable, coaxial cable, optical fibre, or free space for radio waves.\n5. **Protocol** — the set of rules that governs the communication. It defines *what* is communicated, *how* it is communicated and *when*. Without an agreed protocol two physically connected devices still cannot understand one another, just as two people who share no common language cannot converse.\n\n#### (ii) The four fundamental characteristics [2]\n\n| Characteristic | Meaning |\n|---|---|\n| **Delivery** | The data must reach the correct destination, and only the intended destination. |\n| **Accuracy** | The data must arrive without alteration. Data corrupted in transit and left uncorrected is unusable. |\n| **Timeliness** | The data must arrive in time. For audio and video this means real-time delivery, in the same order it was produced and without significant delay. |\n| **Jitter** | The variation in packet arrival time must be small and uniform. Uneven delays between packets of a video stream produce visibly uneven playback even when every packet eventually arrives. |\n\nTogether these four properties define the **effectiveness** of a data communication system. A system can deliver every bit accurately and still be ineffective if it does so too late or with uneven spacing.",
+      "key_points": [
+        "Five components: message, sender, receiver, transmission medium, protocol",
+        "A protocol is as essential as the physical connection itself",
+        "Four characteristics: delivery, accuracy, timeliness, jitter",
+        "Jitter is the variation in arrival time, critical for audio and video"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "#### (i) Shannon's channel capacity formula [2]\n\n$$C = B \\log_2 (1 + \\text{SNR})$$\n\nWhere:\n\n- $C$ — the maximum channel capacity in bits per second\n- $B$ — the bandwidth of the channel in hertz\n- $\\text{SNR}$ — the signal-to-noise **power ratio**, expressed as a plain ratio and not in decibels\n\nShannon's formula gives the theoretical **upper limit** on the data rate of a *noisy* channel. Importantly it says nothing about how many signal levels are needed — it only states the ceiling that no coding scheme can exceed.\n\n#### (ii) Numerical [3]\n\nGiven $B = 3$ kHz and $\\text{SNR} = 1023$:\n\n$$C = 3000 \\times \\log_2 (1 + 1023)$$\n\n$$C = 3000 \\times \\log_2 1024$$\n\nSince $1024 = 2^{10}$, we have $\\log_2 1024 = 10$:\n\n$$C = 3000 \\times 10 = 30000 \\text{ bps}$$\n\n**Channel capacity $= 30$ kbps.**\n\nNow apply Nyquist's formula to find how many signal levels are needed to actually reach this rate:\n\n$$C = 2B \\log_2 L$$\n\n$$30000 = 2 \\times 3000 \\times \\log_2 L$$\n\n$$\\log_2 L = \\frac{30000}{6000} = 5$$\n\n$$L = 2^5 = 32$$\n\n**Result: capacity $= 30$ kbps, requiring $L = 32$ signal levels.**\n\nThis pairing of the two formulas is the standard method: **Shannon** fixes the achievable rate, then **Nyquist** tells you the signalling scheme needed to reach it.",
+      "key_points": [
+        "Shannon: $C = B \\log_2(1 + \\text{SNR})$ for a noisy channel",
+        "SNR is a power ratio, not decibels",
+        "$C = 3000 \\times \\log_2 1024 = 30$ kbps",
+        "Nyquist then gives $L = 32$ signal levels",
+        "Shannon sets the limit, Nyquist gives the signalling scheme"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "The **checksum** detects errors by sending the complement of the sum of all data blocks. The receiver re-adds everything including the checksum and expects a result of zero.\n\n#### At the sender\n\n1. Divide the data into equal-sized blocks of $n$ bits each.\n2. Add all the blocks using **one's complement arithmetic** — any carry out of the leftmost bit is wrapped around and added back into the rightmost bit.\n3. Complement the final sum. The result is the **checksum**.\n4. Transmit the data blocks together with the checksum.\n\n#### At the receiver\n\n1. Divide the received bits into the same equal-sized blocks, now including the checksum.\n2. Add all blocks using one's complement arithmetic.\n3. Complement the result. If it is **all zeros** the data is accepted; otherwise it is discarded.\n\n#### Worked example\n\nTake the two 8-bit blocks **10101001** and **00111001**.\n\n**Step 1 — sender adds the blocks:**\n\n$$10101001 + 00111001 = 11100010$$\n\n**Step 2 — sender complements the sum to get the checksum:**\n\n$$\\overline{11100010} = 00011101$$\n\nThe sender transmits **10101001 00111001 00011101**.\n\n**Step 3 — receiver adds all three blocks:**\n\n$$10101001 + 00111001 = 11100010$$\n\n$$11100010 + 00011101 = 11111111$$\n\n**Step 4 — receiver complements the result:**\n\n$$\\overline{11111111} = 00000000$$\n\nThe complement is all zeros, so the receiver **accepts** the data.\n\nIf any bit had been corrupted in transit, the final complement would be non-zero and the block would be rejected.\n\n#### Strengths and weakness\n\nThe checksum is simple, cheap and easy to implement in software, which is why it is used in the IP, TCP and UDP headers. It is however weaker than CRC: because addition is commutative, errors that cancel each other out in the sum — for example two bits flipped in opposite directions in different blocks — pass undetected.",
+      "key_points": [
+        "Sender adds blocks in one's complement arithmetic and sends the complement as checksum",
+        "Receiver adds everything including the checksum; all-zero complement means no error",
+        "Example: $10101001 + 00111001 = 11100010$, checksum $= 00011101$",
+        "Receiver total $11111111$, complement $00000000 \\Rightarrow$ accepted",
+        "Weaker than CRC — cancelling errors escape detection"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "Given the host address **172.20.130.45/22**.\n\n#### (i) Subnet mask\n\nA $/22$ prefix sets the first 22 bits to 1:\n\n$$11111111 . 11111111 . 11111100 . 00000000$$\n\n**Mask = 255.255.252.0**\n\n#### (ii) Network address\n\nThe number of host bits is $32 - 22 = 10$. The block size measured in the **third octet** is:\n\n$$256 - 252 = 4$$\n\nSo block boundaries in the third octet fall at multiples of 4: 0, 4, 8, ... 128, 132, ...\n\nFor the given third octet 130:\n\n$$\\lfloor 130 / 4 \\rfloor = 32$$\n\n$$32 \\times 4 = 128$$\n\n**Network address = 172.20.128.0**\n\n#### (iii) Broadcast address\n\nThe block spans third octets 128 through 131, with all host bits set to 1:\n\n**Broadcast address = 172.20.131.255**\n\n#### (iv) First and last usable host addresses\n\n- First usable host: **172.20.128.1**\n- Last usable host: **172.20.131.254**\n\n#### (v) Total number of usable hosts\n\n$$2^{10} - 2 = 1024 - 2 = 1022$$\n\nTwo addresses are subtracted because the all-zeros host address identifies the network and the all-ones host address is the broadcast address.\n\n**Result: 1022 usable hosts.**\n\n#### Summary\n\n| Field | Value |\n|---|---|\n| Subnet mask | 255.255.252.0 |\n| Network address | 172.20.128.0 |\n| Broadcast address | 172.20.131.255 |\n| First usable host | 172.20.128.1 |\n| Last usable host | 172.20.131.254 |\n| Usable hosts | 1022 |",
+      "key_points": [
+        "$/22 \\Rightarrow$ mask 255.255.252.0, block size 4 in the third octet",
+        "Network address = 172.20.128.0, broadcast = 172.20.131.255",
+        "Usable range 172.20.128.1 to 172.20.131.254",
+        "Usable hosts $= 2^{10} - 2 = 1022$",
+        "Subtract 2 for the network and broadcast addresses"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "Both algorithms are **traffic shaping** techniques used to regulate the rate at which a host injects packets into the network, improving Quality of Service.\n\n#### Leaky bucket\n\nThe analogy is a bucket with a small hole in the bottom. However fast water is poured in, it leaks out at a **constant rate**. If the bucket overflows, the excess water is lost.\n\n```\n  bursty input\n   | | | | |\n   v v v v v\n  +-----------+\n  |  bucket   |   <- overflow is discarded\n  |  (queue)  |\n  +-----\\-/---+\n         |        <- fixed-rate hole\n         v\n   constant output\n```\n\n**Implementation:** a finite queue. If a packet arrives when the queue is full it is discarded. The interface sends exactly one packet per clock tick.\n\n#### Token bucket\n\nTokens are generated into a bucket at a fixed rate $r$, up to a maximum capacity $b$. To send a packet, the host must **remove a token**. If no token is available the packet waits.\n\n```\n  tokens added at rate r\n         |\n         v\n  +-------------+\n  | bucket of   |  capacity b tokens\n  | tokens      |\n  +------|------+\n         |  (one token consumed per packet)\n         v\n  packets ---> output (burst allowed)\n```\n\nBecause tokens accumulate while the host is idle, a host that has been silent may transmit a **burst** of up to $b$ packets at once. The maximum burst duration $S$ satisfies:\n\n$$S = \\frac{b}{M - r}$$\n\nwhere $M$ is the maximum output rate of the interface.\n\n#### Comparison\n\n| Parameter | Leaky bucket | Token bucket |\n|---|---|---|\n| Output rate | Strictly constant | Variable, bounded by tokens |\n| Bursts | Not permitted | Permitted up to bucket capacity |\n| Idle capacity | Lost permanently | Saved as tokens |\n| On overflow | **Packets** are discarded | **Tokens** are discarded, never packets |\n| Suitability | Smoothing a bursty source | Sources needing occasional bursts |\n\n**Key distinction:** when a leaky bucket is full it throws away *packets*; when a token bucket is full it throws away *tokens*. The token bucket therefore never loses data merely because the host was idle, which makes it the more flexible of the two.",
+      "key_points": [
+        "Leaky bucket produces a strictly constant output rate and discards overflow packets",
+        "Token bucket accumulates tokens while idle and permits bursts",
+        "Token bucket discards tokens on overflow, never packets",
+        "Maximum burst duration $S = b / (M - r)$",
+        "Both are traffic shaping techniques used to improve QoS"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) The OSI reference model [8]\n\nThe **Open Systems Interconnection** model, developed by ISO, is a seven-layer architecture that allows communication between dissimilar systems. Each layer uses the services of the layer below it and provides services to the layer above.\n\n```\n  +---------------------+\n  | 7. Application      |  <- user services\n  +---------------------+\n  | 6. Presentation     |  <- translation, encryption, compression\n  +---------------------+\n  | 5. Session          |  <- dialog control, synchronisation\n  +---------------------+\n  | 4. Transport        |  <- process-to-process delivery\n  +---------------------+\n  | 3. Network          |  <- source-to-destination delivery\n  +---------------------+\n  | 2. Data Link        |  <- hop-to-hop delivery, framing\n  +---------------------+\n  | 1. Physical         |  <- bits over the medium\n  +---------------------+\n```\n\n**1. Physical layer** — transmits individual bits over the medium. It defines the mechanical and electrical specifications: voltage levels, bit duration, data rate, transmission mode (simplex, half-duplex, full-duplex), and the physical topology.\n\n**2. Data link layer** — turns the raw bit stream into a reliable link between two *adjacent* nodes. Its functions are framing, physical (MAC) addressing, flow control, error control through ARQ, and access control when several devices share one link.\n\n**3. Network layer** — responsible for source-to-destination delivery across multiple networks. Its two key functions are **logical addressing** (IP addresses) and **routing** — choosing the path a packet takes through intermediate routers.\n\n**4. Transport layer** — provides **process-to-process** delivery of the entire message. It performs service-point (port) addressing, segmentation and reassembly, connection control, end-to-end flow control and end-to-end error control.\n\n**5. Session layer** — the network dialog controller. It establishes, maintains and synchronises the interaction between communicating systems, adding checkpoints into the data stream so that a long transfer can resume from the last checkpoint after a crash.\n\n**6. Presentation layer** — concerned with the *syntax and semantics* of the information. It performs translation between different data representations, encryption for privacy, and compression to reduce the bits transmitted.\n\n**7. Application layer** — provides the actual services to the user: mail services, file transfer and access, remote login and directory services.\n\n**Data unit per layer:**\n\n| Layer | Data unit |\n|---|---|\n| Application, Presentation, Session | Message / Data |\n| Transport | Segment (TCP) or Datagram (UDP) |\n| Network | Packet / Datagram |\n| Data link | Frame |\n| Physical | Bit |\n\n#### (b) OSI model compared with the TCP/IP protocol suite [4]\n\n| Parameter | OSI model | TCP/IP suite |\n|---|---|---|\n| Number of layers | 7 | 4 (or 5 in the modern description) |\n| Development | Model defined first, protocols later | Protocols defined first, model described afterwards |\n| Session and presentation | Separate dedicated layers | Merged into the application layer |\n| Network layer | Supports connectionless and connection-oriented | Connectionless only (IP) |\n| Transport layer | Connection-oriented | Both TCP (connection-oriented) and UDP (connectionless) |\n| Dependence | Protocol independent, a general model | Protocol dependent, built around TCP and IP |\n| Practical use | Mainly a reference and teaching model | The model the Internet actually runs on |\n\n**Layer correspondence:**\n\n```\n  OSI                     TCP/IP\n  ---------------------   ----------------\n  Application  |\n  Presentation |------->  Application\n  Session      |\n  Transport     ------->  Transport\n  Network       ------->  Internet\n  Data Link    |------->  Network Access\n  Physical     |\n```\n\n#### (c) LAN, MAN and WAN [3]\n\n| Parameter | LAN | MAN | WAN |\n|---|---|---|---|\n| Full form | Local Area Network | Metropolitan Area Network | Wide Area Network |\n| Coverage | A room, building or campus (up to a few km) | A city (up to about 50 km) | A country or the globe |\n| Ownership | Private, owned by a single organisation | Private or public | Usually public, or a collection of networks |\n| Data rate | Highest (100 Mbps to 10 Gbps) | Moderate | Lowest of the three |\n| Propagation delay | Short | Moderate | Long |\n| Error rate | Lowest | Moderate | Highest |\n| Example | Office Ethernet network | Cable TV network, a city-wide fibre network | The Internet, a bank's inter-city network |",
+      "key_points": [
+        "OSI has 7 layers: physical, data link, network, transport, session, presentation, application",
+        "Data link gives hop-to-hop delivery; network gives source-to-destination; transport gives process-to-process",
+        "TCP/IP merges session and presentation into the application layer",
+        "OSI is protocol-independent and mainly a reference; TCP/IP is what the Internet runs on",
+        "LAN, MAN and WAN differ in coverage, ownership, data rate and error rate"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Classification of transmission media [6]\n\n```\n            Transmission media\n                   |\n        +----------+----------+\n        |                     |\n    Guided                Unguided\n   (wired)               (wireless)\n        |                     |\n  +-----+-----+       +-------+-------+\n  |     |     |       |       |       |\n Twisted Coax Fibre  Radio  Micro-  Infra-\n  pair                      wave     red\n```\n\n**Guided media** provide a physical conductor that directs the signal along a path. **Unguided media** transport electromagnetic waves through free space without a physical conductor.\n\n**Comparison of the three guided media:**\n\n| Parameter | Twisted pair | Coaxial cable | Optical fibre |\n|---|---|---|---|\n| Signal carried | Electrical | Electrical | Light |\n| Bandwidth | Low (up to ~100 MHz) | Moderate (up to ~750 MHz) | Very high (~2 GHz and beyond) |\n| Attenuation | High — repeaters every 2-3 km | Moderate — repeaters every 1-9 km | Very low — repeaters every 50 km or more |\n| Noise immunity (EMI) | Poor, improved by twisting and shielding | Better, due to the outer conductor | Immune — light is unaffected by EMI |\n| Security | Easily tapped | Can be tapped | Very difficult to tap undetected |\n| Weight and size | Light, thin | Heavier, thicker | Lightest, thinnest |\n| Cost | Lowest | Moderate | Highest (cable and terminating equipment) |\n| Installation | Easiest | Moderate | Skilled splicing required |\n| Typical application | Telephone lines, LAN cabling (Cat 5e/6) | Cable TV, traditional Ethernet, antenna feeds | Backbone networks, submarine cables, FTTH |\n\n#### (b) Multiplexing techniques [6]\n\n**Multiplexing** allows several low-capacity channels to share one high-capacity link.\n\n**1. FDM — Frequency Division Multiplexing (analog)**\n\nThe available bandwidth of the link is divided into frequency bands and each signal is modulated onto a different carrier frequency. The channels are separated by unused **guard bands** that prevent overlap.\n\n```\n  freq\n   ^\n   |  [ ch3 ]\n   |  (guard band)\n   |  [ ch2 ]\n   |  (guard band)\n   |  [ ch1 ]\n   +-----------------> time\n```\n\nAll channels transmit **simultaneously**, each occupying its own slice of the frequency spectrum. Used in radio and television broadcasting, and in the first-generation telephone system.\n\n**2. TDM — Time Division Multiplexing (digital)**\n\nThe entire bandwidth is given to each channel in turn, for a short **time slot**. Slots from the different channels are interleaved to form a frame.\n\n```\n  channels\n   ^\n   |  ch1 ch2 ch3 ch1 ch2 ch3\n   |  +--+--+--+--+--+--+\n   |  |  |  |  |  |  |  |\n   +--+--+--+--+--+--+--+---> time\n      |<-- 1 frame -->|\n```\n\n- **Synchronous TDM** gives every channel a slot in every frame, whether or not it has data — empty slots waste capacity.\n- **Statistical (asynchronous) TDM** allocates slots only to channels that actually have data, so each slot must carry an address. It is more efficient but more complex.\n\n**3. WDM — Wavelength Division Multiplexing (optical)**\n\nConceptually identical to FDM, but applied to **light** travelling in an optical fibre. Several optical beams of different wavelengths are combined by a prism or diffraction grating at the sender and split apart again at the receiver.\n\n```\n  lambda1 -->\\                     /--> lambda1\n  lambda2 --->| prism ==fibre== prism |---> lambda2\n  lambda3 -->/                     \\--> lambda3\n```\n\nWDM is what makes the enormous capacity of modern fibre backbones usable — a single fibre carries dozens of independent wavelengths at once.\n\n#### (c) Synchronous TDM numerical [3]\n\nGiven: 4 channels, each $1$ Mbps. Each frame carries **1 byte (8 bits)** per channel plus **1 framing bit**.\n\n**Step 1 — frame rate.** Each channel contributes 8 bits per frame, so the number of frames per second is:\n\n$$f = \\frac{1 \\times 10^{6}}{8} = 125000 \\text{ frames/s}$$\n\n**Step 2 — frame duration.**\n\n$$T = \\frac{1}{125000} = 8 \\times 10^{-6} \\text{ s} = 8\\ \\mu\\text{s}$$\n\n**Step 3 — frame size.**\n\n$$\\text{size} = (4 \\times 8) + 1 = 33 \\text{ bits}$$\n\n**Step 4 — output link rate.**\n\n$$R = 33 \\times 125000 = 4125000 \\text{ bps}$$\n\n**Result: frame rate $= 125$ kframes/s, frame duration $= 8\\ \\mu$s, link rate $= 4.125$ Mbps.**\n\nNote the link rate exceeds $4 \\times 1 = 4$ Mbps because of the framing-bit overhead of $125$ kbps.",
+      "key_points": [
+        "Media split into guided (twisted pair, coax, fibre) and unguided (radio, microwave, infrared)",
+        "Fibre has the highest bandwidth, lowest attenuation and total EMI immunity, at the highest cost",
+        "FDM shares frequency, TDM shares time, WDM is FDM applied to light in fibre",
+        "Frame rate $= 10^6/8 = 125$ kframes/s, frame duration $8\\ \\mu$s",
+        "Link rate $= 33 \\times 125000 = 4.125$ Mbps, above 4 Mbps due to framing overhead"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) Hamming code for the dataword 1011001 [8]\n\n**Step 1 — number of redundant bits.**\n\nWith $m = 7$ data bits, the number of redundancy bits $r$ must satisfy:\n\n$$2^{r} \\geq m + r + 1$$\n\nTrying $r = 3$: $2^3 = 8$ but $7 + 3 + 1 = 11$, so $8 \\geq 11$ is **false**.\n\nTrying $r = 4$: $2^4 = 16$ and $7 + 4 + 1 = 12$, so $16 \\geq 12$ is **true**.\n\n**Therefore $r = 4$**, and the codeword is $7 + 4 = 11$ bits long.\n\n**Step 2 — place the bits.**\n\nRedundant bits occupy the positions that are powers of two: 1, 2, 4 and 8. The data bits fill the remaining positions in order.\n\n| Position | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Bit | $P_1$ | $P_2$ | $d_1$ | $P_4$ | $d_2$ | $d_3$ | $d_4$ | $P_8$ | $d_5$ | $d_6$ | $d_7$ |\n| Value | ? | ? | 1 | ? | 0 | 1 | 1 | ? | 0 | 0 | 1 |\n\n(The dataword $1011001$ is read as $d_1 d_2 d_3 d_4 d_5 d_6 d_7 = 1, 0, 1, 1, 0, 0, 1$.)\n\n**Step 3 — compute each parity bit using even parity.**\n\nEach parity bit checks the positions whose binary representation contains its own bit.\n\n$P_1$ checks positions 1, 3, 5, 7, 9, 11. Data bits there are $1, 0, 1, 0, 1$:\n\n$$1 \\oplus 0 \\oplus 1 \\oplus 0 \\oplus 1 = 1 \\quad\\Rightarrow\\quad P_1 = 1$$\n\n$P_2$ checks positions 2, 3, 6, 7, 10, 11. Data bits there are $1, 1, 1, 0, 1$:\n\n$$1 \\oplus 1 \\oplus 1 \\oplus 0 \\oplus 1 = 0 \\quad\\Rightarrow\\quad P_2 = 0$$\n\n$P_4$ checks positions 4, 5, 6, 7. Data bits there are $0, 1, 1$:\n\n$$0 \\oplus 1 \\oplus 1 = 0 \\quad\\Rightarrow\\quad P_4 = 0$$\n\n$P_8$ checks positions 8, 9, 10, 11. Data bits there are $0, 0, 1$:\n\n$$0 \\oplus 0 \\oplus 1 = 1 \\quad\\Rightarrow\\quad P_8 = 1$$\n\n**Step 4 — assemble the codeword.**\n\n| Position | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Value | 1 | 0 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 1 |\n\n**Result: the transmitted codeword is $10100111001$.**\n\n**Verification (all parity groups must be even):**\n\n| Parity bit | Positions checked | Values | Sum | Even? |\n|---|---|---|---|---|\n| $P_1$ | 1, 3, 5, 7, 9, 11 | 1,1,0,1,0,1 | 4 | Yes |\n| $P_2$ | 2, 3, 6, 7, 10, 11 | 0,1,1,1,0,1 | 4 | Yes |\n| $P_4$ | 4, 5, 6, 7 | 0,0,1,1 | 2 | Yes |\n| $P_8$ | 8, 9, 10, 11 | 1,0,0,1 | 2 | Yes |\n\nAt the receiver the same four checks are recomputed. If every check passes, the syndrome is $0000$ and the codeword is accepted. If a single bit has been corrupted, the syndrome read as a binary number $P_8 P_4 P_2 P_1$ gives exactly the **position** of the erroneous bit, which is then simply inverted.\n\n#### (b) Comparison of the three ARQ protocols [7]\n\n| Parameter | Stop-and-Wait ARQ | Go-Back-N ARQ | Selective Repeat ARQ |\n|---|---|---|---|\n| Sender window | 1 | $2^{m} - 1$ | $2^{m-1}$ |\n| Receiver window | 1 | 1 | $2^{m-1}$ |\n| Frames in transit | One at a time | Multiple | Multiple |\n| On a lost or damaged frame | Retransmit that one frame | Retransmit the frame **and all frames after it** | Retransmit **only** the damaged frame |\n| Out-of-order frames | Not possible | Discarded by the receiver | Buffered by the receiver |\n| Acknowledgement | Individual ACK per frame | Cumulative ACK | Individual ACK per frame, plus NAK |\n| Receiver buffering | Minimal | Minimal | Large — must store out-of-order frames |\n| Sorting at receiver | Not needed | Not needed | Required |\n| Complexity | Simplest | Moderate | Most complex |\n| Bandwidth efficiency | Poorest | Moderate | Best |\n| Best suited to | Short, low-delay links | Links with a low error rate | Noisy links where retransmission is costly |\n\n**Efficiency.** For Stop-and-Wait the efficiency is:\n\n$$\\eta = \\frac{1}{1 + 2a} \\quad \\text{where} \\quad a = \\frac{T_{p}}{T_{t}}$$\n\nFor the sliding-window protocols with window size $N$:\n\n$$\\eta = \\frac{N}{1 + 2a}$$\n\nbounded above by 1. This is why Stop-and-Wait performs so badly on long, fast links — when $a$ is large the sender spends almost all its time waiting.\n\n**Window size constraints.** Go-Back-N allows $2^m - 1$ because the receiver window is 1 and only the ambiguity between a retransmitted frame and a new one must be avoided. Selective Repeat needs the tighter bound $2^{m-1}$ because its receiver window is also large, and the sender and receiver windows must not overlap in a way that lets a retransmitted frame be mistaken for a new frame with the same sequence number.",
+      "key_points": [
+        "$2^r \\geq m + r + 1$ gives $r = 4$ redundant bits for 7 data bits",
+        "Parity bits sit at positions 1, 2, 4, 8; data fills the rest",
+        "Final codeword for 1011001 is **10100111001**",
+        "The syndrome $P_8P_4P_2P_1$ directly gives the position of a single-bit error",
+        "Go-Back-N window $= 2^m - 1$; Selective Repeat window $= 2^{m-1}$",
+        "Efficiency $\\eta = N/(1 + 2a)$ where $a = T_p/T_t$"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Sub-block design for 203.16.48.0/20 [9]\n\n**Step 1 — the granted block.**\n\nA $/20$ prefix leaves $32 - 20 = 12$ host bits:\n\n$$N = 2^{12} = 4096 \\text{ addresses}$$\n\nThe block runs from **203.16.48.0** to **203.16.63.255**.\n\n**Step 2 — Group 1: 2 customers, 1024 addresses each.**\n\nEach customer needs $1024 = 2^{10}$ addresses, so the prefix is $32 - 10 = /22$.\n\n| Customer | Block | First address | Last address |\n|---|---|---|---|\n| 1 | 203.16.48.0/22 | 203.16.48.0 | 203.16.51.255 |\n| 2 | 203.16.52.0/22 | 203.16.52.0 | 203.16.55.255 |\n\nGroup 1 total: $2 \\times 1024 = 2048$ addresses, spanning 203.16.48.0 to 203.16.55.255.\n\n**Step 3 — Group 2: 4 customers, 256 addresses each.**\n\nEach customer needs $256 = 2^{8}$ addresses, so the prefix is $32 - 8 = /24$. Allocation continues from 203.16.56.0.\n\n| Customer | Block | First address | Last address |\n|---|---|---|---|\n| 1 | 203.16.56.0/24 | 203.16.56.0 | 203.16.56.255 |\n| 2 | 203.16.57.0/24 | 203.16.57.0 | 203.16.57.255 |\n| 3 | 203.16.58.0/24 | 203.16.58.0 | 203.16.58.255 |\n| 4 | 203.16.59.0/24 | 203.16.59.0 | 203.16.59.255 |\n\nGroup 2 total: $4 \\times 256 = 1024$ addresses, spanning 203.16.56.0 to 203.16.59.255.\n\n**Step 4 — Group 3: 8 customers, 64 addresses each.**\n\nEach customer needs $64 = 2^{6}$ addresses, so the prefix is $32 - 6 = /26$. Allocation continues from 203.16.60.0.\n\n| Customer | Block | First address | Last address |\n|---|---|---|---|\n| 1 | 203.16.60.0/26 | 203.16.60.0 | 203.16.60.63 |\n| 2 | 203.16.60.64/26 | 203.16.60.64 | 203.16.60.127 |\n| 3 | 203.16.60.128/26 | 203.16.60.128 | 203.16.60.191 |\n| 4 | 203.16.60.192/26 | 203.16.60.192 | 203.16.60.255 |\n| 5 | 203.16.61.0/26 | 203.16.61.0 | 203.16.61.63 |\n| 6 | 203.16.61.64/26 | 203.16.61.64 | 203.16.61.127 |\n| 7 | 203.16.61.128/26 | 203.16.61.128 | 203.16.61.191 |\n| 8 | 203.16.61.192/26 | 203.16.61.192 | 203.16.61.255 |\n\nGroup 3 total: $8 \\times 64 = 512$ addresses, spanning 203.16.60.0 to 203.16.61.255.\n\n**Step 5 — addresses remaining.**\n\n$$\\text{Allocated} = 2048 + 1024 + 512 = 3584$$\n\n$$\\text{Remaining} = 4096 - 3584 = 512$$\n\nThe unallocated addresses run from **203.16.62.0 to 203.16.63.255**, which is exactly the block **203.16.62.0/23**.\n\n**Summary:**\n\n| Group | Customers | Addresses each | Prefix | Range | Total |\n|---|---|---|---|---|---|\n| 1 | 2 | 1024 | /22 | 203.16.48.0 - 203.16.55.255 | 2048 |\n| 2 | 4 | 256 | /24 | 203.16.56.0 - 203.16.59.255 | 1024 |\n| 3 | 8 | 64 | /26 | 203.16.60.0 - 203.16.61.255 | 512 |\n| Unused | — | — | /23 | 203.16.62.0 - 203.16.63.255 | 512 |\n\n**Result: 3584 addresses allocated, 512 addresses remaining as the block 203.16.62.0/23.**\n\nNote the design rule being followed: allocate the **largest blocks first** and keep every block aligned on a boundary that is a multiple of its own size, otherwise the sub-blocks cannot be expressed as valid CIDR prefixes.\n\n#### (b) Distance vector routing compared with link state routing [6]\n\n| Parameter | Distance vector | Link state |\n|---|---|---|\n| What each router knows | Distance and next hop to every destination | The complete topology of the whole network |\n| What is shared | Its entire routing table | Only the state of its own directly connected links |\n| Shared with whom | Only its immediate neighbours | **All** routers, by flooding |\n| When shared | Periodically (e.g. every 30 s) and on change | Only when a link state changes |\n| Algorithm used | Bellman-Ford | Dijkstra's shortest path first |\n| Convergence speed | Slow | Fast |\n| Count-to-infinity problem | Yes — needs split horizon, poison reverse, hold-down timers | No |\n| Bandwidth used | Large periodic updates | Small, infrequent updates |\n| CPU and memory needed | Low | High — must store the full topology and run Dijkstra |\n| Scalability | Suits small networks | Suits large networks, supports hierarchy via areas |\n| Example protocol | **RIP** (Routing Information Protocol) | **OSPF** (Open Shortest Path First) |\n\n**Distance vector** routers learn routes *by rumour* — a router trusts what its neighbour tells it without knowing the topology behind it. This is simple and cheap, but it is also the direct cause of the **count-to-infinity** problem, where a failed route is slowly counted up hop by hop. RIP limits this damage by treating 16 hops as infinity, which also caps the usable network diameter at 15 hops.\n\n**Link state** routers each build an identical map of the network from the flooded link state advertisements, then independently run **Dijkstra's algorithm** to compute their own shortest-path tree. Because every router computes from the same map, loops are avoided and convergence is fast — at the cost of significantly more memory and processing.",
+      "key_points": [
+        "Block $/20 = 4096$ addresses: 203.16.48.0 to 203.16.63.255",
+        "Group 1 uses /22 blocks, Group 2 /24 blocks, Group 3 /26 blocks",
+        "Allocated $= 2048 + 1024 + 512 = 3584$; remaining $= 512$ (203.16.62.0/23)",
+        "Allocate largest blocks first and keep each block size-aligned",
+        "Distance vector = Bellman-Ford, shares the whole table with neighbours (RIP)",
+        "Link state = Dijkstra, floods link states to all routers (OSPF)"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "*(Any three of the following were required; all five are given here for completeness.)*\n\n#### (a) UDP datagram format\n\n**UDP** (User Datagram Protocol) is a connectionless, unreliable transport protocol that adds only process-to-process delivery and an optional checksum on top of IP. Its header is a fixed **8 bytes** arranged as four 16-bit fields:\n\n```\n  0              15 16             31\n  +----------------+----------------+\n  |  Source port   | Destination    |\n  |    (16 bits)   | port (16 bits) |\n  +----------------+----------------+\n  |  Total length  |    Checksum    |\n  |    (16 bits)   |   (16 bits)    |\n  +----------------+----------------+\n  |             Data                |\n  +---------------------------------+\n```\n\n| Field | Size | Purpose |\n|---|---|---|\n| Source port | 16 bits | Port of the sending process |\n| Destination port | 16 bits | Port of the receiving process |\n| Total length | 16 bits | Length of header + data, so $8$ to $65535$ bytes |\n| Checksum | 16 bits | Optional error check over header, data and a pseudo-header |\n\n**Characteristics:** no connection setup, no acknowledgements, no flow control, no congestion control and no reordering. This makes UDP fast and low-overhead, which is why it is used by DNS, DHCP, SNMP, TFTP and real-time audio and video streaming — applications where a late packet is worse than a lost one.\n\n#### (b) TCP congestion control\n\nTCP controls congestion by maintaining a **congestion window** ($cwnd$) in addition to the receiver's advertised window. The amount it may send is:\n\n$$\\text{Send window} = \\min(cwnd,\\ rwnd)$$\n\n**1. Slow start (exponential increase).** $cwnd$ begins at one maximum segment size and **doubles** every round-trip time until it reaches the slow-start threshold $ssthresh$.\n\n**2. Congestion avoidance (additive increase).** Beyond $ssthresh$, $cwnd$ grows by only one MSS per round-trip time, giving linear growth.\n\n**3. Congestion detection (multiplicative decrease).** Congestion is inferred from loss:\n\n| Event | Interpretation | Action |\n|---|---|---|\n| Timeout | Severe congestion | $ssthresh = cwnd/2$, $cwnd = 1$, restart slow start |\n| Three duplicate ACKs | Mild congestion | $ssthresh = cwnd/2$, $cwnd = ssthresh$, continue congestion avoidance (fast recovery) |\n\nThis overall behaviour is called **AIMD** — Additive Increase, Multiplicative Decrease — and it is what keeps the Internet stable: every sender backs off sharply at the first sign of loss and probes back up slowly.\n\n#### (c) DNS\n\nThe **Domain Name System** is a distributed, hierarchical database that maps human-readable domain names to IP addresses. It runs over **UDP port 53** for ordinary queries, falling back to TCP for zone transfers and large responses.\n\n**Hierarchy:**\n\n```\n                  . (root)\n                   |\n     +--------+----+----+--------+\n     |        |         |        |\n    com      org       edu      in     <- top level domains\n     |\n  example                              <- second level domain\n     |\n   www                                 <- host\n```\n\n**Types of name servers:** root servers, top-level domain servers, and authoritative servers for individual zones.\n\n**Resolution methods:**\n\n| Method | Behaviour |\n|---|---|\n| **Recursive** | The client asks its local resolver, which takes full responsibility for chasing the answer and returns only the final result |\n| **Iterative** | Each server returns a *referral* to the next server to ask, and the resolver walks down the hierarchy itself |\n\nIn practice a host makes a *recursive* query to its local DNS resolver, and the resolver then makes *iterative* queries to the root, TLD and authoritative servers. Results are **cached** with a time-to-live value, which is what keeps the overall query load manageable.\n\n#### (d) Firewalls and IP filtering\n\nA **firewall** is a device or software placed between an organisation's internal network and the outside world, which inspects traffic and permits or blocks it according to a security policy.\n\n**Types of firewall:**\n\n| Type | Layer | How it decides |\n|---|---|---|\n| **Packet-filter firewall** | Network / transport | Examines header fields only: source and destination IP address, protocol, source and destination port |\n| **Stateful inspection firewall** | Network / transport | Also tracks the state of each connection, so replies to an outgoing request are recognised |\n| **Proxy (application gateway) firewall** | Application | Inspects the actual message content, e.g. the URL inside an HTTP request |\n\n**IP filtering** is the mechanism used by a packet-filter firewall. The administrator writes a table of rules, each matching on header fields and specifying *accept* or *drop*. For example:\n\n| Rule | Source IP | Dest IP | Protocol | Dest port | Action |\n|---|---|---|---|---|---|\n| 1 | any | 131.34.0.0/16 | TCP | 23 | Deny |\n| 2 | 194.78.20.8 | any | any | any | Deny |\n| 3 | any | 131.34.0.0/16 | TCP | 80 | Allow |\n\nPackets are tested against the rules in order and the first match decides. A packet-filter firewall is fast and cheap but cannot see inside the payload, so it cannot stop an attack carried inside otherwise-legitimate traffic — which is why proxy firewalls are used for that purpose.\n\n#### (e) Token Ring\n\n**Token Ring** (IEEE 802.5) is a LAN technology in which stations are connected in a **logical ring** and the right to transmit is controlled by a special 3-byte frame called the **token**.\n\n**Operation:**\n\n1. A free token circulates continuously around the ring.\n2. A station wishing to transmit **seizes** the token, changes its status bit from *free* to *busy* and appends its data frame.\n3. The frame travels around the ring; each station examines the destination address and passes it on.\n4. The destination station copies the data and sets the *address recognised* and *frame copied* bits.\n5. The frame returns to the **sender**, which removes it from the ring and releases a new free token.\n\n**Token holding time** limits how long any one station may keep the token, which guarantees that every station gets a turn.\n\n| Advantages | Disadvantages |\n|---|---|\n| No collisions — access is deterministic | A single faulty station or break can bring down the ring |\n| Predictable, bounded worst-case access delay | Needs a monitor station to recover lost or duplicated tokens |\n| Performs well under heavy load | Higher latency under light load; more complex than Ethernet |\n| Supports priority through reservation bits | Commercially superseded by switched Ethernet |\n\nToken Ring is the classic example of **controlled access** (specifically token passing), in contrast to the **random access** of ALOHA and CSMA/CD.",
+      "key_points": [
+        "UDP header is a fixed 8 bytes: source port, destination port, length, checksum",
+        "TCP congestion control is AIMD: slow start, congestion avoidance, multiplicative decrease on loss",
+        "DNS is a hierarchical distributed database on UDP port 53, using recursive and iterative resolution",
+        "Packet-filter firewalls apply ordered IP filtering rules on header fields only",
+        "Token Ring (IEEE 802.5) uses token passing for deterministic, collision-free access"
+      ]
+    }
+  }
+}

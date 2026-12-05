@@ -1,0 +1,518 @@
+{
+  "subject_code": "IT502",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "Which layer of the OSI model is responsible for dialog control and synchronisation?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true,
+      "options": [
+        { "key": "a", "text": "Transport layer" },
+        { "key": "b", "text": "Session layer" },
+        { "key": "c", "text": "Network layer" },
+        { "key": "d", "text": "Presentation layer" }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "A channel has a bandwidth of 2 MHz and a signal-to-noise ratio of 255. Using Shannon's formula, the channel capacity is:",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "8 Mbps" },
+        { "key": "b", "text": "2 Mbps" },
+        { "key": "c", "text": "16 Mbps" },
+        { "key": "d", "text": "32 Mbps" }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Which multiplexing technique combines several beams of light of different wavelengths onto a single optical fibre?",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "WDM" },
+        { "key": "b", "text": "FDM" },
+        { "key": "c", "text": "TDM" },
+        { "key": "d", "text": "CDM" }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "In HDLC bit stuffing, the sender inserts a 0 after how many consecutive 1s in the data?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Three" },
+        { "key": "b", "text": "Four" },
+        { "key": "c", "text": "Six" },
+        { "key": "d", "text": "Five" }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "In Selective Repeat ARQ with a 4-bit sequence number field, the maximum sender window size is:",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        { "key": "a", "text": "16" },
+        { "key": "b", "text": "4" },
+        { "key": "c", "text": "15" },
+        { "key": "d", "text": "8" }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "CSMA/CA is the access method used by which IEEE standard?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "IEEE 802.3" },
+        { "key": "b", "text": "IEEE 802.5" },
+        { "key": "c", "text": "IEEE 802.11" },
+        { "key": "d", "text": "IEEE 802.4" }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "The prefix /27 written in dotted decimal subnet mask notation is:",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "255.255.255.192" },
+        { "key": "b", "text": "255.255.255.224" },
+        { "key": "c", "text": "255.255.255.240" },
+        { "key": "d", "text": "255.255.255.248" }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "Which routing protocol uses Dijkstra's shortest path first algorithm?",
+      "marks": 1,
+      "co": "CO4",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "OSPF" },
+        { "key": "b", "text": "RIP" },
+        { "key": "c", "text": "BGP" },
+        { "key": "d", "text": "ARP" }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "The size of the UDP header is:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "8 bytes" },
+        { "key": "b", "text": "20 bytes" },
+        { "key": "c", "text": "16 bytes" },
+        { "key": "d", "text": "40 bytes" }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "A choke packet sent by a congested router back to the source is a technique belonging to:",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "Open-loop congestion control" },
+        { "key": "b", "text": "Closed-loop congestion control" },
+        { "key": "c", "text": "Flow control" },
+        { "key": "d", "text": "Error control" }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "Which application layer protocol uses two separate TCP connections, one for control and one for data?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L1",
+      "options": [
+        { "key": "a", "text": "TFTP" },
+        { "key": "b", "text": "SMTP" },
+        { "key": "c", "text": "FTP" },
+        { "key": "d", "text": "HTTP" }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "HTTPS uses which well-known port number by default?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L2",
+      "options": [
+        { "key": "a", "text": "80" },
+        { "key": "b", "text": "25" },
+        { "key": "c", "text": "110" },
+        { "key": "d", "text": "443" }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "(i) Describe the bus, star, ring and mesh topologies with suitable diagrams. [3]\n(ii) State two advantages of the star topology over the bus topology. [2]",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Explain the functions of a repeater, hub, bridge, switch, router and gateway, stating clearly the OSI layer at which each device operates.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L2"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Explain the working principle of CSMA/CD with a flow diagram, and compare it with CSMA/CA.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L2"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "An organisation has been granted the address block 200.35.80.0/24 and wants to create 4 equal-sized subnets. Determine the subnet mask, and the network address, usable host address range and broadcast address of each subnet.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Compare TCP and UDP with respect to connection setup, reliability, ordering, flow and congestion control, header size, speed and typical applications.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Describe the TCP/IP protocol suite with a neat diagram, naming the important protocols at each layer. [7]\n(b) Explain encapsulation and decapsulation as data moves down and up the protocol stack. [4]\n(c) Differentiate between the Internet, an intranet and an extranet. [4]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Explain space-division switching and time-division switching used in circuit-switched networks, with suitable diagrams. Define a TDM bus. [7]\n(b) Compare circuit switching, message switching and packet switching with respect to path setup, resource reservation, delay, bandwidth efficiency and suitability. [8]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Applying the CRC algorithm, determine the transmitted frame for the dataword 1101001 using the generator polynomial $x^{4} + x + 1$. Show the division at the sender and verify the result at the receiver. [8]\n(b) Explain character-oriented and bit-oriented framing, including byte stuffing and bit stuffing. [4]\n(c) Draw and explain the HDLC frame format. [3]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L3"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) An organisation is granted the address block 201.70.64.0/18. It needs to create:\n- 1 subnet of 8192 addresses\n- 2 subnets of 2048 addresses each\n- 4 subnets of 512 addresses each\nDesign the subnets, giving the prefix, first address and last address of each, and determine how many addresses remain unallocated. [9]\n(b) Explain the purpose and operation of ARP and ICMP, giving one practical example of each. [6]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "Write short notes on any three of the following:\n(a) TCP three-way handshake and connection termination\n(b) SMTP\n(c) HTTPS and SSL/TLS\n(d) Features of IPv6\n(e) Polling and reservation",
+      "marks": 15,
+      "co": "CO5",
+      "bl": "L2"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "b",
+      "solution": "The **session layer** (layer 5) is the network *dialog controller*. Its two main responsibilities are:\n\n- **Dialog control** — deciding whether communication proceeds in half-duplex or full-duplex mode, and managing whose turn it is to send.\n- **Synchronisation** — inserting **checkpoints** into the data stream so that a long transfer which fails part-way can resume from the last checkpoint instead of restarting.\n\n**Why the others are wrong:** the transport layer handles process-to-process delivery and end-to-end error control; the network layer handles logical addressing and routing; the presentation layer deals with translation, encryption and compression.",
+      "key_points": [
+        "Session layer (layer 5) is the network dialog controller",
+        "Provides dialog control (half-duplex / full-duplex management)",
+        "Provides synchronisation using checkpoints in the data stream",
+        "Transport = process-to-process; Presentation = translation, encryption, compression"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "c",
+      "solution": "Shannon's formula for a **noisy** channel:\n\n$$C = B \\log_2 (1 + \\text{SNR})$$\n\nSubstituting $B = 2 \\times 10^{6}$ Hz and $\\text{SNR} = 255$:\n\n$$C = 2 \\times 10^{6} \\times \\log_2 (1 + 255)$$\n\n$$C = 2 \\times 10^{6} \\times \\log_2 256$$\n\nSince $256 = 2^{8}$, we have $\\log_2 256 = 8$:\n\n$$C = 2 \\times 10^{6} \\times 8 = 16 \\times 10^{6} \\text{ bps}$$\n\n**Result: $C = 16$ Mbps.**\n\nA common mistake is to use $\\log_2 255$ instead of $\\log_2 (1 + 255)$ — adding 1 before taking the logarithm is what makes the arithmetic come out to a clean power of two.",
+      "key_points": [
+        "Shannon: $C = B\\log_2(1 + \\text{SNR})$",
+        "$\\log_2 256 = 8$, so $C = 2 \\times 10^6 \\times 8$",
+        "Answer is 16 Mbps",
+        "Remember to add 1 to SNR before taking the logarithm"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "a",
+      "solution": "**WDM** (Wavelength Division Multiplexing) combines several optical signals of different wavelengths onto a single fibre. A prism or diffraction grating merges the beams at the sender and separates them again at the receiver.\n\nConceptually WDM is simply **FDM applied to light** — the difference is only that the frequencies involved are optical rather than radio.\n\n| Technique | Shares | Signal type |\n|---|---|---|\n| **WDM** | Wavelength (optical frequency) | Light in fibre |\n| FDM | Frequency band | Analog |\n| TDM | Time slot | Digital |\n| CDM | Orthogonal code | Digital (used in CDMA) |\n\nWDM is what makes the enormous theoretical capacity of a single fibre practically usable, since no single transmitter could modulate data fast enough to fill it alone.",
+      "key_points": [
+        "WDM multiplexes light of different wavelengths onto one fibre",
+        "Conceptually it is FDM applied to optical frequencies",
+        "Prisms or diffraction gratings combine and separate the beams",
+        "FDM shares frequency, TDM shares time, CDM shares orthogonal codes"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "d",
+      "solution": "HDLC uses the flag byte **01111110** to mark the start and end of a frame. To make sure this pattern never appears accidentally inside the data, the sender applies **bit stuffing**:\n\n> After **five** consecutive 1s in the data, the sender automatically inserts one 0.\n\nThe receiver reverses the process — on seeing five 1s followed by a 0, it discards that 0. If instead it sees five 1s followed by **two** more bits matching the flag, it knows a real frame boundary has been reached.\n\n**Example:**\n\n| Stage | Bit pattern |\n|---|---|\n| Original data | 0111111**1**1110 |\n| After stuffing | 011111**0**11**0**1110 |\n\nStuffing after five 1s is sufficient because the flag contains exactly six consecutive 1s — breaking any run at five guarantees six can never occur in the data.",
+      "key_points": [
+        "HDLC flag is 01111110, containing six consecutive 1s",
+        "Sender stuffs a 0 after five consecutive 1s in the data",
+        "Receiver removes the 0 that follows five 1s",
+        "Guarantees the flag pattern never appears inside the payload"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "d",
+      "solution": "In Selective Repeat the **receiver window is also large**, so sender and receiver windows must not overlap in a way that lets a retransmitted frame be mistaken for a new one. The safe limit is therefore half the sequence-number space:\n\n$$W_{\\max} = 2^{m-1}$$\n\nWith $m = 4$:\n\n$$W_{\\max} = 2^{4-1} = 2^{3} = 8$$\n\n**Result: 8 frames.**\n\nOption (c) 15 is $2^m - 1$, which is the limit for **Go-Back-N**, where the receiver window is only 1 and the constraint is looser. Option (a) 16 is the full sequence space $2^m$, which is unsafe for either protocol.",
+      "key_points": [
+        "Selective Repeat: $W_{\\max} = 2^{m-1}$",
+        "$m = 4 \\Rightarrow W_{\\max} = 8$",
+        "Go-Back-N allows the looser $2^m - 1 = 15$",
+        "SR needs the tighter bound because its receiver window is also large"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "**IEEE 802.11** (wireless LAN / Wi-Fi) uses **CSMA/CA** — Carrier Sense Multiple Access with Collision *Avoidance*.\n\nCollision **detection** is impractical in a wireless network for three reasons:\n\n1. A station cannot listen while transmitting, because its own signal overwhelms any incoming one.\n2. The **hidden station problem** means collisions may occur at the receiver that the sender cannot sense.\n3. Signal strength falls off sharply with distance, so a distant collision may be undetectable.\n\nCSMA/CA therefore *avoids* collisions in advance using interframe spacing, a random backoff timer, and optional RTS/CTS handshaking.\n\n| Standard | Network | Access method |\n|---|---|---|\n| IEEE 802.3 | Ethernet | CSMA/CD |\n| IEEE 802.4 | Token Bus | Token passing |\n| IEEE 802.5 | Token Ring | Token passing |\n| **IEEE 802.11** | **Wireless LAN** | **CSMA/CA** |",
+      "key_points": [
+        "IEEE 802.11 wireless LAN uses CSMA/CA",
+        "Collision detection is impractical wirelessly (cannot listen while sending)",
+        "The hidden station problem makes collisions invisible to the sender",
+        "IEEE 802.3 Ethernet uses CSMA/CD instead"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "b",
+      "solution": "A $/27$ prefix means the first 27 bits of the mask are 1 and the remaining 5 are 0:\n\n$$11111111 . 11111111 . 11111111 . 11100000$$\n\nThe last octet $11100000$ evaluates to:\n\n$$128 + 64 + 32 = 224$$\n\n**Result: 255.255.255.224.**\n\nA useful shortcut is that the last non-zero mask octet is always $256$ minus the block size. Here the block size is $2^{32-27} = 2^{5} = 32$, so the octet is $256 - 32 = 224$.\n\n| Prefix | Mask | Block size | Usable hosts |\n|---|---|---|---|\n| /26 | 255.255.255.192 | 64 | 62 |\n| **/27** | **255.255.255.224** | **32** | **30** |\n| /28 | 255.255.255.240 | 16 | 14 |\n| /29 | 255.255.255.248 | 8 | 6 |",
+      "key_points": [
+        "/27 leaves 5 host bits, block size $2^5 = 32$",
+        "Last mask octet $= 256 - 32 = 224$",
+        "Mask is 255.255.255.224 with 30 usable hosts",
+        "Shortcut: last octet = 256 minus the block size"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "a",
+      "solution": "**OSPF** (Open Shortest Path First) is a **link state** protocol. Every router floods the state of its own links to all other routers, so each builds an identical map of the network, then independently runs **Dijkstra's shortest path first algorithm** on that map to compute its own shortest-path tree.\n\n| Protocol | Type | Algorithm |\n|---|---|---|\n| **OSPF** | Link state (interior) | **Dijkstra** |\n| RIP | Distance vector (interior) | Bellman-Ford |\n| BGP | Path vector (exterior) | Best path selection on AS paths |\n| ARP | Address resolution, not routing | — |\n\nOption (d) ARP is not a routing protocol at all — it resolves an IP address to a MAC address within a single physical network.",
+      "key_points": [
+        "OSPF is a link state protocol using Dijkstra's algorithm",
+        "RIP is distance vector and uses Bellman-Ford",
+        "BGP is a path vector protocol used between autonomous systems",
+        "ARP is address resolution, not routing"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "a",
+      "solution": "The UDP header is a fixed **8 bytes**, made up of four 16-bit fields:\n\n| Field | Size |\n|---|---|\n| Source port | 2 bytes |\n| Destination port | 2 bytes |\n| Total length | 2 bytes |\n| Checksum | 2 bytes |\n\n$$4 \\times 2 = 8 \\text{ bytes}$$\n\nThe header is fixed because UDP offers no connection management, no sequencing, no acknowledgement and no window — there is simply nothing else to record. That minimal 8-byte overhead, against TCP's 20 bytes, is exactly why UDP is chosen for DNS, DHCP, SNMP and real-time streaming.\n\nOption (b) 20 bytes is the minimum TCP header; option (d) 40 bytes is the fixed IPv6 header.",
+      "key_points": [
+        "UDP header is a fixed 8 bytes: source port, destination port, length, checksum",
+        "Fixed size because UDP has no connection state to record",
+        "TCP header is 20 bytes minimum, IPv6 header 40 bytes",
+        "Low overhead makes UDP suitable for DNS, DHCP, SNMP and streaming"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "A **choke packet** is sent *backwards* from a congested router to the source, telling it to slow down. Because it reacts to congestion that has already occurred and relies on **feedback**, it belongs to **closed-loop** congestion control.\n\n| Category | Timing | Example techniques |\n|---|---|---|\n| **Open-loop** | Prevents congestion *before* it happens | Retransmission policy, window policy, acknowledgement policy, discarding policy, admission policy |\n| **Closed-loop** | Relieves congestion *after* it is detected | **Choke packet**, back pressure, implicit signalling, explicit signalling |\n\nNote the distinction from **back pressure**, which propagates node-by-node upstream against the data flow. A choke packet travels directly to the source and so acts much faster on a long path.\n\nOptions (c) and (d) confuse congestion control with flow control (sender-receiver speed matching) and error control (detecting and correcting corrupted data).",
+      "key_points": [
+        "Choke packet is a closed-loop (feedback-based) congestion control technique",
+        "Open-loop prevents congestion; closed-loop relieves it after detection",
+        "Back pressure is node-by-node; a choke packet goes straight to the source",
+        "Congestion control differs from flow control and error control"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "**FTP** (File Transfer Protocol) is unusual in using **two** TCP connections:\n\n| Connection | Port | Purpose | Lifetime |\n|---|---|---|---|\n| Control | 21 | Carries commands and replies | Open for the whole session |\n| Data | 20 | Carries the actual file contents | Opened and closed for each file transfer |\n\nSeparating the two means control commands can be issued *while* a transfer is in progress — for example aborting a long download — which would be impossible if commands and data shared one stream.\n\n**Why the others are wrong:** TFTP uses a single UDP connection and no authentication; SMTP and HTTP each use a single TCP connection.",
+      "key_points": [
+        "FTP uses two TCP connections: control (port 21) and data (port 20)",
+        "The control connection stays open for the whole session",
+        "A new data connection is opened for each file transfer",
+        "Separation lets commands be sent during an active transfer"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "d",
+      "solution": "**HTTPS** (HTTP over TLS) uses **TCP port 443** by default, keeping it distinct from plain HTTP on port 80.\n\nHTTPS is not a separate protocol — it is ordinary HTTP carried inside a **TLS/SSL** session, which adds:\n\n- **Confidentiality** through symmetric encryption of the payload\n- **Integrity** through a message authentication code\n- **Authentication** of the server through its digital certificate\n\n| Protocol | Port |\n|---|---|\n| HTTP | 80 |\n| SMTP | 25 |\n| POP3 | 110 |\n| **HTTPS** | **443** |",
+      "key_points": [
+        "HTTPS uses TCP port 443",
+        "HTTPS is HTTP carried inside a TLS/SSL session",
+        "TLS provides confidentiality, integrity and server authentication",
+        "Plain HTTP uses port 80"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### (i) The four basic topologies [3]\n\n**Topology** describes the way in which devices are physically or logically arranged and connected.\n\n**1. Bus topology** — all devices tap into one long backbone cable through drop lines and taps. The cable must be terminated at both ends to prevent signal reflection.\n\n```\n   |      |      |      |\n   A      B      C      D\n  -+------+------+------+-   <- backbone cable\n```\n\n**2. Star topology** — every device has a dedicated point-to-point link to a central hub or switch. Devices never communicate directly with each other.\n\n```\n        A\n        |\n   B -- HUB -- C\n        |\n        D\n```\n\n**3. Ring topology** — each device has a dedicated point-to-point connection to exactly two neighbours, forming a closed loop. A signal travels around the ring, being regenerated by each station, until it reaches its destination.\n\n```\n    A ---> B\n    ^      |\n    |      v\n    D <--- C\n```\n\n**4. Mesh topology** — every device has a dedicated point-to-point link to every other device. For $n$ devices the number of duplex links required is:\n\n$$L = \\frac{n(n-1)}{2}$$\n\nand each device needs $n - 1$ I/O ports.\n\n```\n    A ----- B\n    | \\   / |\n    |   X   |\n    | /   \\ |\n    C ----- D\n```\n\n#### (ii) Two advantages of star over bus [2]\n\n1. **Fault isolation and easy troubleshooting.** In a star, each link is independent — if one cable fails, only that single device is cut off and the rest of the network continues to work. In a bus, a break in the backbone cable brings down the **entire** network, and locating the break is difficult.\n\n2. **Easy installation and reconfiguration.** Adding or removing a device in a star means connecting or disconnecting one cable at the central hub. In a bus, the backbone must be physically tapped, and the number of taps and the distance between them are limited by signal degradation.\n\n*(A further advantage: the star needs less total cabling than a mesh while keeping dedicated links, though it does introduce the hub as a single point of failure.)*",
+      "key_points": [
+        "Bus uses one backbone with taps; star uses a central hub with dedicated links",
+        "Ring connects each device to exactly two neighbours in a closed loop",
+        "Mesh needs $n(n-1)/2$ duplex links and $n-1$ ports per device",
+        "Star advantage 1: a single link failure isolates only one device",
+        "Star advantage 2: installation and reconfiguration need only one cable change"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "Internetworking devices are classified by the **highest OSI layer** at which they examine the traffic passing through them.\n\n| Device | OSI layer | Function |\n|---|---|---|\n| **Repeater** | Physical (1) | Regenerates and retimes the signal to extend the length of a segment |\n| **Hub** | Physical (1) | A multiport repeater — forwards bits to every other port |\n| **Bridge** | Data link (2) | Filters and forwards frames between segments using MAC addresses |\n| **Switch** | Data link (2) | A multiport bridge — forwards each frame only to the destination port |\n| **Router** | Network (3) | Forwards packets between different networks using IP addresses and a routing table |\n| **Gateway** | All layers (up to 7) | Connects networks using *different* protocol architectures, translating between them |\n\n#### Detailed functions\n\n**Repeater.** A purely physical-layer device that receives a weakened signal, **regenerates** the original bit pattern and retransmits it. It is not an amplifier — an amplifier would boost the noise along with the signal, whereas a repeater reconstructs clean bits. It has no addressing intelligence whatsoever.\n\n**Hub.** A multiport repeater used as the centre of a star topology. A frame arriving on one port is copied to **all** other ports, so every device shares one **collision domain** and the available bandwidth.\n\n**Bridge.** Operates at the data link layer and so can read MAC addresses. It maintains a **filtering table** that maps MAC addresses to ports. A frame is forwarded only if the destination lies on a different segment, which cuts unnecessary traffic. A *transparent* bridge builds its table automatically by learning the source addresses of the frames it sees.\n\n**Switch.** A multiport bridge, usually implemented in hardware. Each port forms its own collision domain, so stations can transmit simultaneously without colliding and each gets the full port bandwidth. This is why switched Ethernet replaced hub-based Ethernet entirely.\n\n**Router.** A network-layer device with one interface per attached network, each with its own IP address. It examines the destination IP address of every packet, consults its **routing table** and forwards the packet to the appropriate next hop. Unlike a bridge, a router decrements the TTL field, does not forward broadcasts, and separates **broadcast domains**.\n\n**Gateway.** A protocol converter that may operate up to the application layer. It connects two networks whose protocol architectures differ entirely — for example linking a TCP/IP network to a network using a different suite — by stripping off one protocol stack and rebuilding the message in the other.\n\n#### Summary of domains\n\n| Device | Collision domains | Broadcast domains |\n|---|---|---|\n| Hub | 1 (shared) | 1 |\n| Switch | One per port | 1 |\n| Router | One per port | One per port |",
+      "key_points": [
+        "Repeater and hub: physical layer, regenerate signals, no addressing",
+        "Bridge and switch: data link layer, forward frames using MAC addresses",
+        "Router: network layer, forwards packets using IP addresses and a routing table",
+        "Gateway: up to application layer, converts between different protocol architectures",
+        "A switch separates collision domains; only a router separates broadcast domains"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**CSMA/CD** — Carrier Sense Multiple Access with Collision Detection — is the random-access method used by traditional Ethernet (IEEE 802.3).\n\n#### Working principle\n\n1. **Carrier sense:** the station listens to the medium before transmitting.\n2. If the medium is **idle**, it begins transmitting; if busy, it waits.\n3. **While transmitting**, the station continues to monitor the medium.\n4. If it detects a **collision**, it immediately aborts the transmission and sends a short **jam signal** so that every station becomes aware of the collision.\n5. It then waits for a random **backoff** time and returns to step 1.\n\n#### Flow diagram\n\n```\n        +-----------------------+\n        |  Frame ready to send  |\n        +----------+------------+\n                   |\n                   v\n        +-----------------------+\n   +--->|  Sense the medium     |\n   |    +----------+------------+\n   |               |\n   |          busy | idle\n   |    +----------+------------+\n   |    |                       |\n   |  (wait)                    v\n   |    |          +-------------------------+\n   +----+          | Transmit and keep       |\n   |               | monitoring the medium   |\n   |               +-----------+-------------+\n   |                           |\n   |              collision?   |\n   |          +----------------+----------------+\n   |          | yes                          no |\n   |          v                                 v\n   |   +--------------+              +--------------------+\n   |   | Send jam     |              | Transmission       |\n   |   | signal       |              | successful - done  |\n   |   +------+-------+              +--------------------+\n   |          |\n   |          v\n   |   +------------------------+\n   +---| Wait random backoff    |\n       | (binary exponential)   |\n       +------------------------+\n```\n\n**Binary exponential backoff:** after the $n$th successive collision the station waits a random number of slot times chosen from $0$ to $2^{n} - 1$, up to a limit of $n = 10$, abandoning the frame after 16 attempts. Doubling the range each time makes repeated collisions progressively less likely.\n\n**Minimum frame size.** For collision detection to work the sender must still be transmitting when the collision reaches it, so:\n\n$$T_{\\text{transmission}} \\geq 2 \\times T_{\\text{propagation}}$$\n\nThis is why standard Ethernet enforces a minimum frame size of 64 bytes.\n\n#### Comparison with CSMA/CA\n\n| Parameter | CSMA/CD | CSMA/CA |\n|---|---|---|\n| Full form | Collision Detection | Collision Avoidance |\n| Standard | IEEE 802.3 (wired Ethernet) | IEEE 802.11 (wireless LAN) |\n| Strategy | Detect the collision, then recover | Avoid the collision before it happens |\n| Action on collision | Abort, jam, back off, retry | Collisions are not detected at all |\n| Techniques used | Carrier sense, jam signal, exponential backoff | Interframe space (IFS), contention window, acknowledgements, optional RTS/CTS |\n| Acknowledgement | Not required | **Required** — an unacknowledged frame is assumed lost |\n| Efficiency | Higher | Lower, due to the avoidance overhead |\n| Why chosen | Detection is feasible on a wired medium | A wireless station cannot listen while transmitting, and the hidden station problem hides collisions |",
+      "key_points": [
+        "CSMA/CD: sense, transmit, monitor, jam on collision, exponential backoff",
+        "Backoff range doubles after each collision: $0$ to $2^n - 1$ slot times",
+        "Minimum frame size (64 bytes) ensures $T_{\\text{transmission}} \\geq 2T_{\\text{propagation}}$",
+        "CSMA/CA avoids collisions using IFS, contention window and RTS/CTS",
+        "Wireless needs CA because a station cannot listen while transmitting"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "Given the block **200.35.80.0/24** to be divided into **4 equal subnets**.\n\n#### Step 1 — bits to borrow\n\nTo create 4 subnets we need $n$ borrowed bits such that $2^{n} \\geq 4$:\n\n$$2^{2} = 4 \\quad\\Rightarrow\\quad n = 2$$\n\nThe new prefix is therefore:\n\n$$24 + 2 = /26$$\n\n#### Step 2 — subnet mask\n\nA $/26$ prefix sets 26 bits:\n\n$$11111111 . 11111111 . 11111111 . 11000000$$\n\n$$128 + 64 = 192$$\n\n**Subnet mask = 255.255.255.192**\n\n#### Step 3 — block size and addresses per subnet\n\n$$\\text{Block size} = 2^{32-26} = 2^{6} = 64 \\text{ addresses}$$\n\n$$\\text{Usable hosts} = 64 - 2 = 62$$\n\nSubnet boundaries in the last octet therefore fall at 0, 64, 128 and 192.\n\n#### Step 4 — the four subnets\n\n| Subnet | Network address | First usable | Last usable | Broadcast |\n|---|---|---|---|---|\n| 1 | 200.35.80.0/26 | 200.35.80.1 | 200.35.80.62 | 200.35.80.63 |\n| 2 | 200.35.80.64/26 | 200.35.80.65 | 200.35.80.126 | 200.35.80.127 |\n| 3 | 200.35.80.128/26 | 200.35.80.129 | 200.35.80.190 | 200.35.80.191 |\n| 4 | 200.35.80.192/26 | 200.35.80.193 | 200.35.80.254 | 200.35.80.255 |\n\n#### Verification\n\n$$4 \\times 64 = 256 \\text{ addresses} \\quad\\text{(the whole } /24 \\text{ block)}$$\n\n$$4 \\times 62 = 248 \\text{ usable host addresses}$$\n\n**Result: mask 255.255.255.192, four subnets of 64 addresses each with 62 usable hosts per subnet.**\n\nThe eight addresses that are lost — two per subnet — are the network and broadcast addresses, which is the unavoidable cost of subnetting.",
+      "key_points": [
+        "4 subnets need 2 borrowed bits, giving /26",
+        "Subnet mask = 255.255.255.192, block size 64 addresses",
+        "Subnet boundaries at .0, .64, .128 and .192",
+        "62 usable hosts per subnet, 248 in total",
+        "8 addresses lost overall to network and broadcast addresses"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "Both TCP and UDP are **transport layer** protocols providing process-to-process delivery, but they make opposite trade-offs between reliability and overhead.\n\n| Parameter | TCP | UDP |\n|---|---|---|\n| Full form | Transmission Control Protocol | User Datagram Protocol |\n| Connection | **Connection-oriented** — three-way handshake before any data | **Connectionless** — data is sent immediately |\n| Reliability | Reliable: acknowledgements and retransmission | Unreliable: no acknowledgement, no retransmission |\n| Ordering | Guaranteed — segments are resequenced at the receiver | Not guaranteed — datagrams may arrive out of order |\n| Error control | Checksum **and** recovery by retransmission | Checksum only; a corrupt datagram is simply discarded |\n| Flow control | Yes — sliding window using the receiver's advertised window | None |\n| Congestion control | Yes — slow start, congestion avoidance, AIMD | None |\n| Header size | 20 bytes minimum, up to 60 with options | Fixed 8 bytes |\n| Data unit | Segment | Datagram (user datagram) |\n| Transmission mode | Byte stream | Message oriented, preserves boundaries |\n| Speed | Slower, due to setup and acknowledgements | Faster, minimal overhead |\n| Multicast / broadcast | Not supported (point-to-point only) | Supported |\n| Typical applications | HTTP/HTTPS, FTP, SMTP, Telnet, SSH | DNS, DHCP, SNMP, TFTP, VoIP, live video streaming, online gaming |\n\n#### When each is the right choice\n\n**TCP** is chosen whenever every byte must arrive correctly and in order — a file transfer with a single missing byte is corrupt, so the cost of handshaking and retransmission is worth paying.\n\n**UDP** is chosen when **timeliness matters more than completeness**. In a live voice call, a packet that arrives 500 ms late is useless even if perfect; retransmitting it would only add delay and consume bandwidth. Dropping it and continuing gives better perceived quality. The same reasoning applies to DNS, where a single short query and reply would be dominated by the cost of TCP connection setup.\n\n**Key insight:** UDP is not a *worse* TCP. It deliberately omits features so that applications needing different behaviour can implement their own, which is exactly what real-time streaming protocols do on top of it.",
+      "key_points": [
+        "TCP is connection-oriented, reliable and ordered; UDP is connectionless and unreliable",
+        "TCP has flow and congestion control; UDP has neither",
+        "TCP header 20 bytes minimum, UDP header fixed 8 bytes",
+        "TCP suits file transfer, web and email; UDP suits DNS, VoIP and streaming",
+        "UDP is chosen when timeliness matters more than completeness"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "#### (a) The TCP/IP protocol suite [7]\n\nThe **TCP/IP protocol suite** is the protocol stack the Internet actually runs on. It was developed *before* the OSI model, as a set of working protocols that were only later described as a layered architecture. It is usually presented as **five layers**.\n\n```\n  +------------------------------------------+\n  | Application  | HTTP, FTP, SMTP, DNS,     |\n  |              | SNMP, TELNET, DHCP        |\n  +------------------------------------------+\n  | Transport    | TCP, UDP, SCTP            |\n  +------------------------------------------+\n  | Network      | IP, ICMP, IGMP, ARP, RARP |\n  | (Internet)   | routing: RIP, OSPF, BGP   |\n  +------------------------------------------+\n  | Data Link    | Ethernet, Token Ring,     |\n  |              | PPP, HDLC, IEEE 802.11    |\n  +------------------------------------------+\n  | Physical     | Cables, connectors,       |\n  |              | signals, bit encoding     |\n  +------------------------------------------+\n```\n\n**Physical layer** — carries individual bits over the medium; defines voltages, data rates and connectors.\n\n**Data link layer** — organises bits into frames for delivery across a single physical network, using MAC addresses. TCP/IP does not define its own protocols here; it uses whatever the underlying network provides.\n\n**Network (Internet) layer** — the heart of the suite. **IP** provides connectionless, best-effort, host-to-host delivery and is deliberately unreliable, leaving reliability to the transport layer. Its supporting protocols are:\n\n| Protocol | Role |\n|---|---|\n| **IP** | Routing and host-to-host delivery of datagrams |\n| **ICMP** | Reports errors and queries about IP delivery |\n| **IGMP** | Manages multicast group membership |\n| **ARP** | Maps an IP address to a physical (MAC) address |\n| **RARP** | Maps a physical address to an IP address |\n\n**Transport layer** — provides **process-to-process** delivery using port numbers. **TCP** is connection-oriented and reliable; **UDP** is connectionless with minimal overhead; **SCTP** combines features of both for multi-stream applications.\n\n**Application layer** — combines the functions of OSI's session, presentation and application layers. It contains the protocols users deal with directly: HTTP, FTP, SMTP, DNS, SNMP and TELNET.\n\n#### (b) Encapsulation and decapsulation [4]\n\n**Encapsulation** is the process by which each layer, on the way *down* the stack at the sender, adds its own header (and sometimes a trailer) to the data unit received from the layer above. The whole unit from the upper layer is treated simply as **payload** — the lower layer never interprets it.\n\n```\n  Application:                      [      DATA      ]\n  Transport:              [ TCP hdr |      DATA      ]\n  Network:       [ IP hdr | TCP hdr |      DATA      ]\n  Data link:  [F| IP hdr | TCP hdr |  DATA  | FCS |F]\n  Physical:   101101000111010110100011101...  (bits)\n```\n\n| Layer | Adds | Resulting unit |\n|---|---|---|\n| Transport | TCP/UDP header (ports, sequence numbers) | Segment / datagram |\n| Network | IP header (source and destination IP) | Packet / datagram |\n| Data link | Frame header + trailer (MAC addresses, FCS) | Frame |\n| Physical | — | Bits |\n\n**Decapsulation** is the exact reverse at the receiver. Each layer, on the way *up*, removes and processes its own header, uses it to decide what to do, and passes the remaining payload to the layer above. A **demultiplexing field** in each header identifies which upper-layer protocol should receive the payload — the protocol field in the IP header, and the port number in the TCP or UDP header.\n\n**Key point:** encapsulation is what makes layering work. Because each layer treats the layer above as opaque data, protocols can be changed independently — IP does not care whether it is carrying TCP or UDP, and Ethernet does not care whether it is carrying IPv4 or IPv6.\n\n#### (c) Internet, intranet and extranet [4]\n\n| Parameter | Internet | Intranet | Extranet |\n|---|---|---|---|\n| Definition | The global public network of interconnected networks | A private network using Internet technology, internal to one organisation | An intranet partially extended to selected outside parties |\n| Users | Anyone, worldwide | Employees of the organisation only | Employees **plus** authorised partners, suppliers or customers |\n| Access | Public and unrestricted | Restricted, requires organisational credentials | Restricted, usually via VPN or a secure login |\n| Ownership | No single owner | Owned by one organisation | Owned by one organisation, shared with partners |\n| Security | Lowest — open to all | Highest — isolated behind a firewall | Intermediate — controlled external access |\n| Scope | Global | Within the organisation | Organisation plus specific external parties |\n| Content | Public and general | Internal policies, HR portals, databases | Shared documents, order tracking, partner catalogues |\n| Example | The World Wide Web | A company's internal employee portal | A supplier portal for placing and tracking orders |\n\nAll three use the **same TCP/IP technology**; they differ only in *who is permitted access*. An intranet is essentially a private Internet, and an extranet is an intranet with controlled doors opened to specific outsiders.",
+      "key_points": [
+        "TCP/IP has five layers: physical, data link, network, transport, application",
+        "Network layer: IP plus ICMP, IGMP, ARP and RARP; IP is connectionless and unreliable",
+        "Application layer merges OSI's session, presentation and application layers",
+        "Encapsulation adds a header per layer going down; decapsulation strips them going up",
+        "Internet is public, intranet is internal, extranet extends an intranet to selected partners"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "#### (a) Switching in circuit-switched networks [7]\n\nA **circuit-switched network** is built from switches that create a dedicated physical path between an input and an output for the duration of a call. Such switches are of two kinds.\n\n**1. Space-division switching**\n\nThe paths through the switch are separated **physically** from one another — each connection occupies its own physical route through the fabric. The classic implementation is the **crossbar switch**, a grid of $n$ input lines and $m$ output lines with an electronic crosspoint at every intersection.\n\n```\n        out1  out2  out3  out4\n  in1 ---X-----X-----X-----X---\n         |     |     |     |\n  in2 ---X-----X-----X-----X---\n         |     |     |     |\n  in3 ---X-----X-----X-----X---\n         |     |     |     |\n  in4 ---X-----X-----X-----X---\n\n     X = crosspoint (closed to connect)\n```\n\nConnecting input $i$ to output $j$ simply means closing crosspoint $(i, j)$.\n\n**Limitation:** the number of crosspoints is\n\n$$N = n \\times m$$\n\nwhich grows as $O(n^{2})$. A 1000-line switch would need $10^{6}$ crosspoints, of which fewer than 25% are ever used simultaneously in practice. This is solved by **multistage switches**, which link several small crossbars in stages — reducing crosspoints greatly at the cost of possible **blocking**, where a free input and free output cannot be joined because every intermediate path is in use.\n\n**2. Time-division switching**\n\nSwitching is achieved by **reordering time slots** rather than by closing physical paths. The standard implementation is the **Time Slot Interchange (TSI)**.\n\n```\n   inputs            RAM                 outputs\n   slot 1 ---+    +---------+    +--- slot 1\n   slot 2 ---+--> | 1|2|3|4 | -->+--- slot 2\n   slot 3 ---+    +---------+    +--- slot 3\n   slot 4 ---+    control unit   +--- slot 4\n\n   write in order  ->  read in switched order\n```\n\nIncoming slots are written into successive RAM locations in arrival order. A **control unit** then reads them out in a *different* order, which effectively exchanges the slots and so connects one input to a different output.\n\n**TDM bus.** In a TDM bus switch, the input and output lines are joined by a **shared high-speed bus**. Each input line is connected to the bus by a switch that closes only during its assigned time slot, and the corresponding output switch closes at the same instant. Data therefore passes from one specific input to one specific output during each slot, with no RAM storage needed. The bus must run fast enough to carry the combined rate of all the lines.\n\nModern switches are usually **combination switches** such as the time-space-time (TST) design, which uses TSI stages on either side of a space-division stage to get a good balance of cost and blocking.\n\n#### (b) Circuit, message and packet switching compared [8]\n\n| Parameter | Circuit switching | Message switching | Packet switching |\n|---|---|---|---|\n| Path setup | Dedicated path set up before transfer | No path set up | No path set up (datagram) or virtual circuit set up |\n| Unit transferred | Continuous bit stream | The entire message | Small packets of bounded size |\n| Resource reservation | Reserved for the whole call | Not reserved | Not reserved |\n| Store and forward | No | Yes — whole message stored at each node | Yes — but only one packet at a time |\n| Storage needed at nodes | None | Very large — must hold the entire message | Small — packet-sized buffers |\n| Delay | Long initial setup, then minimal and **constant** | Very long, grows with message size | Short, but **variable** per packet |\n| Bandwidth efficiency | Poor — idle periods waste the reserved circuit | Better | Best — links are shared statistically |\n| Effect of congestion | Call is blocked at setup; existing calls unaffected | Increasing delay | Increasing delay and possible packet loss |\n| Reordering at destination | Never needed | Never needed | May be needed (datagram approach) |\n| Reliability on failure | Call drops, must be re-established | Message held and retried | Packets rerouted around the failure |\n| Example | Traditional telephone network | Early telegraph networks | The Internet (IP) |\n\n**Discussion.** Circuit switching gives a **guaranteed, constant-rate** channel, which is ideal for continuous voice but wasteful for bursty data — a reserved circuit sits idle during every pause in a conversation.\n\nMessage switching removed the dedicated path but introduced an unacceptable problem: each intermediate node had to receive and store the **entire** message before forwarding any of it, so delay accumulated with message size and nodes needed enormous storage.\n\nPacket switching solves both by bounding the unit size. Because packets are small, a node can begin forwarding the first packet while still receiving the second, so transmission at successive hops **overlaps** — this pipelining is the main reason packet switching is so much faster than message switching, quite apart from its better link utilisation.",
+      "key_points": [
+        "Space-division switching separates paths physically; the crossbar is the classic example",
+        "Crossbar crosspoints $N = n \\times m$ grow as $O(n^2)$, solved by multistage switches with blocking",
+        "Time-division switching uses a TSI: write slots in order, read them in switched order",
+        "A TDM bus connects lines through a shared high-speed bus using timed switches",
+        "Packet switching pipelines transmission across hops because packet size is bounded",
+        "Circuit = constant delay but wasteful; message = huge storage; packet = best efficiency"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "#### (a) CRC for dataword 1101001 with $G(x) = x^{4} + x + 1$ [8]\n\n**Step 1 — write the generator in binary.**\n\n$$G(x) = x^{4} + x + 1$$\n\nThe coefficients of $x^4, x^3, x^2, x^1, x^0$ are $1, 0, 0, 1, 1$:\n\n$$G = 10011 \\quad (5 \\text{ bits, degree } 4)$$\n\n**Step 2 — append zeros to the dataword.**\n\nThe degree of the generator is 4, so append **4 zeros**:\n\n$$\\text{Dividend} = 1101001\\,0000 = 11010010000$$\n\n**Step 3 — divide using modulo-2 (XOR) arithmetic.**\n\n```\n  1 1 0 1 0 0 1 0 0 0 0     <- dividend\n  1 0 0 1 1                 <- XOR divisor\n  ---------\n  0 1 0 0 1 | bring down 0\n    1 0 0 1 0\n    1 0 0 1 1               <- XOR divisor\n    ---------\n    0 0 0 0 1 | bring down 1\n        0 0 0 1 1           <- leading 0, no XOR\n          bring down 0 -> 0 0 1 1 0\n          bring down 0 -> 0 1 1 0 0\n          bring down 0 -> 1 1 0 0 0\n          1 0 0 1 1         <- XOR divisor\n          ---------\n          0 1 0 1 1 | bring down 0\n            1 0 1 1 0\n            1 0 0 1 1       <- XOR divisor\n            ---------\n            0 0 1 0 1       <- REMAINDER\n```\n\nStep by step:\n\n| Step | Working value | Action | Result |\n|---|---|---|---|\n| 1 | 11010 | XOR 10011 | 01001 |\n| 2 | 10010 | XOR 10011 | 00001 |\n| 3 | 00011 | leading 0, shift | 00011 |\n| 4 | 00110 | leading 0, shift | 00110 |\n| 5 | 01100 | leading 0, shift | 01100 |\n| 6 | 11000 | XOR 10011 | 01011 |\n| 7 | 10110 | XOR 10011 | 00101 |\n\n**Remainder (CRC) $= 0101$**\n\n**Step 4 — form the transmitted frame.**\n\nReplace the appended zeros with the remainder:\n\n$$T = 1101001 \\,|\\, 0101 = 11010010101$$\n\n**Result: the transmitted frame is $11010010101$.**\n\n**Step 5 — verification at the receiver.**\n\nThe receiver divides the whole received frame by the same generator $10011$:\n\n| Step | Working value | Action | Result |\n|---|---|---|---|\n| 1 | 11010 | XOR 10011 | 01001 |\n| 2 | 10010 | XOR 10011 | 00001 |\n| 3 | 00011 | leading 0, shift | 00011 |\n| 4 | 00110 | leading 0, shift | 00110 |\n| 5 | 01101 | leading 0, shift | 01101 |\n| 6 | 11010 | XOR 10011 | 01001 |\n| 7 | 10011 | XOR 10011 | 00000 |\n\n**Remainder $= 0000$**, so the receiver concludes the frame arrived **without error** and strips the last 4 bits to recover the dataword $1101001$.\n\n*Algebraic check:* since $T(x) = M(x) \\cdot x^{4} + R(x)$ and $M(x) \\cdot x^{4} \\equiv R(x) \\pmod{G(x)}$, we get $T(x) \\equiv R(x) + R(x) = 0$ in modulo-2 arithmetic — the remainder must be zero for an uncorrupted frame.\n\n#### (b) Character-oriented and bit-oriented framing [4]\n\n**Framing** divides the continuous bit stream from the physical layer into distinguishable frames so the receiver knows where each message begins and ends.\n\n**Character-oriented (byte-oriented) framing.** The frame is treated as a sequence of **bytes** (characters). Flag bytes mark the beginning and end.\n\nThe problem: if the flag's bit pattern appears inside the data — which is likely with images or executables, not just text — the receiver would end the frame early. The solution is **byte stuffing**: the sender inserts a special **escape character (ESC)** before any byte that matches the flag or the ESC itself, and the receiver removes it.\n\n```\n  Original : FLAG | A | FLAG | B | ESC | FLAG\n  Stuffed  : FLAG | A | ESC FLAG | B | ESC ESC | FLAG\n```\n\n**Bit-oriented framing.** The frame is treated as a sequence of **bits** with no character structure, which allows any arbitrary data. The flag is the 8-bit pattern **01111110**.\n\nThe equivalent problem is solved by **bit stuffing**: after five consecutive 1s in the data, the sender inserts one 0. The receiver removes any 0 that follows five 1s. Since the flag contains six consecutive 1s, the flag pattern can never appear inside the payload.\n\n```\n  Original : 0 1 1 1 1 1 1 0 1\n  Stuffed  : 0 1 1 1 1 1 0 1 0 1\n                        ^ stuffed bit\n```\n\n| Parameter | Character-oriented | Bit-oriented |\n|---|---|---|\n| Unit | Byte | Bit |\n| Technique | Byte stuffing with ESC | Bit stuffing with a 0 |\n| Overhead | One whole byte per conflict | One bit per five 1s |\n| Data supported | Awkward for binary data | Any arbitrary data |\n| Used by | Older protocols, BISYNC | HDLC, PPP, most modern protocols |\n\n#### (c) HDLC frame format [3]\n\n**HDLC** (High-level Data Link Control) is a bit-oriented protocol supporting both half-duplex and full-duplex communication.\n\n```\n +------+---------+---------+-------------+-----+------+\n | Flag | Address | Control | Information | FCS | Flag |\n |  8   |  8 or   | 8 or 16 |  variable   | 16  |  8   |\n | bits | more    |  bits   |    bits     | /32 | bits |\n +------+---------+---------+-------------+-----+------+\n```\n\n| Field | Size | Purpose |\n|---|---|---|\n| **Flag** | 8 bits | Delimiter 01111110 marking the start and end of the frame |\n| **Address** | 8 bits or more | Address of the secondary station; extendable in multiples of 8 bits |\n| **Control** | 8 or 16 bits | Determines the frame type and carries sequence numbers |\n| **Information** | Variable | The user data or management information (absent in S-frames) |\n| **FCS** | 16 or 32 bits | Frame Check Sequence — a CRC over the address, control and information fields |\n| **Flag** | 8 bits | Closing delimiter, which may also open the next frame |\n\n**Three frame types**, distinguished by the first bits of the control field:\n\n| Type | Name | Purpose |\n|---|---|---|\n| **I-frame** | Information | Carries user data, plus piggybacked acknowledgements |\n| **S-frame** | Supervisory | Flow and error control only: RR, RNR, REJ, SREJ — carries no data |\n| **U-frame** | Unnumbered | Link management: setting up and tearing down the connection |",
+      "key_points": [
+        "$G(x) = x^4 + x + 1 \\Rightarrow G = 10011$; append 4 zeros to the dataword",
+        "Division gives remainder **0101**, so the transmitted frame is **11010010101**",
+        "Receiver dividing the frame by the same generator gets remainder 0000, so no error",
+        "Byte stuffing escapes flag-like bytes with ESC; bit stuffing inserts a 0 after five 1s",
+        "HDLC frame: Flag, Address, Control, Information, FCS, Flag",
+        "HDLC has three frame types: I-frame (data), S-frame (control), U-frame (management)"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "#### (a) Subnet design for 201.70.64.0/18 [9]\n\n**Step 1 — size of the granted block.**\n\nA $/18$ prefix leaves $32 - 18 = 14$ host bits:\n\n$$N = 2^{14} = 16384 \\text{ addresses}$$\n\nThe block size in the **third octet** is $256 - 192 = 64$, so the block runs from **201.70.64.0** to **201.70.127.255**.\n\n**Step 2 — determine the prefix for each requirement.**\n\n| Requirement | Addresses | Host bits | Prefix |\n|---|---|---|---|\n| 1 subnet | 8192 | $\\log_2 8192 = 13$ | $32 - 13 = /19$ |\n| 2 subnets | 2048 each | $\\log_2 2048 = 11$ | $32 - 11 = /21$ |\n| 4 subnets | 512 each | $\\log_2 512 = 9$ | $32 - 9 = /23$ |\n\n**Step 3 — allocate the largest block first.**\n\nAllocating largest-first keeps every sub-block aligned on a boundary that is a multiple of its own size, which is required for a valid CIDR prefix.\n\n**Subnet A — 8192 addresses, /19** (third-octet block of 32):\n\n| Subnet | Prefix | First address | Last address |\n|---|---|---|---|\n| A | 201.70.64.0/19 | 201.70.64.0 | 201.70.95.255 |\n\n**Subnets B1-B2 — 2048 addresses each, /21** (third-octet block of 8), continuing from 201.70.96.0:\n\n| Subnet | Prefix | First address | Last address |\n|---|---|---|---|\n| B1 | 201.70.96.0/21 | 201.70.96.0 | 201.70.103.255 |\n| B2 | 201.70.104.0/21 | 201.70.104.0 | 201.70.111.255 |\n\n**Subnets C1-C4 — 512 addresses each, /23** (third-octet block of 2), continuing from 201.70.112.0:\n\n| Subnet | Prefix | First address | Last address |\n|---|---|---|---|\n| C1 | 201.70.112.0/23 | 201.70.112.0 | 201.70.113.255 |\n| C2 | 201.70.114.0/23 | 201.70.114.0 | 201.70.115.255 |\n| C3 | 201.70.116.0/23 | 201.70.116.0 | 201.70.117.255 |\n| C4 | 201.70.118.0/23 | 201.70.118.0 | 201.70.119.255 |\n\n**Step 4 — addresses remaining.**\n\n$$\\text{Allocated} = 8192 + (2 \\times 2048) + (4 \\times 512)$$\n\n$$= 8192 + 4096 + 2048 = 14336$$\n\n$$\\text{Remaining} = 16384 - 14336 = 2048$$\n\nThe unallocated addresses run from **201.70.120.0 to 201.70.127.255**, which is exactly the block **201.70.120.0/21**.\n\n**Summary:**\n\n| Group | Count | Size each | Prefix | Range | Total |\n|---|---|---|---|---|---|\n| A | 1 | 8192 | /19 | 201.70.64.0 - 201.70.95.255 | 8192 |\n| B | 2 | 2048 | /21 | 201.70.96.0 - 201.70.111.255 | 4096 |\n| C | 4 | 512 | /23 | 201.70.112.0 - 201.70.119.255 | 2048 |\n| Unused | — | — | /21 | 201.70.120.0 - 201.70.127.255 | 2048 |\n\n**Result: 14336 addresses allocated, 2048 remaining as the block 201.70.120.0/21.**\n\n#### (b) ARP and ICMP [6]\n\nBoth are **network-layer** companion protocols to IP. Neither carries user data — each exists to make IP delivery workable.\n\n**ARP — Address Resolution Protocol**\n\n**Purpose:** to find the **physical (MAC) address** of a machine when only its **logical (IP) address** is known. This is necessary because a frame travelling across a physical network must be addressed with a MAC address, but applications and routing work entirely with IP addresses.\n\n**Operation:**\n\n1. The sender checks its **ARP cache** for the required IP address. If found, it uses the stored MAC address and stops.\n2. Otherwise it **broadcasts** an ARP request frame: *\"Who has IP 192.168.1.10? Tell 192.168.1.5\"*. Every host on the physical network receives it.\n3. Only the host owning that IP address replies, with an **ARP reply sent unicast** directly back to the asker, containing its MAC address.\n4. The sender stores the mapping in its cache with a timeout, so the broadcast is not repeated for every packet.\n\n**Example:** host 192.168.1.5 wants to send a packet to 192.168.1.10 on the same LAN. It broadcasts an ARP request; 192.168.1.10 replies with its MAC address; the frame is then sent directly to that MAC address.\n\n**ICMP — Internet Control Message Protocol**\n\n**Purpose:** IP is a best-effort protocol with no error reporting and no management mechanism. ICMP fills both gaps. Every ICMP message is **encapsulated inside an IP datagram** (protocol number 1).\n\n| Category | Message types |\n|---|---|\n| **Error reporting** | Destination unreachable, source quench, time exceeded, parameter problem, redirection |\n| **Query** | Echo request and reply, timestamp request and reply |\n\n**Example 1 — `ping`.** Sends an ICMP **echo request**; the destination replies with an **echo reply**. This confirms reachability and measures round-trip time.\n\n**Example 2 — `traceroute`.** Sends datagrams with deliberately small TTL values. Each router that discards a datagram whose TTL has reached zero returns an ICMP **time exceeded** message, revealing the routers along the path one hop at a time.\n\n**Comparison:**\n\n| Parameter | ARP | ICMP |\n|---|---|---|\n| Purpose | Resolve IP address to MAC address | Report errors and query host status |\n| Encapsulated in | A data link frame directly | An IP datagram |\n| Scope | One physical network only (broadcast does not cross routers) | End to end, across the whole internetwork |\n| Typical use | Every outgoing frame on a LAN | `ping`, `traceroute`, error reporting |",
+      "key_points": [
+        "$/18 = 16384$ addresses, 201.70.64.0 to 201.70.127.255",
+        "8192 needs /19, 2048 needs /21, 512 needs /23; allocate largest first for alignment",
+        "Allocated $= 8192 + 4096 + 2048 = 14336$; remaining $= 2048$ (201.70.120.0/21)",
+        "ARP resolves IP to MAC by broadcast request and unicast reply, cached with a timeout",
+        "ICMP reports IP errors and answers queries; it is encapsulated inside IP datagrams",
+        "ping uses ICMP echo request/reply; traceroute uses ICMP time exceeded"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "*(Any three of the following were required; all five are given here for completeness.)*\n\n#### (a) TCP three-way handshake and connection termination\n\nTCP is connection-oriented, so a connection must be **established** before data flows and **released** afterwards.\n\n**Connection establishment — the three-way handshake**\n\n```\n   Client                        Server\n     |                              |\n     |----- SYN, seq = x ---------->|   (1)\n     |                              |\n     |<-- SYN+ACK, seq = y,         |   (2)\n     |        ack = x+1 ------------|\n     |                              |\n     |----- ACK, seq = x+1,         |   (3)\n     |        ack = y+1 ----------->|\n     |                              |\n     |====== connection open =======|\n```\n\n1. **SYN** — the client sends a segment with the SYN flag set and its **initial sequence number** $x$. It consumes one sequence number and carries no data.\n2. **SYN + ACK** — the server acknowledges with $ack = x+1$ and sends its own initial sequence number $y$. This single segment does double duty, which is why the handshake needs three steps rather than four.\n3. **ACK** — the client acknowledges with $ack = y+1$. The connection is now open in both directions.\n\n**Why three steps?** Both sides must agree on sequence numbers *and* confirm the other is reachable. A two-way exchange would leave the client's sequence number unconfirmed and would allow a delayed duplicate SYN from an old connection to open a bogus one.\n\n**Connection termination — the four-way handshake**\n\n```\n   Client                        Server\n     |----- FIN, seq = u --------->|   (1)\n     |<---- ACK, ack = u+1 --------|   (2)\n     |                             |\n     |      (half-close: server may still send)\n     |                             |\n     |<---- FIN, seq = v ----------|   (3)\n     |----- ACK, ack = v+1 ------->|   (4)\n```\n\nTermination needs **four** steps because TCP connections are full-duplex and each direction must be closed independently. After step 2 the connection is **half-closed** — the client will send no more data but can still receive, which lets a server finish sending a response it had already begun.\n\n#### (b) SMTP\n\n**SMTP** (Simple Mail Transfer Protocol) is the application-layer protocol used to **push** electronic mail across the Internet. It uses **TCP port 25**.\n\n**Components of an email system:**\n\n| Component | Role |\n|---|---|\n| **UA** (User Agent) | Composes, reads and manages mail for the user |\n| **MTA** (Message Transfer Agent) | Transfers mail between systems — this is what SMTP implements |\n| **MAA** (Message Access Agent) | Lets the user pull mail from the mailbox (POP3, IMAP) |\n\n**Flow of a message:**\n\n```\n  Sender UA --> Sender MTA ==SMTP==> Receiver MTA --> mailbox\n                                                         |\n                                            POP3/IMAP    v\n                                      Receiver UA <-------\n```\n\n**Three phases of an SMTP transfer:** connection establishment, message transfer, and connection termination.\n\n**Principal commands and responses:**\n\n| Command | Purpose |\n|---|---|\n| `HELO` / `EHLO` | Identify the sending host |\n| `MAIL FROM` | Identify the sender |\n| `RCPT TO` | Identify each recipient |\n| `DATA` | Begin the message body, ended by a line containing only a dot |\n| `QUIT` | Terminate the connection |\n\nResponses are three-digit codes: **2xx** success, **3xx** intermediate, **4xx** temporary failure, **5xx** permanent failure.\n\n**Limitation:** SMTP can only *push* mail to a server, and it originally handled only 7-bit ASCII. **MIME** extends it to carry binary data, images and non-ASCII text by encoding them as ASCII, and POP3 or IMAP is needed to retrieve mail from the mailbox.\n\n#### (c) HTTPS and SSL/TLS\n\n**HTTPS** is not a new protocol — it is ordinary **HTTP carried inside a TLS session**, on **TCP port 443**. TLS sits between the application and transport layers, so HTTP needs no modification.\n\n```\n  +------------------+\n  |   HTTP           |\n  +------------------+\n  |   SSL / TLS      |   <- added security layer\n  +------------------+\n  |   TCP            |\n  +------------------+\n  |   IP             |\n  +------------------+\n```\n\n**Security services provided:**\n\n| Service | Mechanism |\n|---|---|\n| **Confidentiality** | Symmetric encryption (AES) of all application data |\n| **Integrity** | Message authentication code over each record |\n| **Authentication** | The server proves its identity with an X.509 **digital certificate** signed by a Certificate Authority |\n| **Replay protection** | Sequence numbers included in the MAC computation |\n\n**The TLS handshake, in outline:**\n\n1. The client sends `ClientHello` with the TLS versions and cipher suites it supports, plus a random value.\n2. The server replies with `ServerHello` choosing a cipher suite, and sends its **certificate**.\n3. The client validates the certificate against its trusted CA list, checking the signature, the expiry date and that the domain name matches.\n4. Both sides perform a key exchange to agree a **shared secret**, from which the symmetric session keys are derived.\n5. Both send `Finished`, and all subsequent HTTP traffic is encrypted.\n\n**Key insight:** TLS uses **asymmetric** cryptography only during the handshake, to authenticate the server and establish the shared secret. The bulk data is then protected with much faster **symmetric** encryption — this hybrid approach gives both strong security and practical performance.\n\n#### (d) Features of IPv6\n\n**IPv6** was designed to replace IPv4, whose 32-bit address space of about 4.3 billion addresses was exhausted.\n\n| Feature | Description |\n|---|---|\n| **128-bit address** | $2^{128}$ addresses, written as eight groups of four hexadecimal digits separated by colons, e.g. `2001:0db8:85a3::8a2e:0370:7334` |\n| **Simplified header** | A fixed **40-byte** header with only 8 fields, against IPv4's 13 variable fields — faster for routers to process |\n| **Extension headers** | Options moved out of the base header into optional chained extension headers, examined only when needed |\n| **No fragmentation by routers** | Only the source fragments, using path MTU discovery, which removes work from routers |\n| **No header checksum** | Removed entirely, since the data link and transport layers already check integrity — avoiding recomputation at every hop |\n| **Built-in security** | IPsec support for authentication and encryption was designed in rather than added on |\n| **Better QoS** | *Flow label* and *traffic class* fields allow routers to identify and prioritise packets of a stream |\n| **Autoconfiguration** | A host can configure its own address without a DHCP server (stateless address autoconfiguration) |\n| **Anycast addressing** | A new address type delivering to the *nearest* member of a group |\n\n**Address types:** unicast (one destination), multicast (all members of a group), and anycast (the nearest member). Note that IPv6 has **no broadcast** address — its role is taken by multicast to the all-nodes group.\n\n**Transition mechanisms:** dual stack (run both protocols), tunnelling (carry IPv6 inside IPv4 datagrams), and header translation.\n\n#### (e) Polling and reservation\n\nBoth are **controlled access** methods, in which stations consult one another to decide who may send — unlike random access (ALOHA, CSMA), where stations transmit whenever they wish and risk collisions.\n\n**Polling**\n\nOne station is designated the **primary** and all others are **secondary**. The primary controls the link entirely; secondaries follow its instructions and never initiate a transfer.\n\n```\n            +-----------+\n            |  Primary  |\n            +-----+-----+\n                  |\n     +------------+------------+\n     |            |            |\n  +--+--+      +--+--+      +--+--+\n  | S1  |      | S2  |      | S3  |\n  +-----+      +-----+      +-----+\n```\n\n| Function | Operation |\n|---|---|\n| **Poll** | The primary asks each secondary in turn whether it has data. The secondary replies with a NAK if it has nothing, or with the data itself if it has. |\n| **Select** | The primary has data to send and first alerts the chosen secondary with a SEL frame, waiting for acknowledgement before sending. |\n\n**Advantage:** no collisions ever occur, and access delay is bounded and predictable.\n**Disadvantage:** polling messages themselves consume bandwidth, and the primary is a single point of failure.\n\n**Reservation**\n\nTime is divided into intervals. Each interval begins with a short **reservation frame** containing one minislot per station. A station wishing to transmit sets its own minislot bit. After the reservation frame, the stations that made a reservation transmit **in the order of their minislots**.\n\n```\n   +-------------------+----------+----------+\n   | reservation frame |  data    |  data    |\n   | 1 0 1 0 1         | from S1  | from S3  |  ...\n   +-------------------+----------+----------+\n     ^ ^ ^ ^ ^\n     S1 S2 S3 S4 S5  (bits set = want to send)\n```\n\n**Advantage:** collision-free and much more efficient than polling under heavy load, since the reservation frame is short and fixed in size regardless of how many stations have data.\n**Disadvantage:** the reservation frame is sent even when the network is idle, so it wastes capacity under light load.\n\nReservation is used in satellite links and in some wireless networks where propagation delay makes collision detection impractical.",
+      "key_points": [
+        "TCP opens with a three-way handshake (SYN, SYN+ACK, ACK) and closes with four steps",
+        "Termination needs four steps because each full-duplex direction closes independently",
+        "SMTP pushes mail on TCP port 25 using HELO, MAIL FROM, RCPT TO, DATA, QUIT",
+        "HTTPS is HTTP inside TLS on port 443, using asymmetric crypto only for the handshake",
+        "IPv6 has 128-bit addresses, a fixed 40-byte header, no router fragmentation and no checksum",
+        "Polling uses a primary station; reservation uses minislots before each data interval"
+      ]
+    }
+  }
+}
