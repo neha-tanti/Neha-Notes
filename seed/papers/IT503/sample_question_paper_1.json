@@ -1,0 +1,642 @@
+{
+  "subject_code": "IT503",
+  "title": "Sample Question Paper 1",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "If $f(n) = 3n^{2} + 5n + 2$, which statement is correct?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$f(n) = \\Theta(n)$"
+        },
+        {
+          "key": "b",
+          "text": "$f(n) = \\Theta(n^{3})$"
+        },
+        {
+          "key": "c",
+          "text": "$f(n) = \\Theta(n^{2})$"
+        },
+        {
+          "key": "d",
+          "text": "$f(n) = \\Theta(2^{n})$"
+        }
+      ],
+      "is_preview": true
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "The worst-case time complexity of merge sort on $n$ elements is",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$O(n^{2})$"
+        },
+        {
+          "key": "b",
+          "text": "$O(n)$"
+        },
+        {
+          "key": "c",
+          "text": "$O(\\log n)$"
+        },
+        {
+          "key": "d",
+          "text": "$O(n \\log n)$"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Using the Master theorem, evaluate the recurrence $T(n) = 4T(n/2) + n^{2}$. The correct solution is",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\Theta(n^{2})$"
+        },
+        {
+          "key": "b",
+          "text": "$\\Theta(n^{2} \\log n)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\Theta(n^{3})$"
+        },
+        {
+          "key": "d",
+          "text": "$\\Theta(n \\log n)$"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "An undirected graph has edges 0-1 (4), 0-2 (1), 2-1 (2), 1-3 (1) and 2-3 (5). The shortest distance from vertex 0 to vertex 3 is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "4"
+        },
+        {
+          "key": "b",
+          "text": "5"
+        },
+        {
+          "key": "c",
+          "text": "6"
+        },
+        {
+          "key": "d",
+          "text": "7"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "The greedy strategy for the fractional knapsack problem selects items in decreasing order of",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "profit-to-weight ratio"
+        },
+        {
+          "key": "b",
+          "text": "profit alone"
+        },
+        {
+          "key": "c",
+          "text": "weight alone"
+        },
+        {
+          "key": "d",
+          "text": "item index"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "Jobs (deadline, profit): J1 (2, 100), J2 (1, 19), J3 (2, 27), J4 (1, 25), J5 (3, 15); each job takes one unit of time. The maximum profit by greedy job sequencing is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "152"
+        },
+        {
+          "key": "b",
+          "text": "142"
+        },
+        {
+          "key": "c",
+          "text": "127"
+        },
+        {
+          "key": "d",
+          "text": "186"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "A student claims that the nearest-neighbour greedy heuristic always produces an optimal TSP tour. Evaluate the claim.",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L5",
+      "options": [
+        {
+          "key": "a",
+          "text": "False: it gives a feasible tour quickly but the tour can be far from optimal"
+        },
+        {
+          "key": "b",
+          "text": "True: greedy choices are always globally optimal for TSP"
+        },
+        {
+          "key": "c",
+          "text": "True: it runs in polynomial time, so it must be optimal"
+        },
+        {
+          "key": "d",
+          "text": "False: it can never produce a valid tour"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "0/1 knapsack: weights (2, 3, 4), profits (3, 4, 5) and capacity 5. The maximum profit is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "5"
+        },
+        {
+          "key": "b",
+          "text": "7"
+        },
+        {
+          "key": "c",
+          "text": "8"
+        },
+        {
+          "key": "d",
+          "text": "9"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "The prefix function ($\\pi$ table) of the pattern ABABAC used in the KMP algorithm is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "0 0 1 2 0 0"
+        },
+        {
+          "key": "b",
+          "text": "0 1 2 3 4 0"
+        },
+        {
+          "key": "c",
+          "text": "0 0 1 2 3 0"
+        },
+        {
+          "key": "d",
+          "text": "0 0 0 0 0 0"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "The max-flow min-cut theorem states that the value of a maximum flow equals",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "the number of edges in the network"
+        },
+        {
+          "key": "b",
+          "text": "the capacity of a minimum cut"
+        },
+        {
+          "key": "c",
+          "text": "the sum of all edge capacities"
+        },
+        {
+          "key": "d",
+          "text": "the length of the shortest path"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "$n$ PUSH, POP and MULTIPOP operations are performed on an initially empty stack. The amortized cost per operation is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "$O(1)$"
+        },
+        {
+          "key": "b",
+          "text": "$O(n)$"
+        },
+        {
+          "key": "c",
+          "text": "$O(\\log n)$"
+        },
+        {
+          "key": "d",
+          "text": "$O(n^{2})$"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "A minimisation problem has optimal cost 40 and an algorithm is a 2-approximation. Which output cost is impossible for this algorithm?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L5",
+      "options": [
+        {
+          "key": "a",
+          "text": "40"
+        },
+        {
+          "key": "b",
+          "text": "90"
+        },
+        {
+          "key": "c",
+          "text": "60"
+        },
+        {
+          "key": "d",
+          "text": "80"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Define the asymptotic notations Big-O, Big-Omega and Big-Theta mathematically. Give one example of each.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L1",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Apply quick sort (first element as pivot) on 25, 17, 31, 13, 2, 27, 19 and show every partitioning step.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Design a greedy algorithm for the job sequencing problem with deadlines and apply it to jobs J1-J6 with profits (30, 25, 20, 18, 12, 10) and deadlines (2, 1, 2, 1, 3, 1). Find the schedule and the maximum profit.",
+      "marks": 5,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Analyze, using aggregate analysis, the amortized cost per operation of a stack supporting PUSH, POP and MULTIPOP, and show that it is O(1).",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Design a 2-approximation algorithm for the travelling salesman problem with triangle inequality using a minimum spanning tree, and justify its approximation ratio.",
+      "marks": 5,
+      "co": "CO5",
+      "bl": "L6"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Explain the general method of divide and conquer with its control abstraction. [4]\n(b) Describe merge sort and derive its time complexity from the recurrence $T(n) = 2T(n/2) + n$. [6]\n(c) Apply merge sort on 52, 17, 89, 34, 61, 8, 45, 23 and show the divide and merge steps. [5]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L3",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Define a minimum spanning tree and state the cut property. [3]\n(b) A company must lay cable between five offices A-E at minimum total cost; the link costs are AB (4), AC (3), BC (1), BD (2), CD (4), CE (2), DE (3). Apply Kruskal's algorithm to find the cabling plan. Show the sorted edge list and each decision. [7]\n(c) Apply Prim's algorithm from vertex A on the same graph and compare the complexities of Prim's and Kruskal's algorithms. [5]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L3"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Explain the branch and bound method and the FIFO, LIFO and least-cost search strategies. [4]\n(b) Design and solve the 0/1 knapsack instance $n = 4$, profits (10, 10, 12, 18), weights (2, 4, 6, 9), $M = 15$ using least-cost branch and bound. Show the state-space tree with bounds. [8]\n(c) Analyze why branch and bound explores fewer nodes than exhaustive search while its worst case remains $O(2^{n})$. [3]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Explain the KMP algorithm and derive its $O(n + m)$ time complexity using an amortized argument. [5]\n(b) Compute the prefix function ($\\pi$ table) for the pattern \"ababaca\". [4]\n(c) Apply KMP to find the pattern \"ABABAC\" in the text \"ABABABABAC\". Show the comparisons and shifts. [6]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Explain the Ford-Fulkerson method, residual graph and augmenting path. [4]\n(b) In a data network with source s and sink t, the link capacities are s$\\to$a (16), s$\\to$c (13), a$\\to$b (12), c$\\to$a (4), b$\\to$c (9), c$\\to$d (14), d$\\to$b (7), b$\\to$t (20), d$\\to$t (4). Find the maximum data flow and show each augmenting path. [7]\n(c) State the max-flow min-cut theorem and identify a minimum cut for the flow found in part (b). [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L5"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "c",
+      "solution": "For $\\Theta$ we must bound $f(n)$ from **both sides** by $n^{2}$.\n\n**Lower bound:** for all $n \\ge 1$\n\n$$3n^{2} \\le 3n^{2} + 5n + 2$$\n\n**Upper bound:** since $5n \\le 5n^{2}$ and $2 \\le 2n^{2}$ for $n \\ge 1$,\n\n$$3n^{2} + 5n + 2 \\le 10n^{2}$$\n\nSo with $c_{1} = 3$, $c_{2} = 10$, $n_{0} = 1$ the definition of $\\Theta(n^{2})$ is satisfied.\n\n**Why the others fail:** $\\Theta(n)$ is too small (the $n^{2}$ term grows faster), $\\Theta(n^{3})$ and $\\Theta(2^{n})$ are only valid upper bounds, not tight ones.",
+      "key_points": [
+        "Highest-degree term decides the order: $n^{2}$",
+        "Constants $c_{1} = 3$, $c_{2} = 10$, $n_{0} = 1$ work",
+        "$\\Theta$ needs a tight bound on both sides"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "d",
+      "solution": "Merge sort always splits the array into **two equal halves**, so the split is independent of the data:\n\n$$T(n) = 2T(n/2) + \\Theta(n)$$\n\nThe $\\Theta(n)$ term is the cost of merging. Solving gives\n\n$$T(n) = \\Theta(n \\log n)$$\n\n**Note:** best, average and worst cases are all $\\Theta(n \\log n)$ — unlike quick sort, merge sort has no bad input. $O(n^{2})$ is the worst case of quick sort, not merge sort.",
+      "key_points": [
+        "Recurrence $T(n) = 2T(n/2) + \\Theta(n)$",
+        "Best = average = worst = $\\Theta(n \\log n)$",
+        "Splitting is data-independent, so no worst-case input exists"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "b",
+      "solution": "Here $a = 4$, $b = 2$, $f(n) = n^{2}$.\n\n$$n^{\\log_b a} = n^{\\log_2 4} = n^{2}$$\n\nSince $f(n) = \\Theta(n^{2}) = \\Theta(n^{\\log_b a})$, this is **Case 2** of the Master theorem, which gives\n\n$$T(n) = \\Theta(n^{\\log_b a} \\log n) = \\Theta(n^{2}\\log n)$$\n\n**Why not (a):** Case 2 adds an extra $\\log n$ factor because every one of the $\\log_2 n$ levels of the recursion tree costs $\\Theta(n^{2})$.",
+      "key_points": [
+        "$a = 4$, $b = 2 \\Rightarrow n^{\\log_2 4} = n^{2}$",
+        "$f(n)$ matches $n^{\\log_b a}$, so Case 2 applies",
+        "Answer $\\Theta(n^{2} \\log n)$, not $\\Theta(n^{2})$"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "a",
+      "solution": "Enumerate the candidate paths from 0 to 3:\n\n| Path | Cost |\n|---|---|\n| $0 \\to 1 \\to 3$ | $4 + 1 = 5$ |\n| $0 \\to 2 \\to 3$ | $1 + 5 = 6$ |\n| $0 \\to 2 \\to 1 \\to 3$ | $1 + 2 + 1 = 4$ |\n\nThe minimum is **4**, through vertex 2 and then vertex 1.\n\nDijkstra's algorithm finds the same value: it first settles vertex 2 at distance 1, relaxes $2 \\to 1$ to give $d[1] = 3$, and then relaxes $1 \\to 3$ to give $d[3] = 4$.",
+      "key_points": [
+        "Shortest path is $0 \\to 2 \\to 1 \\to 3$",
+        "The direct edge 0-1 (4) is not on the shortest path",
+        "Minimum distance $= 4$"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "a",
+      "solution": "The greedy criterion is the **value density**\n\n$$\\frac{p_{i}}{w_{i}}$$\n\nEach unit of capacity should buy as much profit as possible, so items with the highest $p_i/w_i$ are loaded first and the last item may be taken as a fraction.\n\n**Why the others fail:** sorting by profit alone can pick a heavy, low-density item that blocks several better ones; sorting by weight alone ignores profit completely; item index is arbitrary. Only the ratio rule is provably optimal for the *fractional* version.",
+      "key_points": [
+        "Greedy criterion is $p_i / w_i$ in non-increasing order",
+        "Profit-only and weight-only rules are not optimal",
+        "The ratio rule is optimal only when items can be split"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "b",
+      "solution": "Sort by **decreasing profit**: J1 (100), J3 (27), J4 (25), J2 (19), J5 (15). Maximum deadline is 3, so slots are 1, 2, 3.\n\n| Job | Deadline | Latest free slot | Action |\n|---|---|---|---|\n| J1 | 2 | 2 | place, profit 100 |\n| J3 | 2 | 1 | place, profit 127 |\n| J4 | 1 | none | reject |\n| J2 | 1 | none | reject |\n| J5 | 3 | 3 | place, profit 142 |\n\nSchedule: J3 $\\to$ J1 $\\to$ J5.\n\n$$\\text{Profit} = 100 + 27 + 15 = 142$$",
+      "key_points": [
+        "Sort by decreasing profit, place each job in its latest free slot",
+        "Feasible schedule J3 $\\to$ J1 $\\to$ J5 using slots 1, 2, 3",
+        "Maximum profit $= 142$ with 3 jobs completed"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "a",
+      "solution": "The claim is **false**. Nearest-neighbour always returns a *valid* tour in $O(n^{2})$ time, but it is only a heuristic.\n\nBecause it commits to the closest unvisited city at every step, it can be forced to take one very long edge at the end to close the tour. The ratio to the optimum can grow like $\\Theta(\\log n)$, so the tour is not bounded by any constant factor in general.\n\n**Why the others fail:** (b) is wrong because TSP has no greedy-choice property; (c) confuses polynomial running time with optimality — TSP is NP-hard, so a polynomial exact algorithm would imply P = NP; (d) is wrong because the heuristic always does produce a tour.",
+      "key_points": [
+        "Nearest-neighbour is a heuristic, not an exact algorithm",
+        "It always returns a valid tour, but possibly a poor one",
+        "Polynomial running time does not imply optimality for an NP-hard problem"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "b",
+      "solution": "Check every feasible subset against capacity $W = 5$:\n\n| Items | Weight | Profit |\n|---|---|---|\n| {1} | 2 | 3 |\n| {2} | 3 | 4 |\n| {3} | 4 | 5 |\n| {1, 2} | 5 | **7** |\n| {1, 3} | 6 | infeasible |\n| {2, 3} | 7 | infeasible |\n\nThe best feasible choice is items 1 and 2 with weight exactly 5 and profit 7.\n\n**Note:** the greedy ratio rule would pick item 1 ($3/2 = 1.5$) then item 2 ($4/3 \\approx 1.33$) and happens to agree here, but greedy is *not* guaranteed to be optimal for 0/1 knapsack.",
+      "key_points": [
+        "Only subsets with total weight $\\le 5$ are feasible",
+        "Best subset is $\\{1, 2\\}$ with weight 5",
+        "Maximum profit $= 7$"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "c",
+      "solution": "$\\pi[q]$ is the length of the longest **proper prefix** of $P[1..q]$ that is also a suffix of $P[1..q]$.\n\n| $q$ | $P[1..q]$ | Longest border | $\\pi[q]$ |\n|---|---|---|---|\n| 1 | A | — | 0 |\n| 2 | AB | — | 0 |\n| 3 | ABA | A | 1 |\n| 4 | ABAB | AB | 2 |\n| 5 | ABABA | ABA | 3 |\n| 6 | ABABAC | — | 0 |\n\nSo the table is **0 0 1 2 3 0**. The last entry drops to 0 because no prefix of the pattern ends in C.",
+      "key_points": [
+        "$\\pi[q]$ = length of the longest proper prefix that is also a suffix",
+        "$\\pi = [0, 0, 1, 2, 3, 0]$ for ABABAC",
+        "A mismatch after position 5 shifts the pattern to state 3, not to 0"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "b",
+      "solution": "For any $s$-$t$ cut $(S, T)$, every unit of flow must cross from $S$ to $T$, so\n\n$$|f| \\le c(S, T)$$\n\nThe theorem states that this bound is **tight**: the maximum flow value equals the **minimum cut capacity**.\n\nWhen Ford-Fulkerson terminates there is no augmenting path, so the set $S$ of vertices reachable from $s$ in the residual graph defines a cut whose forward edges are all saturated and whose backward edges carry zero flow — giving $|f| = c(S, T)$.",
+      "key_points": [
+        "$|f| \\le c(S,T)$ for every cut; equality holds at the optimum",
+        "The min cut is read off from the final residual graph",
+        "Cut edges are saturated and reverse edges carry zero flow"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "a",
+      "solution": "A single MULTIPOP can cost $O(n)$, but that cost is not repeatable.\n\nEach element is pushed **at most once** and therefore popped **at most once**, so the total number of pops over the whole sequence is bounded by the total number of pushes, which is at most $n$. Hence the total cost of $n$ operations is $O(n)$ and\n\n$$\\text{amortized cost} = \\frac{O(n)}{n} = O(1)$$\n\nThis is the **aggregate method** of amortized analysis. Taking the worst case of a single operation ($O(n)$) and multiplying by $n$ would give a loose $O(n^{2})$ bound.",
+      "key_points": [
+        "Each element is pushed once and popped at most once",
+        "Total cost of $n$ operations is $O(n)$",
+        "Amortized cost per operation $= O(1)$ by aggregate analysis"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "b",
+      "solution": "For a minimisation problem a $\\rho$-approximation algorithm guarantees\n\n$$C \\le \\rho \\cdot C^{*}$$\n\nWith $\\rho = 2$ and $C^{*} = 40$ the output must satisfy\n\n$$40 \\le C \\le 80$$\n\nSo 40 (optimal), 60 and 80 (the boundary) are all allowed, but **90 exceeds the guarantee** and is impossible.\n\n**Note:** the cost can never be below $C^{*} = 40$ either, since 40 is the optimum.",
+      "key_points": [
+        "$\\rho$-approximation for minimisation: $C \\le \\rho \\cdot C^{*}$",
+        "Permitted range here is $40 \\le C \\le 80$",
+        "$C = 90$ violates the 2-approximation guarantee"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "Asymptotic notation describes how the running time of an algorithm grows as the input size $n$ becomes large, ignoring constants and lower-order terms.\n\n#### 1. Big-O (upper bound)\n\n$f(n) = O(g(n))$ if there exist positive constants $c$ and $n_{0}$ such that\n\n$$0 \\le f(n) \\le c\\,g(n)\n\\quad \\forall\\, n \\ge n_{0}$$\n\n**Example:** $f(n) = 3n + 7 = O(n)$, taking $c = 10$, $n_{0} = 1$. It states the algorithm is *no worse than* linear.\n\n#### 2. Big-Omega (lower bound)\n\n$f(n) = \\Omega(g(n))$ if there exist positive constants $c$ and $n_{0}$ such that\n\n$$0 \\le c\\,g(n) \\le f(n)\n\\quad \\forall\\, n \\ge n_{0}$$\n\n**Example:** $f(n) = 2n^{2} - n = \\Omega(n^{2})$, taking $c = 1$, $n_{0} = 1$. Any comparison sort is $\\Omega(n \\log n)$.\n\n#### 3. Big-Theta (tight bound)\n\n$f(n) = \\Theta(g(n))$ if there exist positive constants $c_{1}$, $c_{2}$ and $n_{0}$ such that\n\n$$0 \\le c_{1} g(n) \\le f(n) \\le c_{2} g(n)$$\n\nfor all $n \\ge n_{0}$.\n\n**Example:** $f(n) = 3n^{2} + 5n + 2 = \\Theta(n^{2})$ with $c_{1} = 3$, $c_{2} = 10$, $n_{0} = 1$.\n\n#### Relationship\n\n$$f = \\Theta(g) \\iff f = O(g) \\text{ and } f = \\Omega(g)$$\n\n| Notation | Meaning | Analogy |\n|---|---|---|\n| $O$ | at most | $\\le$ |\n| $\\Omega$ | at least | $\\ge$ |\n| $\\Theta$ | exactly | $=$ |",
+      "key_points": [
+        "$O$ = upper bound, $\\Omega$ = lower bound, $\\Theta$ = tight bound",
+        "Each definition needs constants $c$ and a threshold $n_{0}$",
+        "$f = \\Theta(g)$ holds exactly when $f = O(g)$ and $f = \\Omega(g)$",
+        "Example: $3n^{2}+5n+2 = \\Theta(n^{2})$ with $c_1 = 3$, $c_2 = 10$"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "**Partition rule:** the first element is the pivot. A left pointer $i$ moves right while $a[i] <$ pivot; a right pointer $j$ moves left while $a[j] >$ pivot. If $i < j$ swap $a[i]$ and $a[j]$; otherwise swap the pivot with $a[j]$, which puts the pivot in its final position.\n\n#### Pass 1 — pivot = 25\n\nArray: 25, 17, 31, 13, 2, 27, 19\n\n- $i$ stops at 31, $j$ stops at 19 $\\Rightarrow$ swap\n  $\\to$ 25, 17, **19**, 13, 2, 27, **31**\n- $i$ stops at 27, $j$ stops at 2, now $i > j$ $\\Rightarrow$ swap pivot with $a[j] = 2$\n  $\\to$ **2**, 17, 19, 13, **25**, 27, 31\n\nPivot 25 is now at position 5.\n\n$$[\\,2,\\ 17,\\ 19,\\ 13\\,]\\ \\ \\mathbf{25}\\ \\ [\\,27,\\ 31\\,]$$\n\n#### Pass 2 — left part, pivot = 2\n\n2, 17, 19, 13 — every element is larger than the pivot, so $j$ runs down to the pivot itself.\n\n$$\\mathbf{2}\\ \\ [\\,17,\\ 19,\\ 13\\,]$$\n\n#### Pass 3 — pivot = 17\n\n17, 19, 13\n\n- $i$ stops at 19, $j$ stops at 13 $\\Rightarrow$ swap $\\to$ 17, **13**, **19**\n- $i > j$ $\\Rightarrow$ swap pivot with 13 $\\to$ **13**, **17**, 19\n\n$$[\\,13\\,]\\ \\ \\mathbf{17}\\ \\ [\\,19\\,]$$\n\n#### Pass 4 — right part, pivot = 27\n\n27, 31 — $j$ moves past 31, so the pivot stays where it is.\n\n$$\\mathbf{27}\\ \\ [\\,31\\,]$$\n\n#### Final sorted array\n\n$$2,\\ 13,\\ 17,\\ 19,\\ 25,\\ 27,\\ 31$$\n\n**Complexity:** this input gives a reasonably balanced split, so the cost is close to $\\Theta(n \\log n)$. With an already sorted input and a first-element pivot the partition becomes maximally unbalanced and the cost degrades to $\\Theta(n^{2})$.",
+      "key_points": [
+        "Pivot 25 lands at position 5, splitting the array into 4 and 2 elements",
+        "Sorted output: $2, 13, 17, 19, 25, 27, 31$",
+        "Average case $\\Theta(n \\log n)$; sorted input with first-element pivot gives $\\Theta(n^{2})$",
+        "Quick sort sorts in place, so extra space is only the recursion stack"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "#### Greedy algorithm\n\nEach job takes one unit of time and earns its profit only if it finishes by its deadline.\n\n1. Sort all jobs in **non-increasing order of profit**\n2. Let $d_{\\max}$ be the largest deadline; create $d_{\\max}$ empty unit slots\n3. For each job in sorted order, scan from slot $\\min(d_{\\max}, d_{i})$ **downwards** and place the job in the first free slot\n4. If no free slot exists at or before its deadline, reject the job\n\n**Greedy choice:** placing a job as late as its deadline permits keeps the earlier slots free for jobs with tighter deadlines.\n\n#### Applying it\n\nSorted by profit: J1 (30, $d{=}2$), J2 (25, $d{=}1$), J3 (20, $d{=}2$), J4 (18, $d{=}1$), J5 (12, $d{=}3$), J6 (10, $d{=}1$).\n\n$d_{\\max} = 3$, so slots are $[1], [2], [3]$.\n\n| Job | Profit | Deadline | Slot chosen | Profit so far |\n|---|---|---|---|---|\n| J1 | 30 | 2 | slot 2 | 30 |\n| J2 | 25 | 1 | slot 1 | 55 |\n| J3 | 20 | 2 | none free | 55 |\n| J4 | 18 | 1 | none free | 55 |\n| J5 | 12 | 3 | slot 3 | 67 |\n| J6 | 10 | 1 | none free | 67 |\n\n#### Result\n\n$$\\text{Sequence: } J2 \\to J1 \\to J5$$\n\n$$\\text{Max profit} = 25 + 30 + 12 = 67$$\n\n**Jobs completed:** 3 out of 6.\n\n**Complexity:** sorting takes $O(n \\log n)$ and the slot scan takes $O(n\\,d_{\\max})$ in the simple array version, giving $O(n^{2})$ overall; using a disjoint-set structure for \"next free slot\" reduces it to $O(n \\log n)$.",
+      "key_points": [
+        "Sort by decreasing profit, then fill the latest free slot before the deadline",
+        "Schedule $J2 \\to J1 \\to J5$ in slots 1, 2, 3",
+        "Maximum profit $= 67$, three jobs completed",
+        "$O(n^{2})$ with array scan, $O(n \\log n)$ with union-find"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### The operations\n\n| Operation | Actual cost |\n|---|---|\n| PUSH($S$, $x$) | 1 |\n| POP($S$) | 1 |\n| MULTIPOP($S$, $k$) | $\\min(k, \\lvert S \\rvert)$ |\n\nA single MULTIPOP on a stack holding $n$ items costs $O(n)$, so the naive worst-case bound for $n$ operations is $O(n^{2})$. Aggregate analysis shows this is far too pessimistic.\n\n#### Aggregate argument\n\nStart from an **empty stack** and perform any sequence of $n$ operations.\n\n- Each PUSH adds exactly one object, so at most $n$ objects are ever pushed.\n- Every POP, and every single pop performed inside a MULTIPOP, removes one object that was pushed earlier.\n- An object can be removed **at most once**.\n\nTherefore the total number of pop actions over the whole sequence is bounded by the number of pushes:\n\n$$\\text{total pops} \\le \\text{total pushes} \\le n$$\n\nTotal cost of the sequence:\n\n$$T(n) \\le n + n = O(n)$$\n\n#### Amortized cost\n\n$$\\hat{c} = \\frac{T(n)}{n} = \\frac{O(n)}{n} = O(1)$$\n\n#### Interpretation\n\nThe expensive MULTIPOP is *paid for* by the cheap PUSH operations that put the elements on the stack in the first place. A costly operation cannot occur repeatedly, because it empties the structure it depends on.\n\n**Note:** this is a worst-case bound over any sequence, not an average over random inputs — no probability is involved.",
+      "key_points": [
+        "Each object is pushed once and popped at most once",
+        "Total cost of $n$ operations is $O(n)$, not $O(n^{2})$",
+        "Amortized cost $\\hat{c} = T(n)/n = O(1)$",
+        "Amortized analysis is worst case over a sequence, not an average-case analysis"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "TSP is NP-hard, so no polynomial exact algorithm is known. When the cost function satisfies the **triangle inequality**\n\n$$c(u, w) \\le c(u, v) + c(v, w)$$\n\na simple MST-based heuristic gives a tour that is provably at most twice the optimum.\n\n#### Algorithm APPROX-TSP-TOUR($G$, $c$)\n\n1. Select any vertex $r$ as the root\n2. Build a minimum spanning tree $T$ of $G$ from $r$ (Prim's algorithm)\n3. Let $H$ be the list of vertices in **preorder** of $T$\n4. Return the Hamiltonian cycle that visits the vertices in the order $H$, returning to $r$\n\n**Running time:** $O(V^{2})$ with Prim's algorithm on an adjacency matrix (dense graph).\n\n#### Proof of the ratio\n\n**Step 1 — MST is a lower bound.** Deleting any one edge from an optimal tour $H^{*}$ leaves a spanning tree. Since $T$ is a *minimum* spanning tree and costs are non-negative,\n\n$$c(T) \\le c(H^{*})$$\n\n**Step 2 — full walk costs twice the tree.** A complete walk $W$ that traverses every edge of $T$ exactly twice visits all vertices and satisfies\n\n$$c(W) = 2\\,c(T)$$\n\n**Step 3 — shortcutting does not increase cost.** $W$ repeats vertices. Deleting a repeated visit replaces a path $u \\to v \\to w$ by the direct edge $u \\to w$, which by the triangle inequality is no longer. Hence\n\n$$c(H) \\le c(W)$$\n\n**Combining:**\n\n$$c(H) \\le 2\\,c(T) \\le 2\\,c(H^{*})$$\n\nSo the tour produced is at most **twice** the optimal tour, i.e. the algorithm has approximation ratio $\\rho = 2$.\n\n**Caution:** without the triangle inequality no constant-factor approximation for TSP exists unless P = NP.",
+      "key_points": [
+        "Build MST, take a preorder walk, shortcut repeated vertices",
+        "$c(T) \\le c(H^{*})$ because removing an edge from a tour leaves a spanning tree",
+        "Full walk costs $2c(T)$; shortcutting cannot increase cost under triangle inequality",
+        "Gives $c(H) \\le 2c(H^{*})$, so $\\rho = 2$ in $O(V^{2})$ time"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "**(a) General method of divide and conquer**\n\nA problem instance $P$ of size $n$ is solved in three stages:\n\n1. **Divide** — split $P$ into $a$ smaller sub-problems, each of size $n/b$\n2. **Conquer** — solve each sub-problem recursively; if the instance is small enough, solve it directly\n3. **Combine** — merge the sub-solutions into a solution for $P$\n\n**Control abstraction:**\n\n```\nAlgorithm DAndC(P)\n    if Small(P) then\n        return S(P)                  // solve directly\n    else\n        divide P into P1, P2, ..., Pk\n        return Combine( DAndC(P1),\n                        DAndC(P2),\n                        ...,\n                        DAndC(Pk) )\n```\n\nThe cost follows the general recurrence\n\n$$T(n) = a\\,T(n/b) + f(n)$$\n\nwhere $f(n)$ is the divide-plus-combine cost. Examples: binary search ($a{=}1$, $b{=}2$), merge sort and quick sort ($a{=}2$, $b{=}2$), Strassen's multiplication ($a{=}7$, $b{=}2$).\n\n**(b) Merge sort and its complexity**\n\n**Method:**\n1. If the array has one element it is already sorted\n2. Divide the array into two halves at the midpoint\n3. Recursively sort each half\n4. **Merge** the two sorted halves by repeatedly taking the smaller front element\n\nMerging two sorted lists of total length $n$ needs $n - 1$ comparisons in the worst case, i.e. $\\Theta(n)$ work. Hence\n\n$$T(n) = 2T(n/2) + n,\\quad T(1) = 1$$\n\n**Solving by the recursion-tree method:**\n\n- Level 0: 1 problem of size $n$, cost $n$\n- Level 1: 2 problems of size $n/2$, cost $2 \\cdot (n/2) = n$\n- Level $i$: $2^{i}$ problems of size $n/2^{i}$, cost $n$\n\nThe tree has depth $\\log_{2} n$, and **every level costs $n$**:\n\n$$T(n) = n \\cdot (\\log_{2} n + 1)$$\n\n$$T(n) = \\Theta(n \\log n)$$\n\n**By the Master theorem:** $a = 2$, $b = 2$, $n^{\\log_2 2} = n$ and $f(n) = n$, so Case 2 applies and $T(n) = \\Theta(n \\log n)$.\n\n| Case | Complexity |\n|---|---|\n| Best | $\\Theta(n \\log n)$ |\n| Average | $\\Theta(n \\log n)$ |\n| Worst | $\\Theta(n \\log n)$ |\n| Space | $\\Theta(n)$ auxiliary |\n\nMerge sort is **stable** but not in place.\n\n**(c) Trace on 52, 17, 89, 34, 61, 8, 45, 23**\n\n**Divide phase:**\n\n$$[52, 17, 89, 34, 61, 8, 45, 23]$$\n\n$$[52, 17, 89, 34]\\ \\ |\\ \\ [61, 8, 45, 23]$$\n\n$$[52, 17]\\ |\\ [89, 34]\\ |\\ [61, 8]\\ |\\ [45, 23]$$\n\n$$[52]\\,[17]\\,[89]\\,[34]\\,[61]\\,[8]\\,[45]\\,[23]$$\n\n**Merge phase:**\n\n| Step | Result |\n|---|---|\n| merge pairs | $[17, 52]\\ [34, 89]\\ [8, 61]\\ [23, 45]$ |\n| merge 2's into 4's | $[17, 34, 52, 89]\\ [8, 23, 45, 61]$ |\n| final merge | $[8, 17, 23, 34, 45, 52, 61, 89]$ |\n\n**Final merge in detail:** compare 17 vs 8 $\\to$ 8; 17 vs 23 $\\to$ 17; 34 vs 23 $\\to$ 23; 34 vs 45 $\\to$ 34; 52 vs 45 $\\to$ 45; 52 vs 61 $\\to$ 52; 89 vs 61 $\\to$ 61; then 89.\n\n**Result: $8, 17, 23, 34, 45, 52, 61, 89$** — with $n = 8$ the tree has 3 levels, so about $8 \\times 3 = 24$ comparisons.",
+      "key_points": [
+        "Divide-conquer-combine with recurrence $T(n) = aT(n/b) + f(n)$",
+        "Merge sort: $T(n) = 2T(n/2) + n \\Rightarrow \\Theta(n \\log n)$ in all cases",
+        "Every level of the recursion tree costs $n$; depth is $\\log_2 n$",
+        "Sorted output $8, 17, 23, 34, 45, 52, 61, 89$",
+        "Stable but needs $\\Theta(n)$ auxiliary space"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "**(a) Minimum spanning tree and the cut property**\n\nA **spanning tree** of a connected, weighted, undirected graph $G = (V, E)$ is an acyclic connected subgraph containing all $|V|$ vertices and exactly $|V| - 1$ edges. A **minimum spanning tree (MST)** is a spanning tree of minimum total edge weight.\n\n**Cut property:** for any partition (cut) of $V$ into two non-empty sets $S$ and $V - S$, if $e$ is a **minimum-weight edge crossing the cut**, then $e$ belongs to some MST of $G$.\n\nThis is the correctness basis of both Prim's and Kruskal's algorithms — each repeatedly adds a lightest edge crossing some cut. If all edge weights are distinct the MST is **unique**.\n\n**(b) Kruskal's algorithm**\n\n**Method:** sort all edges by non-decreasing weight; add an edge if it joins two different components (checked with union-find), otherwise discard it; stop after $|V| - 1 = 4$ edges.\n\n**Sorted edge list:** BC (1), BD (2), CE (2), AC (3), DE (3), AB (4), CD (4)\n\n| # | Edge | Wt | Forms cycle? | Decision | Components |\n|---|---|---|---|---|---|\n| 1 | BC | 1 | no | **accept** | {B,C} {A} {D} {E} |\n| 2 | BD | 2 | no | **accept** | {B,C,D} {A} {E} |\n| 3 | CE | 2 | no | **accept** | {B,C,D,E} {A} |\n| 4 | AC | 3 | no | **accept** | {A,B,C,D,E} |\n| 5 | DE | 3 | yes (D-B-C-E) | reject | — |\n| 6 | AB | 4 | yes (A-C-B) | reject | — |\n| 7 | CD | 4 | yes (C-B-D) | reject | — |\n\nFour edges have been accepted, so the algorithm stops.\n\n**Cabling plan:** BC, BD, CE, AC\n\n$$\\text{Total cost} = 1 + 2 + 2 + 3 = 8$$\n\n**(c) Prim's algorithm from A, and comparison**\n\n**Method:** grow a single tree from A, each time adding the cheapest edge leaving the current tree.\n\n| Step | Tree vertices | Candidate edges | Chosen | Cost |\n|---|---|---|---|---|\n| 1 | {A} | AB (4), AC (3) | **AC (3)** | 3 |\n| 2 | {A, C} | AB (4), CB (1), CD (4), CE (2) | **CB (1)** | 4 |\n| 3 | {A, C, B} | BD (2), CD (4), CE (2) | **BD (2)** | 6 |\n| 4 | {A, C, B, D} | CE (2), DE (3) | **CE (2)** | 8 |\n\n**MST:** AC, BC, BD, CE with total cost **8** — identical to Kruskal's result, as expected since both produce an MST.\n\n**Comparison:**\n\n| Aspect | Prim | Kruskal |\n|---|---|---|\n| Growth | one connected tree | forest of components |\n| Data structure | priority queue | sorting + union-find |\n| Complexity | $O(E \\log V)$ with binary heap; $O(V^{2})$ with matrix | $O(E \\log E)$ |\n| Better for | dense graphs | sparse graphs |\n| Needs connected graph | yes | detects a spanning forest |\n\n**Result: minimum cabling cost = 8 units, using links BC, BD, CE and AC.**",
+      "key_points": [
+        "Cut property: a lightest edge across any cut lies in some MST",
+        "Kruskal accepts BC (1), BD (2), CE (2), AC (3) and rejects DE, AB, CD as cycles",
+        "Prim from A picks AC, CB, BD, CE — same tree, total cost $= 8$",
+        "Prim $O(E \\log V)$ suits dense graphs; Kruskal $O(E \\log E)$ suits sparse graphs",
+        "Distinct edge weights imply a unique MST"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "**(a) Branch and bound and its search strategies**\n\nBranch and bound (B&B) solves **optimization** problems by systematically searching a state-space tree while using bounds to discard unpromising regions.\n\n- **Branching:** each node is split into children by fixing one decision variable (here $x_{i} = 1$ or $x_{i} = 0$)\n- **Bounding:** at every node a bound $\\hat{c}$ on the best value reachable in that subtree is computed, usually by solving a relaxed problem (for knapsack, the *fractional* knapsack)\n- **Pruning:** a node is killed if it is infeasible, or if its bound cannot beat the best solution found so far\n\n**Search strategies (how the next live node is chosen):**\n\n| Strategy | Live-node list | Behaviour |\n|---|---|---|\n| **FIFO** | queue | breadth-first; explores level by level |\n| **LIFO** | stack | depth-first; reaches a leaf fast, low memory |\n| **Least cost (LC)** | priority queue on $\\hat{c}$ | expands the most promising node first |\n\nLC search usually reaches an optimal leaf after expanding the fewest nodes, at the cost of maintaining a priority queue.\n\n**(b) LCBB for the 0/1 knapsack**\n\nItems sorted by profit density $p_{i}/w_{i}$:\n\n| Item | $p_i$ | $w_i$ | $p_i/w_i$ |\n|---|---|---|---|\n| 1 | 10 | 2 | 5.00 |\n| 2 | 10 | 4 | 2.50 |\n| 3 | 12 | 6 | 2.00 |\n| 4 | 18 | 9 | 2.00 |\n\nThe list is already in non-increasing density order. We **minimise $-$profit**, so $\\hat{c}$ is the negated *fractional* bound and $u$ is the negated *integral* greedy value.\n\n**Root (node 1):** fill fractionally — item 1 (w 2), item 2 (w 4), item 3 (w 6) use 12 units; 3 units remain so take $\\tfrac{3}{9}$ of item 4:\n\n$$10 + 10 + 12 + \\tfrac{1}{3}(18) = 38$$\n\n$$\\hat{c} = -38,\\quad u = -32$$\n\n**Level 1**\n\n| Node | Choice | Weight | $\\hat{c}$ | $u$ | Status |\n|---|---|---|---|---|---|\n| 2 | $x_1 = 1$ | 2 | $-38$ | $-32$ | expand |\n| 3 | $x_1 = 0$ | 0 | $-32$ | $-22$ | live |\n\n**Level 2** (expand node 2, the least cost)\n\n| Node | Choice | Weight | $\\hat{c}$ | $u$ | Status |\n|---|---|---|---|---|---|\n| 4 | $x_2 = 1$ | 6 | $-38$ | $-32$ | expand |\n| 5 | $x_2 = 0$ | 2 | $-36$ | $-22$ | live |\n\n**Level 3** (expand node 4)\n\n| Node | Choice | Weight | $\\hat{c}$ | $u$ | Status |\n|---|---|---|---|---|---|\n| 6 | $x_3 = 1$ | 12 | $-38$ | $-32$ | live |\n| 7 | $x_3 = 0$ | 6 | $-38$ | $-38$ | expand |\n\nAt node 7 the remaining capacity is $15 - 6 = 9$, which fits item 4 **exactly**, so the bound is achieved by an integral solution. Set $\\text{upper} = -38$.\n\n**Level 4** (expand node 7)\n\n- Node 8: $x_4 = 1$ $\\Rightarrow$ weight $6 + 9 = 15 \\le 15$, profit $= 38$. **Feasible answer node.**\n- Node 9: $x_4 = 0$ $\\Rightarrow$ profit 20, $\\hat{c} = -20 > -38$ $\\Rightarrow$ **killed**\n\n**Pruning with $\\text{upper} = -38$:** nodes 3 ($-32$), 5 ($-36$) and 6 (its only feasible child gives 32) all have $\\hat{c} > -38$ and are **killed**.\n\n**Solution:**\n\n$$X = (1, 1, 0, 1)$$\n\n$$\\text{Weight} = 2 + 4 + 9 = 15$$\n\n**Maximum profit** $= 10 + 10 + 18 = \\mathbf{38}$\n\n**(c) Why fewer nodes, yet still $O(2^{n})$**\n\n- The complete state-space tree for $n$ items has $2^{n}$ leaves. B&B never *has* to visit them all: whenever a node's bound is no better than the incumbent, the whole subtree below it — up to $2^{n-i}$ leaves — is discarded in one step. A tighter bounding function prunes more.\n- However, pruning depends entirely on the bounds. If the bounding function is weak, or the instance is adversarial so that nearly every bound looks promising, **no node can be pruned** and all $2^{n}$ nodes are generated.\n- Therefore B&B improves the *average* behaviour dramatically but gives **no asymptotic worst-case guarantee**: it remains $O(2^{n})$ time, which is expected since 0/1 knapsack is NP-hard.",
+      "key_points": [
+        "B&B = branching + bounding + pruning on a state-space tree",
+        "FIFO = BFS, LIFO = DFS, LC = best-bound-first via priority queue",
+        "Fractional relaxation gives the root bound $38$",
+        "Optimal $X = (1,1,0,1)$, weight 15, **maximum profit 38**",
+        "Pruning cuts whole subtrees but the worst case stays $O(2^{n})$"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "**(a) The KMP algorithm and its complexity**\n\nThe naive matcher restarts the pattern at every text position and re-examines characters it has already read, costing $O(nm)$. Knuth-Morris-Pratt removes that waste: the text pointer **never moves backwards**.\n\n**Prefix function.** For a pattern $P[1..m]$,\n\n$$\\pi[q] = \\max\\{\\,k < q : P[1..k] \\text{ suffix of } P[1..q]\\,\\}$$\n\nthat is, the length of the longest proper prefix of $P[1..q]$ that is also a suffix of it.\n\n**Matching.** Keep a state $q$ = number of characters matched so far. For each text character $T[i]$:\n- while $q > 0$ and $P[q+1] \\ne T[i]$, set $q \\leftarrow \\pi[q]$ (slide the pattern)\n- if $P[q+1] = T[i]$, set $q \\leftarrow q + 1$\n- if $q = m$, report an occurrence at shift $i - m$ and set $q \\leftarrow \\pi[m]$\n\n**Amortized analysis.** The only costly part is the `while` loop, which can run several times for one character. Use the **potential** $\\Phi = q$.\n\n- $q$ **increases by at most 1** per text character, so over the whole scan the total increase is at most $n$.\n- Every iteration of the `while` loop **strictly decreases** $q$ (because $\\pi[q] < q$), and $q$ never goes below 0.\n\nA quantity that rises by at most $n$ in total and never drops below 0 cannot fall more than $n$ times, so the `while` loop executes at most $n$ times in total across the entire text.\n\n$$T_{\\text{match}} = O(n)$$\n\nThe same argument applied to the pattern gives $T_{\\pi} = O(m)$ for building the table, hence\n\n$$T_{\\text{KMP}} = O(n + m)$$\n\nwith $O(m)$ extra space, against $O(nm)$ for the naive algorithm.\n\n**(b) Prefix function for \"ababaca\"**\n\n$m = 7$, $P = a\\,b\\,a\\,b\\,a\\,c\\,a$\n\n| $q$ | $P[1..q]$ | Longest border | $\\pi[q]$ |\n|---|---|---|---|\n| 1 | a | — | 0 |\n| 2 | ab | — | 0 |\n| 3 | aba | a | 1 |\n| 4 | abab | ab | 2 |\n| 5 | ababa | aba | 3 |\n| 6 | ababac | — | 0 |\n| 7 | ababaca | a | 1 |\n\n$$\\pi = [\\,0,\\ 0,\\ 1,\\ 2,\\ 3,\\ 0,\\ 1\\,]$$\n\n**(c) Searching \"ABABAC\" in \"ABABABABAC\"**\n\nPattern $P$ = A B A B A C, so $\\pi = [0, 0, 1, 2, 3, 0]$ (same structure as part (b) up to position 6).\nText $T$ = A B A B A B A B A C, $n = 10$, $m = 6$.\n\n| $i$ | $T[i]$ | Compare with | Result | New $q$ |\n|---|---|---|---|---|\n| 1 | A | $P[1]$ = A | match | 1 |\n| 2 | B | $P[2]$ = B | match | 2 |\n| 3 | A | $P[3]$ = A | match | 3 |\n| 4 | B | $P[4]$ = B | match | 4 |\n| 5 | A | $P[5]$ = A | match | 5 |\n| 6 | B | $P[6]$ = C | **mismatch** $\\to q = \\pi[5] = 3$ | — |\n| 6 | B | $P[4]$ = B | match | 4 |\n| 7 | A | $P[5]$ = A | match | 5 |\n| 8 | B | $P[6]$ = C | **mismatch** $\\to q = \\pi[5] = 3$ | — |\n| 8 | B | $P[4]$ = B | match | 4 |\n| 9 | A | $P[5]$ = A | match | 5 |\n| 10 | C | $P[6]$ = C | match | 6 = $m$ |\n\n**Occurrence found** at shift $i - m = 10 - 6 = 4$, i.e. the pattern starts at text position **5**:\n\n$$T = \\text{ABAB}\\ \\underline{\\text{ABABAC}}$$\n\n**Observation:** at both mismatches the pattern slid forward by 2 positions while the text pointer $i$ stayed put — no text character was re-read. Total character comparisons: 12, against up to $5 \\times 6 = 30$ for the naive matcher.",
+      "key_points": [
+        "$\\pi[q]$ = longest proper prefix of $P[1..q]$ that is also a suffix",
+        "$\\pi(\\text{ababaca}) = [0,0,1,2,3,0,1]$",
+        "Potential $\\Phi = q$ rises at most $n$ times and each while-step lowers it, giving $O(n)$",
+        "Total $O(n+m)$ time, $O(m)$ space, versus $O(nm)$ for naive matching",
+        "ABABAC occurs in ABABABABAC at shift 4 (position 5)"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "**(a) Ford-Fulkerson, residual graph, augmenting path**\n\nA **flow network** is a directed graph $G = (V, E)$ with a capacity $c(u,v) \\ge 0$ on each edge, a source $s$ and a sink $t$. A flow $f$ must satisfy the **capacity constraint** $0 \\le f(u,v) \\le c(u,v)$ and **flow conservation** at every vertex other than $s$ and $t$.\n\n**Residual graph $G_f$** has the same vertices and residual capacities\n\n$$c_f(u,v) = c(u,v) - f(u,v)$$\n\nplus a **backward edge** $c_f(v,u) = f(u,v)$ that represents the option of cancelling flow already sent.\n\n**Augmenting path:** any simple $s \\to t$ path in $G_f$. Its **bottleneck** is the smallest residual capacity along it; pushing that much extra flow keeps the flow valid.\n\n**Method:**\n```\nf <- 0\nwhile an augmenting path p exists in G_f:\n     b <- min residual capacity on p\n     push b units along p; update G_f\nreturn f\n```\nBy the max-flow min-cut theorem, when no augmenting path remains the flow is maximum.\n\n**(b) Computing the maximum flow**\n\n**Augmenting path 1:** $s \\to a \\to b \\to t$\nbottleneck $= \\min(16, 12, 20) = \\mathbf{12}$ — flow = 12\n\n**Augmenting path 2:** $s \\to c \\to d \\to t$\nbottleneck $= \\min(13, 14, 4) = \\mathbf{4}$ — flow = 16\n\n**Augmenting path 3:** $s \\to c \\to d \\to b \\to t$\nbottleneck $= \\min(13-4,\\ 14-4,\\ 7,\\ 20-12) = \\min(9, 10, 7, 8) = \\mathbf{7}$ — flow = 23\n\n**Final flow on each edge:**\n\n| Edge | Flow / Capacity | Saturated? |\n|---|---|---|\n| s$\\to$a | 12 / 16 | no |\n| s$\\to$c | 11 / 13 | no |\n| a$\\to$b | 12 / 12 | **yes** |\n| c$\\to$a | 0 / 4 | no |\n| b$\\to$c | 0 / 9 | no |\n| c$\\to$d | 11 / 14 | no |\n| d$\\to$b | 7 / 7 | **yes** |\n| b$\\to$t | 19 / 20 | no |\n| d$\\to$t | 4 / 4 | **yes** |\n\n**No augmenting path remains:** from $s$ the residual graph reaches $a$ (residual 4) and $c$ (residual 2); from $c$ it reaches $d$ (residual 3); but $a \\to b$, $d \\to b$ and $d \\to t$ are all saturated, so $b$ and $t$ are unreachable.\n\n**Maximum flow** $= 12 + 4 + 7 = \\mathbf{23}$\n\n**(c) Max-flow min-cut theorem and the minimum cut**\n\n**Statement.** In any flow network the value of a **maximum flow** equals the capacity of a **minimum $s$-$t$ cut**:\n\n$$\\max_{f} |f| = \\min_{(S,T)} c(S,T)$$\n\nwhere $c(S,T)$ sums the capacities of edges directed from $S$ to $T$ only.\n\n**Finding the cut.** Take $S$ = vertices reachable from $s$ in the final residual graph:\n\n$$S = \\{s,\\ a,\\ c,\\ d\\},\\quad T = \\{b,\\ t\\}$$\n\nEdges crossing from $S$ to $T$:\n\n| Cut edge | Capacity |\n|---|---|\n| a$\\to$b | 12 |\n| d$\\to$b | 7 |\n| d$\\to$t | 4 |\n| **Total** | **23** |\n\n**Verification:** all three cut edges are saturated, and the only edge back from $T$ to $S$ (b$\\to$c) carries zero flow — exactly the optimality condition.\n\n$$|f| = c(S, T) = 23 \\quad \\checkmark$$\n\n**Result: maximum data flow = 23 units; minimum cut $\\{s, a, c, d\\}\\,|\\,\\{b, t\\}$ of capacity 23.**",
+      "key_points": [
+        "Residual graph adds backward edges so earlier flow can be cancelled",
+        "Augmenting paths: $s$-$a$-$b$-$t$ (12), $s$-$c$-$d$-$t$ (4), $s$-$c$-$d$-$b$-$t$ (7)",
+        "**Maximum flow = 23**",
+        "Minimum cut $S = \\{s,a,c,d\\}$, cut edges a$\\to$b, d$\\to$b, d$\\to$t, capacity 23",
+        "At optimality every cut edge is saturated and every reverse edge carries zero flow"
+      ]
+    }
+  }
+}

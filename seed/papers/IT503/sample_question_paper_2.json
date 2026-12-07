@@ -1,0 +1,644 @@
+{
+  "subject_code": "IT503",
+  "title": "Sample Question Paper 2",
+  "type": "end_sem",
+  "year": "2025-26",
+  "metadata": {
+    "difficulty": "medium",
+    "modules_covered": [
+      "Module 1",
+      "Module 2",
+      "Module 3",
+      "Module 4",
+      "Module 5",
+      "Module 6",
+      "Module 7"
+    ]
+  },
+  "questions": {
+    "A1": {
+      "group": "A",
+      "number": "A1",
+      "text": "What is the time complexity of the following code?\n\n```c\nfor (i = 1; i <= n; i++)\n    for (j = 1; j <= n; j = j + i)\n        count++;\n```",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L3",
+      "is_preview": true,
+      "options": [
+        {
+          "key": "a",
+          "text": "$O(n \\log n)$"
+        },
+        {
+          "key": "b",
+          "text": "$O(n^{2})$"
+        },
+        {
+          "key": "c",
+          "text": "$O(n)$"
+        },
+        {
+          "key": "d",
+          "text": "$O(\\log n)$"
+        }
+      ]
+    },
+    "A2": {
+      "group": "A",
+      "number": "A2",
+      "text": "Which data structure is used by heap sort?",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "Stack"
+        },
+        {
+          "key": "b",
+          "text": "Binary heap"
+        },
+        {
+          "key": "c",
+          "text": "Queue"
+        },
+        {
+          "key": "d",
+          "text": "Hash table"
+        }
+      ]
+    },
+    "A3": {
+      "group": "A",
+      "number": "A3",
+      "text": "Matrices A ($10 \\times 30$), B ($30 \\times 5$) and C ($5 \\times 60$) are to be multiplied. The minimum number of scalar multiplications required is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "27000"
+        },
+        {
+          "key": "b",
+          "text": "1500"
+        },
+        {
+          "key": "c",
+          "text": "9000"
+        },
+        {
+          "key": "d",
+          "text": "4500"
+        }
+      ]
+    },
+    "A4": {
+      "group": "A",
+      "number": "A4",
+      "text": "Dijkstra's algorithm can give wrong answers when an edge has a negative weight because",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L4",
+      "options": [
+        {
+          "key": "a",
+          "text": "the priority queue cannot store negative numbers"
+        },
+        {
+          "key": "b",
+          "text": "the graph automatically becomes undirected"
+        },
+        {
+          "key": "c",
+          "text": "the number of vertices increases"
+        },
+        {
+          "key": "d",
+          "text": "a vertex already finalised may later receive a shorter distance through the negative edge"
+        }
+      ]
+    },
+    "A5": {
+      "group": "A",
+      "number": "A5",
+      "text": "Backtracking solves a problem by",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "always selecting the locally best choice"
+        },
+        {
+          "key": "b",
+          "text": "storing sub-problem results in a table"
+        },
+        {
+          "key": "c",
+          "text": "building the solution step by step depth-first and abandoning partial solutions that violate the constraints"
+        },
+        {
+          "key": "d",
+          "text": "sorting the input before processing"
+        }
+      ]
+    },
+    "A6": {
+      "group": "A",
+      "number": "A6",
+      "text": "A university must assign exam slots so that no two exams sharing a student are in the same slot, using as few slots as possible. Which formulation is the most suitable?",
+      "marks": 1,
+      "co": "CO5",
+      "bl": "L6",
+      "options": [
+        {
+          "key": "a",
+          "text": "Fractional knapsack on the list of exams"
+        },
+        {
+          "key": "b",
+          "text": "Prim's algorithm on the list of students"
+        },
+        {
+          "key": "c",
+          "text": "Graph colouring of the conflict graph, searched using backtracking"
+        },
+        {
+          "key": "d",
+          "text": "Binary search on the list of slots"
+        }
+      ]
+    },
+    "A7": {
+      "group": "A",
+      "number": "A7",
+      "text": "In aggregate analysis, the amortized cost per operation is",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "the cost of the most expensive operation"
+        },
+        {
+          "key": "b",
+          "text": "the cost of the cheapest operation"
+        },
+        {
+          "key": "c",
+          "text": "the cost of the first operation"
+        },
+        {
+          "key": "d",
+          "text": "the total cost of $n$ operations divided by $n$"
+        }
+      ]
+    },
+    "A8": {
+      "group": "A",
+      "number": "A8",
+      "text": "A tighter bounding function is used in a branch and bound algorithm. Which conclusion is correct?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L5",
+      "options": [
+        {
+          "key": "a",
+          "text": "It usually prunes more nodes but costs more per node, and the worst case remains exponential"
+        },
+        {
+          "key": "b",
+          "text": "It removes the exponential worst case altogether"
+        },
+        {
+          "key": "c",
+          "text": "It increases the number of nodes expanded"
+        },
+        {
+          "key": "d",
+          "text": "It converts the method into a greedy algorithm"
+        }
+      ]
+    },
+    "A9": {
+      "group": "A",
+      "number": "A9",
+      "text": "During Union by rank, the root of the tree with",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L1",
+      "options": [
+        {
+          "key": "a",
+          "text": "larger rank is made a child of the root with smaller rank"
+        },
+        {
+          "key": "b",
+          "text": "equal rank is deleted from the structure"
+        },
+        {
+          "key": "c",
+          "text": "smaller rank is made a child of the root with larger rank"
+        },
+        {
+          "key": "d",
+          "text": "a randomly chosen rank is made the root"
+        }
+      ]
+    },
+    "A10": {
+      "group": "A",
+      "number": "A10",
+      "text": "Which input forces the naive string-matching algorithm into its worst case of $O(nm)$?",
+      "marks": 1,
+      "co": "CO3",
+      "bl": "L4",
+      "options": [
+        {
+          "key": "a",
+          "text": "Text = aaaa...a ($n$ characters), pattern = aaa...ab ($m$ characters)"
+        },
+        {
+          "key": "b",
+          "text": "Text = abcdefgh..., pattern = z"
+        },
+        {
+          "key": "c",
+          "text": "Pattern longer than the text"
+        },
+        {
+          "key": "d",
+          "text": "Empty pattern"
+        }
+      ]
+    },
+    "A11": {
+      "group": "A",
+      "number": "A11",
+      "text": "In a flow network the edges are s$\\to$a (3), s$\\to$b (2), a$\\to$t (2), b$\\to$t (3) and a$\\to$b (1). The maximum flow from s to t is",
+      "marks": 1,
+      "co": "CO2",
+      "bl": "L3",
+      "options": [
+        {
+          "key": "a",
+          "text": "4"
+        },
+        {
+          "key": "b",
+          "text": "6"
+        },
+        {
+          "key": "c",
+          "text": "5"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ]
+    },
+    "A12": {
+      "group": "A",
+      "number": "A12",
+      "text": "Cook's theorem states that",
+      "marks": 1,
+      "co": "CO1",
+      "bl": "L2",
+      "options": [
+        {
+          "key": "a",
+          "text": "P = NP"
+        },
+        {
+          "key": "b",
+          "text": "every problem is in P"
+        },
+        {
+          "key": "c",
+          "text": "the satisfiability problem (SAT) is NP-complete"
+        },
+        {
+          "key": "d",
+          "text": "the halting problem is in NP"
+        }
+      ]
+    },
+    "B1": {
+      "group": "B",
+      "number": "B1",
+      "text": "Explain the backtracking method using the state-space tree of the 4-Queens problem. Show one solution.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "B2": {
+      "group": "B",
+      "number": "B2",
+      "text": "Apply Dijkstra's algorithm from source A on the graph with edges A-B (4), A-C (2), B-C (1), B-D (5), C-D (8), C-E (10), D-E (2). Show the distance table after every step.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B3": {
+      "group": "B",
+      "number": "B3",
+      "text": "Solve the 0/1 knapsack instance with values (40, 42, 25, 12), weights (4, 7, 5, 3) and capacity 10 using branch and bound. Show the bound computed at each node.",
+      "marks": 5,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "B4": {
+      "group": "B",
+      "number": "B4",
+      "text": "Ford-Fulkerson with arbitrarily chosen augmenting paths is run on a network whose middle edge has capacity 1 and four other edges have capacity 1000. Evaluate how many augmentations may be needed and how Edmonds-Karp avoids this.",
+      "marks": 5,
+      "co": "CO3",
+      "bl": "L5"
+    },
+    "B5": {
+      "group": "B",
+      "number": "B5",
+      "text": "Differentiate between the classes P, NP, NP-hard and NP-complete. Draw their relationship assuming P is not equal to NP.",
+      "marks": 5,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C1": {
+      "group": "C",
+      "number": "C1",
+      "text": "(a) Define time complexity and space complexity. Distinguish between best-, worst- and average-case analysis. [4]\n(b) Define $O$, $\\Omega$ and $\\Theta$ notations and prove that $2n^{3} + 4n^{2} + 7 = \\Theta(n^{3})$ by finding suitable constants. [6]\n(c) Arrange the following in increasing order of growth and justify: $n!$, $2^{n}$, $n^{2}$, $n \\log n$, $\\log n$, $\\sqrt{n}$. [5]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2",
+      "is_preview": true
+    },
+    "C2": {
+      "group": "C",
+      "number": "C2",
+      "text": "(a) Explain Strassen's matrix multiplication. Derive its recurrence and solve it using the Master theorem. [6]\n(b) Multiply $A = [[1, 3], [7, 5]]$ by $B = [[6, 8], [4, 2]]$ using Strassen's seven products. [5]\n(c) Evaluate whether Strassen's method is preferable to the standard method in practice, discussing crossover size, overhead and numerical stability. [4]",
+      "marks": 15,
+      "co": "CO3",
+      "bl": "L4"
+    },
+    "C3": {
+      "group": "C",
+      "number": "C3",
+      "text": "(a) Define the greedy method and the fractional knapsack problem. [3]\n(b) Solve the fractional knapsack instance $n = 7$, $M = 15$, profits (10, 5, 15, 7, 6, 18, 3), weights (2, 3, 5, 7, 1, 4, 1). Show all steps. [8]\n(c) Analyze the time complexity of the greedy knapsack algorithm and justify the greedy choice. [4]",
+      "marks": 15,
+      "co": "CO2",
+      "bl": "L3"
+    },
+    "C4": {
+      "group": "C",
+      "number": "C4",
+      "text": "(a) Define disjoint sets. Explain MAKE-SET, FIND and UNION. [4]\n(b) Explain union by rank and path compression with an example. [6]\n(c) Explain the naive string-matching algorithm with an example and state its time complexity. [5]",
+      "marks": 15,
+      "co": "CO1",
+      "bl": "L2"
+    },
+    "C5": {
+      "group": "C",
+      "number": "C5",
+      "text": "(a) Explain the necessity of approximation algorithms and define the performance ratio. [4]\n(b) Design a 2-approximation algorithm for the vertex cover problem and prove its approximation ratio. [7]\n(c) Evaluate when a PTAS, an FPTAS or a constant-factor approximation should be chosen for the knapsack problem. [4]",
+      "marks": 15,
+      "co": "CO4",
+      "bl": "L6"
+    }
+  },
+  "answers": {
+    "A1": {
+      "question_number": "A1",
+      "correct_option": "a",
+      "solution": "The inner loop steps by $i$, so for a fixed $i$ it runs about $n/i$ times. Total work:\n\n$$\\sum_{i=1}^{n} \\frac{n}{i} = n \\sum_{i=1}^{n} \\frac{1}{i}$$\n\nThe sum is the harmonic number $H_{n} \\approx \\ln n$, so\n\n$$T(n) \\approx n \\ln n = O(n \\log n)$$\n\n**Why not $O(n^{2})$:** that would be the answer only if the inner loop ran $n$ times for *every* $i$. Here the step size grows with $i$, so the inner loop shrinks: $n, n/2, n/3, \\ldots, 1$ iterations.",
+      "key_points": [
+        "Inner loop runs $\\approx n/i$ times for each $i$",
+        "Total $= n \\sum 1/i = n H_n \\approx n \\ln n$",
+        "Answer $O(n \\log n)$, not $O(n^{2})$"
+      ]
+    },
+    "A2": {
+      "question_number": "A2",
+      "correct_option": "b",
+      "solution": "Heap sort uses a **binary heap**, normally a max-heap stored implicitly in the array itself.\n\n1. **BUILD-MAX-HEAP** in $\\Theta(n)$ time\n2. Repeatedly swap the root (the maximum) with the last element, shrink the heap and call **MAX-HEAPIFY**, which costs $O(\\log n)$\n\n$$T(n) = \\Theta(n) + n\\,O(\\log n) = O(n \\log n)$$\n\nBecause the heap lives in the input array, heap sort sorts **in place** with $O(1)$ extra space — though it is not stable.",
+      "key_points": [
+        "Max-heap in an implicit array representation",
+        "BUILD-MAX-HEAP is $\\Theta(n)$, each MAX-HEAPIFY is $O(\\log n)$",
+        "$O(n \\log n)$ in all cases, in place, not stable"
+      ]
+    },
+    "A3": {
+      "question_number": "A3",
+      "correct_option": "d",
+      "solution": "Matrix multiplication is associative, so only the **parenthesization** changes the cost. Multiplying a $p \\times q$ matrix by a $q \\times r$ matrix costs $pqr$.\n\n**Option 1: $(AB)C$**\n\n$$10 \\cdot 30 \\cdot 5 = 1500$$\n\n$$10 \\cdot 5 \\cdot 60 = 3000$$\n\n$$\\text{Total} = 4500$$\n\n**Option 2: $A(BC)$**\n\n$$30 \\cdot 5 \\cdot 60 = 9000$$\n\n$$10 \\cdot 30 \\cdot 60 = 18000$$\n\n$$\\text{Total} = 27000$$\n\nThe minimum is **4500** with $(AB)C$. Option (b) 1500 is only the first multiplication, not the total.",
+      "key_points": [
+        "Cost of $p \\times q$ by $q \\times r$ is $pqr$",
+        "$(AB)C = 1500 + 3000 = 4500$",
+        "$A(BC) = 9000 + 18000 = 27000$, six times worse"
+      ]
+    },
+    "A4": {
+      "question_number": "A4",
+      "correct_option": "d",
+      "solution": "Dijkstra is greedy: once a vertex is extracted from the priority queue its distance is declared **final** and never revisited.\n\nThat is safe only when all weights are non-negative, because extending a path can then never *reduce* its cost. A negative edge breaks the assumption — a longer-looking route may become cheaper after the negative edge is traversed, but the vertex has already been settled.\n\n**Example:** $s \\to a$ (2), $s \\to b$ (5), $b \\to a$ ($-4$). Dijkstra settles $a$ at 2, yet the true distance is $5 - 4 = 1$.\n\nUse the **Bellman-Ford** algorithm ($O(VE)$) for graphs with negative edges.",
+      "key_points": [
+        "Dijkstra finalises a vertex permanently when it is extracted",
+        "A negative edge can shorten a path to an already-settled vertex",
+        "Use Bellman-Ford $O(VE)$ for negative weights"
+      ]
+    },
+    "A5": {
+      "question_number": "A5",
+      "correct_option": "c",
+      "solution": "Backtracking performs a **depth-first** traversal of a state-space tree. At each node one component of the solution vector $(x_{1}, x_{2}, \\ldots, x_{n})$ is fixed and a **bounding function** tests whether the partial vector can still lead to a solution. If it cannot, the whole subtree is pruned and the search *backtracks* to the previous level.\n\n**Why the others fail:** (a) describes the **greedy** method, (b) describes **dynamic programming**, (d) is merely a preprocessing step.",
+      "key_points": [
+        "Depth-first construction of a solution vector",
+        "A bounding function prunes infeasible partial solutions",
+        "Distinct from greedy (a) and dynamic programming (b)"
+      ]
+    },
+    "A6": {
+      "question_number": "A6",
+      "correct_option": "c",
+      "solution": "Model the problem as a **conflict graph**: one vertex per exam, and an edge between two exams whenever a student is enrolled in both.\n\nTwo adjacent exams must not share a slot, so a valid timetable is a **proper vertex colouring**, and the fewest slots is the **chromatic number** $\\chi(G)$. The $m$-colourability problem is solved by backtracking over the state-space tree of colour assignments.\n\n**Why the others fail:** knapsack optimises value under a weight limit, Prim builds a spanning tree, and binary search needs a sorted monotone search space — none of them models pairwise conflicts.",
+      "key_points": [
+        "Exams become vertices; shared students become edges",
+        "Minimum number of slots $=$ chromatic number $\\chi(G)$",
+        "$m$-colourability is solved by backtracking; the problem is NP-hard"
+      ]
+    },
+    "A7": {
+      "question_number": "A7",
+      "correct_option": "d",
+      "solution": "Aggregate analysis bounds the **total** cost $T(n)$ of any sequence of $n$ operations and then charges every operation the same average:\n\n$$\\hat{c} = \\frac{T(n)}{n}$$\n\nThis is a **worst-case** bound over the whole sequence, not a probabilistic average — no assumption is made about the distribution of inputs.\n\n**Why (a) fails:** multiplying the single worst operation by $n$ gives a bound that is usually far too loose (e.g. $O(n^{2})$ instead of $O(n)$ for a stack with MULTIPOP).",
+      "key_points": [
+        "$\\hat{c} = T(n)/n$ where $T(n)$ bounds the whole sequence",
+        "Worst case over a sequence, not an average over random inputs",
+        "Expensive operations are paid for by many cheap ones"
+      ]
+    },
+    "A8": {
+      "question_number": "A8",
+      "correct_option": "a",
+      "solution": "A tighter bound is closer to the true optimum of each subtree, so more nodes fail the test $\\hat{c} \\ge \\text{incumbent}$ and get killed — fewer nodes are expanded.\n\nBut there is a **trade-off**: computing a sharper bound costs more time at every node, so a very expensive bound can be slower overall despite the extra pruning.\n\nCrucially, pruning is only a practical speed-up. On an adversarial instance no node may be prunable, so the worst case stays $O(2^{n})$ — as expected for an NP-hard problem.",
+      "key_points": [
+        "Tighter bound prunes more subtrees but costs more per node",
+        "Worst case remains $O(2^{n})$",
+        "Branch and bound improves practical, not asymptotic, performance"
+      ]
+    },
+    "A9": {
+      "question_number": "A9",
+      "correct_option": "c",
+      "solution": "**Union by rank** attaches the **shorter** tree under the **taller** one, so the height of the combined tree does not grow:\n\n- if $\\text{rank}[x] > \\text{rank}[y]$, then $p[y] \\leftarrow x$\n- otherwise $p[x] \\leftarrow y$, and if the ranks were **equal**, $\\text{rank}[y]$ is increased by 1\n\nThis keeps the height $O(\\log n)$. Combined with **path compression**, $m$ operations on $n$ elements cost\n\n$$O(m\\,\\alpha(n))$$\n\nwhere $\\alpha$ is the inverse Ackermann function ($\\le 4$ for all practical $n$).",
+      "key_points": [
+        "Shorter tree is attached under the taller tree",
+        "Rank increases only when two equal-rank roots are merged",
+        "With path compression, $m$ operations cost $O(m\\,\\alpha(n))$"
+      ]
+    },
+    "A10": {
+      "question_number": "A10",
+      "correct_option": "a",
+      "solution": "The naive matcher tries all $n - m + 1$ shifts and compares up to $m$ characters at each.\n\nWith $T = \\text{aaa}\\ldots\\text{a}$ and $P = \\text{aa}\\ldots\\text{ab}$, every shift matches the first $m-1$ characters and fails only on the **last** one, so no shift can be rejected early:\n\n$$T(n) = (n - m + 1)\\,m = O(nm)$$\n\n**Why the others fail:** in (b) the very first character mismatches at every shift, giving $O(n)$; (c) and (d) are degenerate cases that terminate immediately.",
+      "key_points": [
+        "Naive matching tries $n - m + 1$ shifts, up to $m$ comparisons each",
+        "Highly repetitive text and pattern prevent early rejection",
+        "Worst case $O(nm)$; KMP removes it by achieving $O(n+m)$"
+      ]
+    },
+    "A11": {
+      "question_number": "A11",
+      "correct_option": "c",
+      "solution": "**Augmenting paths:**\n\n| Path | Bottleneck | Cumulative flow |\n|---|---|---|\n| s$\\to$a$\\to$t | $\\min(3, 2) = 2$ | 2 |\n| s$\\to$b$\\to$t | $\\min(2, 3) = 2$ | 4 |\n| s$\\to$a$\\to$b$\\to$t | $\\min(1, 1, 1) = 1$ | **5** |\n\n**Verification by min cut:** the cut $S = \\{s\\}$ has capacity $3 + 2 = 5$, and the flow 5 attains it, so by the max-flow min-cut theorem this flow is maximum.\n\nBoth edges out of $s$ are now saturated, so no augmenting path remains.",
+      "key_points": [
+        "Three augmenting paths give $2 + 2 + 1 = 5$",
+        "Cut $S = \\{s\\}$ has capacity $3 + 2 = 5$",
+        "Flow equals the min cut, so it is maximum"
+      ]
+    },
+    "A12": {
+      "question_number": "A12",
+      "correct_option": "c",
+      "solution": "**Cook's theorem (1971)** proves that the Boolean **satisfiability problem (SAT)** is NP-complete, i.e.\n\n1. SAT $\\in$ NP — a satisfying assignment can be verified in polynomial time\n2. Every language in NP reduces to SAT in polynomial time\n\n**Significance:** SAT became the **first** known NP-complete problem, so proving a new problem $X$ NP-complete only requires reducing a *known* NP-complete problem to $X$, rather than all of NP. This is how 3-SAT, clique, vertex cover, 0/1 knapsack and thousands of others were classified.\n\n**Why (a) fails:** whether P = NP is still open; Cook's theorem does not settle it.",
+      "key_points": [
+        "SAT is the first problem proved NP-complete",
+        "Every NP language reduces to SAT in polynomial time",
+        "Enables NP-completeness proofs by reduction from one known problem",
+        "It does not resolve whether P = NP"
+      ]
+    },
+    "B1": {
+      "question_number": "B1",
+      "solution": "#### The backtracking method\n\nBacktracking builds a solution vector $(x_{1}, x_{2}, \\ldots, x_{n})$ one component at a time, exploring the **state-space tree depth-first**. At each node a **bounding function** checks whether the partial vector can still be extended to a solution; if not, the entire subtree is pruned and the search returns to the previous level.\n\n#### 4-Queens formulation\n\nPlace 4 queens on a $4 \\times 4$ board so that no two share a row, column or diagonal.\n\n- **Solution vector:** $x_{i}$ = column of the queen in row $i$\n- **Explicit constraint:** $x_{i} \\in \\{1, 2, 3, 4\\}$\n- **Implicit constraints (bounding function):** for all $i \\ne j$\n\n$$x_{i} \\ne x_{j} \\quad \\text{(same column)}$$\n\n$$|x_{i} - x_{j}| \\ne |i - j| \\quad \\text{(same diagonal)}$$\n\n#### State-space tree search\n\n| Partial vector | Test | Action |\n|---|---|---|\n| $x_1 = 1$ | ok | descend |\n| $(1, 2)$ | diagonal clash | prune |\n| $(1, 3)$ | ok | descend |\n| $(1, 3, \\ast)$ | no legal column | **backtrack** |\n| $(1, 4, 2)$ | ok | descend |\n| $(1, 4, 2, \\ast)$ | no legal column | **backtrack to root** |\n| $x_1 = 2$ | ok | descend |\n| $(2, 4)$ | ok | descend |\n| $(2, 4, 1)$ | ok | descend |\n| $(2, 4, 1, 3)$ | ok | **solution** |\n\n#### Solution\n\n$$X = (2,\\ 4,\\ 1,\\ 3)$$\n\n```\n. Q . .      row 1 -> column 2\n. . . Q      row 2 -> column 4\nQ . . .      row 3 -> column 1\n. . Q .      row 4 -> column 3\n```\n\nThe second solution is its mirror image, $X = (3, 1, 4, 2)$ — the 4-Queens problem has exactly **2** distinct solutions.\n\n**Complexity:** the full tree has $4^{4} = 256$ nodes, but pruning examines only a few dozen. In general $n$-Queens is $O(n!)$ in the worst case.",
+      "key_points": [
+        "Depth-first search of a state-space tree with pruning",
+        "Bounding function: $x_i \\ne x_j$ and $|x_i - x_j| \\ne |i-j|$",
+        "Solution $X = (2, 4, 1, 3)$; the mirror $(3, 1, 4, 2)$ is the only other one",
+        "Pruning cuts the tree far below its $4^4 = 256$ nodes"
+      ]
+    },
+    "B2": {
+      "question_number": "B2",
+      "solution": "**Method:** keep a tentative distance for every vertex, repeatedly extract the unvisited vertex with the smallest distance, mark it final, and relax all its outgoing edges.\n\n**Initialisation:** $d[A] = 0$, all others $\\infty$.\n\n#### Step-by-step distance table\n\n| Step | Settled | A | B | C | D | E |\n|---|---|---|---|---|---|---|\n| 0 | — | 0 | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ |\n| 1 | **A** (0) | 0 | 4 | 2 | $\\infty$ | $\\infty$ |\n| 2 | **C** (2) | 0 | 3 | 2 | 10 | 12 |\n| 3 | **B** (3) | 0 | 3 | 2 | 8 | 12 |\n| 4 | **D** (8) | 0 | 3 | 2 | 8 | 10 |\n| 5 | **E** (10) | 0 | 3 | 2 | 8 | 10 |\n\n**Relaxations in detail**\n\n- **Step 1 (settle A):** $d[B] = 0 + 4 = 4$; $d[C] = 0 + 2 = 2$\n- **Step 2 (settle C, $d = 2$):** $d[B] = \\min(4,\\ 2+1) = 3$; $d[D] = 2 + 8 = 10$; $d[E] = 2 + 10 = 12$\n- **Step 3 (settle B, $d = 3$):** $d[D] = \\min(10,\\ 3+5) = 8$\n- **Step 4 (settle D, $d = 8$):** $d[E] = \\min(12,\\ 8+2) = 10$\n- **Step 5 (settle E, $d = 10$):** no outgoing relaxation left\n\n#### Final shortest distances and paths\n\n| Vertex | Distance | Shortest path |\n|---|---|---|\n| A | 0 | A |\n| B | 3 | A-C-B |\n| C | 2 | A-C |\n| D | 8 | A-C-B-D |\n| E | 10 | A-C-B-D-E |\n\n**Note:** the direct edge A-B (4) is *not* used — going through C costs only $2 + 1 = 3$.\n\n**Complexity:** $O(V^{2})$ with an adjacency matrix, $O(E \\log V)$ with a binary heap.",
+      "key_points": [
+        "Settle the nearest unvisited vertex, then relax its edges",
+        "Final distances: B = 3, C = 2, D = 8, E = 10",
+        "The direct edge A-B (4) is beaten by A-C-B (3)",
+        "$O(E \\log V)$ with a binary-heap priority queue"
+      ]
+    },
+    "B3": {
+      "question_number": "B3",
+      "solution": "**Setup.** Order items by profit density $v_{i}/w_{i}$:\n\n| Item | $v_i$ | $w_i$ | $v_i/w_i$ |\n|---|---|---|---|\n| 1 | 40 | 4 | 10.0 |\n| 2 | 42 | 7 | 6.0 |\n| 3 | 25 | 5 | 5.0 |\n| 4 | 12 | 3 | 4.0 |\n\nThe list is already in non-increasing density order; capacity $W = 10$.\n\n**Bounding function.** At each node the upper bound is the value of the **fractional** knapsack on the remaining items — an optimistic estimate that can never be beaten by an integral solution in that subtree.\n\n#### State-space tree\n\n| Node | Decision | Weight | Value | Upper bound | Status |\n|---|---|---|---|---|---|\n| 1 | root | 0 | 0 | $40 + \\tfrac{6}{7}(42) = 76$ | expand |\n| 2 | $x_1 = 1$ | 4 | 40 | $40 + \\tfrac{6}{7}(42) = 76$ | expand |\n| 3 | $x_1 = 0$ | 0 | 0 | $42 + \\tfrac{3}{5}(25) = 57$ | live |\n| 4 | $x_2 = 1$ | 11 | — | — | **infeasible, prune** |\n| 5 | $x_2 = 0$ | 4 | 40 | $40 + 25 + \\tfrac{1}{3}(12) = 69$ | expand |\n| 6 | $x_3 = 1$ | 9 | 65 | $65 + \\tfrac{1}{3}(12) = 69$ | expand |\n| 7 | $x_3 = 0$ | 4 | 40 | $40 + 12 = 52$ | killed |\n| 8 | $x_4 = 1$ | 12 | — | — | **infeasible, prune** |\n| 9 | $x_4 = 0$ | 9 | **65** | 65 | **answer node** |\n\n**Pruning.** Once the incumbent is 65, node 3 (bound 57) and node 7 (bound 52) cannot beat it and are killed without expansion. Node 4 exceeds the capacity ($4 + 7 = 11 > 10$).\n\n#### Result\n\n$$X = (1,\\ 0,\\ 1,\\ 0)$$\n\n$$\\text{Weight} = 4 + 5 = 9 \\le 10$$\n\n**Maximum value** $= 40 + 25 = \\mathbf{65}$\n\n**Observation:** the greedy density rule would take items 1 and 2 first, but $4 + 7 = 11$ exceeds the capacity — which is exactly why 0/1 knapsack needs branch and bound rather than a greedy pass.",
+      "key_points": [
+        "Sort by density, bound each node with the fractional relaxation",
+        "Root bound $76$; incumbent 65 kills nodes with bounds 57 and 52",
+        "Optimal $X = (1, 0, 1, 0)$, weight 9, **value 65**",
+        "Greedy fails here because items 1 and 2 together weigh 11 > 10"
+      ]
+    },
+    "B4": {
+      "question_number": "B4",
+      "solution": "#### The pathological network\n\n$$s \\to a\\ (1000),\\quad s \\to b\\ (1000)$$\n\n$$a \\to t\\ (1000),\\quad b \\to t\\ (1000)$$\n\n$$a \\to b\\ (1)$$\n\nThe maximum flow is clearly $\\mathbf{2000}$: send 1000 along $s \\to a \\to t$ and 1000 along $s \\to b \\to t$.\n\n#### Worst-case behaviour of plain Ford-Fulkerson\n\nIf augmenting paths are picked arbitrarily, the algorithm may always choose a path through the middle edge:\n\n1. $s \\to a \\to b \\to t$ — bottleneck $= \\min(1000, 1, 1000) = \\mathbf{1}$\n2. $s \\to b \\to a \\to t$ — uses the **residual** edge $b \\to a$ of capacity 1, bottleneck $= \\mathbf{1}$\n3. Repeat...\n\nEach augmentation increases the flow by **only one unit**, so\n\n$$\\text{augmentations} = 2000$$\n\nIn general the count is $O(\\lvert f^{*} \\rvert)$, i.e. it depends on the **capacity values**, not on the size of the graph. Ford-Fulkerson therefore runs in $O(E\\,\\lvert f^{*} \\rvert)$ — pseudo-polynomial, and with irrational capacities it may not terminate at all.\n\n#### How Edmonds-Karp fixes it\n\nEdmonds-Karp is Ford-Fulkerson with one rule added: **always choose the shortest augmenting path (fewest edges), found by BFS.**\n\nOn this network BFS finds $s \\to a \\to t$ and $s \\to b \\to t$ (2 edges each) before the 3-edge path through the middle, so the flow is saturated in just **2 augmentations**.\n\n**Why it works in general:** the BFS distance $\\delta(s, v)$ in the residual graph never decreases, and each edge can become the bottleneck at most $O(V)$ times, giving at most $O(VE)$ augmentations and\n\n$$T = O(VE^{2})$$\n\nwhich is **strongly polynomial** — completely independent of the capacity values.\n\n| | Path choice | Augmentations | Time |\n|---|---|---|---|\n| Ford-Fulkerson | arbitrary | up to $\\lvert f^{*} \\rvert$ | $O(E\\,\\lvert f^{*} \\rvert)$ |\n| Edmonds-Karp | shortest (BFS) | $O(VE)$ | $O(VE^{2})$ |",
+      "key_points": [
+        "The 1-capacity middle edge can force 2000 augmentations of 1 unit each",
+        "Ford-Fulkerson is $O(E\\,\\lvert f^{*} \\rvert)$ — pseudo-polynomial in the capacities",
+        "Edmonds-Karp picks the shortest augmenting path by BFS",
+        "Edmonds-Karp needs only 2 augmentations here and is $O(VE^{2})$ in general"
+      ]
+    },
+    "B5": {
+      "question_number": "B5",
+      "solution": "#### The four classes\n\n| Class | Definition | Examples |\n|---|---|---|\n| **P** | Decision problems **solvable** by a deterministic algorithm in polynomial time | sorting, MST, shortest path, matrix multiplication |\n| **NP** | Decision problems whose proposed solution can be **verified** in polynomial time | SAT, Hamiltonian cycle, 0/1 knapsack, graph colouring |\n| **NP-hard** | Problems at least as hard as every problem in NP: every $L \\in \\text{NP}$ reduces to it in polynomial time. **Need not be in NP**, and need not even be a decision problem | halting problem, TSP optimisation version |\n| **NP-complete** | Problems that are in **NP and NP-hard** — the hardest problems *inside* NP | SAT, 3-SAT, clique, vertex cover, subset sum |\n\n$$\\text{NP-complete} = \\text{NP} \\cap \\text{NP-hard}$$\n\n#### Relationship (assuming P $\\ne$ NP)\n\n```\n            +---------------------------+\n            |         NP-hard           |\n            |   (e.g. halting problem)  |\n            |   +-------------------+   |\n   +--------|---| NP-complete       |   |\n   |   NP   |   |  SAT, clique, VC  |   |\n   |        |   +-------------------+   |\n   |  +-----+---+                       |\n   |  |    P    |                       |\n   |  | sorting |                       |\n   |  +---------+                       |\n   +------------+----------------------+\n```\n\n- $\\text{P} \\subseteq \\text{NP}$ — anything solvable quickly can be verified quickly\n- If P $\\ne$ NP, then P and NP-complete are **disjoint** and there may also be *NP-intermediate* problems in NP that are neither in P nor NP-complete\n- NP-complete is the overlap of NP and NP-hard; NP-hard extends **beyond** NP\n\n#### Significance\n\nIf **any single** NP-complete problem were solved in polynomial time, then by the chain of reductions **every** problem in NP would be, giving $\\text{P} = \\text{NP}$ and collapsing the diagram.",
+      "key_points": [
+        "P = solvable quickly; NP = verifiable quickly",
+        "NP-hard = at least as hard as all of NP, possibly outside NP",
+        "NP-complete $= \\text{NP} \\cap \\text{NP-hard}$",
+        "$\\text{P} \\subseteq \\text{NP}$; if P $\\ne$ NP the two are disjoint",
+        "Solving one NP-complete problem in polynomial time gives P = NP"
+      ]
+    },
+    "C1": {
+      "question_number": "C1",
+      "solution": "**(a) Time complexity, space complexity and the three cases**\n\n**Time complexity** $T(n)$ is the number of elementary operations an algorithm performs as a function of the input size $n$, measured asymptotically so that machine speed and constant factors drop out.\n\n**Space complexity** $S(n)$ is the total memory required:\n\n$$S(n) = \\text{fixed part} + \\text{variable part}$$\n\nThe fixed part covers code and simple variables; the variable part covers input-dependent storage such as arrays, dynamic structures and the recursion stack. *Auxiliary* space excludes the input itself — merge sort needs $\\Theta(n)$ auxiliary space, quick sort only $O(\\log n)$.\n\n| Case | Meaning | Notation | Example: linear search |\n|---|---|---|---|\n| **Best** | input that minimises work | $\\Omega$ | key is the first element, $\\Theta(1)$ |\n| **Worst** | input that maximises work | $O$ | key absent, $\\Theta(n)$ |\n| **Average** | expectation over the input distribution | $\\Theta$ | key equally likely anywhere, $\\Theta(n/2) = \\Theta(n)$ |\n\nWorst case is the usual design target because it is a **guarantee**; average case needs an assumption about the input distribution, which may not hold in practice.\n\n**(b) Definitions and the proof**\n\n**Big-O (upper bound):** $f(n) = O(g(n))$ if there exist $c > 0$, $n_{0} > 0$ with\n\n$$0 \\le f(n) \\le c\\,g(n)\\quad \\forall\\, n \\ge n_{0}$$\n\n**Big-Omega (lower bound):** $f(n) = \\Omega(g(n))$ if there exist $c > 0$, $n_{0} > 0$ with\n\n$$0 \\le c\\,g(n) \\le f(n)\\quad \\forall\\, n \\ge n_{0}$$\n\n**Big-Theta (tight bound):** $f(n) = \\Theta(g(n))$ if there exist $c_{1}, c_{2}, n_{0} > 0$ with\n\n$$0 \\le c_{1}g(n) \\le f(n) \\le c_{2}g(n)$$\n\nfor all $n \\ge n_{0}$.\n\n**Proof that $f(n) = 2n^{3} + 4n^{2} + 7 = \\Theta(n^{3})$**\n\n*Lower bound.* All terms are positive, so for every $n \\ge 1$\n\n$$2n^{3} \\le 2n^{3} + 4n^{2} + 7$$\n\ngiving $c_{1} = 2$.\n\n*Upper bound.* For $n \\ge 1$ we have $n^{2} \\le n^{3}$ and $1 \\le n^{3}$, hence\n\n$$4n^{2} \\le 4n^{3}, \\qquad 7 \\le 7n^{3}$$\n\n$$2n^{3} + 4n^{2} + 7 \\le 13n^{3}$$\n\ngiving $c_{2} = 13$.\n\n**Conclusion.** With $c_{1} = 2$, $c_{2} = 13$, $n_{0} = 1$,\n\n$$2n^{3} \\le f(n) \\le 13n^{3}\\quad \\forall\\, n \\ge 1$$\n\nso $f(n) = \\Theta(n^{3})$. $\\blacksquare$\n\n*(The constants are not unique — any valid pair proves the claim.)*\n\n**(c) Increasing order of growth**\n\n$$\\log n\\ <\\ \\sqrt{n}\\ <\\ n \\log n\\ <\\ n^{2}\\ <\\ 2^{n}\\ <\\ n!$$\n\n**Justification**\n\n| Function | Class | Reason it is beaten by the next |\n|---|---|---|\n| $\\log n$ | logarithmic | grows slower than any positive power of $n$ |\n| $\\sqrt{n} = n^{0.5}$ | sublinear | $n^{0.5} < n < n\\log n$ for large $n$ |\n| $n \\log n$ | linearithmic | $\\log n < n$, so $n\\log n < n^{2}$ |\n| $n^{2}$ | polynomial | every polynomial is beaten by any exponential |\n| $2^{n}$ | exponential | $n!$ multiplies $n$ terms, most of them $> 2$ |\n| $n!$ | factorial | fastest growing of the six |\n\n**Numerical check at $n = 20$:**\n\n| $\\log_2 n$ | $\\sqrt{n}$ | $n\\log_2 n$ | $n^{2}$ | $2^{n}$ | $n!$ |\n|---|---|---|---|---|---|\n| 4.3 | 4.5 | 86 | 400 | $1.05 \\times 10^{6}$ | $2.4 \\times 10^{18}$ |\n\nThe practical boundary lies between $n^{2}$ and $2^{n}$: polynomial algorithms stay usable at large $n$, exponential ones do not.",
+      "key_points": [
+        "$T(n)$ counts operations; $S(n)$ = fixed + variable (including recursion stack)",
+        "Best $\\to \\Omega$, worst $\\to O$, average $\\to \\Theta$ under an input distribution",
+        "$2n^{3}+4n^{2}+7 = \\Theta(n^{3})$ with $c_1 = 2$, $c_2 = 13$, $n_0 = 1$",
+        "Order: $\\log n < \\sqrt{n} < n\\log n < n^{2} < 2^{n} < n!$",
+        "Polynomial time is tractable; exponential time is not"
+      ]
+    },
+    "C2": {
+      "question_number": "C2",
+      "solution": "**(a) Strassen's method, recurrence and solution**\n\nThe conventional algorithm multiplies two $n \\times n$ matrices with three nested loops in $\\Theta(n^{3})$ time.\n\nA naive divide and conquer splits each matrix into four $n/2 \\times n/2$ blocks and computes the product with **8** recursive multiplications and $\\Theta(n^{2})$ additions:\n\n$$T(n) = 8T(n/2) + \\Theta(n^{2})$$\n\nBy the Master theorem $n^{\\log_2 8} = n^{3}$, so this is still $\\Theta(n^{3})$ — no gain.\n\n**Strassen's insight** is to trade one multiplication for several additions, computing only **7** products:\n\n$$P_{1} = a_{11}(b_{12} - b_{22})$$\n$$P_{2} = (a_{11} + a_{12})\\,b_{22}$$\n$$P_{3} = (a_{21} + a_{22})\\,b_{11}$$\n$$P_{4} = a_{22}(b_{21} - b_{11})$$\n$$P_{5} = (a_{11} + a_{22})(b_{11} + b_{22})$$\n$$P_{6} = (a_{12} - a_{22})(b_{21} + b_{22})$$\n$$P_{7} = (a_{11} - a_{21})(b_{11} + b_{12})$$\n\nThe result blocks are\n\n$$c_{11} = P_{5} + P_{4} - P_{2} + P_{6}$$\n$$c_{12} = P_{1} + P_{2}$$\n$$c_{21} = P_{3} + P_{4}$$\n$$c_{22} = P_{5} + P_{1} - P_{3} - P_{7}$$\n\n**Recurrence:**\n\n$$T(n) = 7T(n/2) + \\Theta(n^{2})$$\n\n**Master theorem:** $a = 7$, $b = 2$, $f(n) = n^{2}$.\n\n$$n^{\\log_b a} = n^{\\log_2 7} \\approx n^{2.807}$$\n\nSince $f(n) = O(n^{2.807 - \\varepsilon})$ for a small $\\varepsilon > 0$, **Case 1** applies:\n\n$$T(n) = \\Theta(n^{\\log_2 7}) = \\Theta(n^{2.81})$$\n\n**(b) Multiplying the given matrices**\n\n$$A = [[1,\\ 3],\\ [7,\\ 5]], \\quad B = [[6,\\ 8],\\ [4,\\ 2]]$$\n\nSo $a_{11}=1$, $a_{12}=3$, $a_{21}=7$, $a_{22}=5$ and $b_{11}=6$, $b_{12}=8$, $b_{21}=4$, $b_{22}=2$.\n\n| Product | Expression | Value |\n|---|---|---|\n| $P_1$ | $1 \\times (8 - 2)$ | $6$ |\n| $P_2$ | $(1 + 3) \\times 2$ | $8$ |\n| $P_3$ | $(7 + 5) \\times 6$ | $72$ |\n| $P_4$ | $5 \\times (4 - 6)$ | $-10$ |\n| $P_5$ | $(1 + 5) \\times (6 + 2)$ | $48$ |\n| $P_6$ | $(3 - 5) \\times (4 + 2)$ | $-12$ |\n| $P_7$ | $(1 - 7) \\times (6 + 8)$ | $-84$ |\n\n**Assembling the result:**\n\n$$c_{11} = 48 - 10 - 8 - 12 = 18$$\n\n$$c_{12} = 6 + 8 = 14$$\n\n$$c_{21} = 72 - 10 = 62$$\n\n$$c_{22} = 48 + 6 - 72 + 84 = 66$$\n\n$$C = [[18,\\ 14],\\ [62,\\ 66]]$$\n\n**Verification by the standard method:**\n\n$$c_{11} = 1(6) + 3(4) = 18 \\quad \\checkmark$$\n$$c_{12} = 1(8) + 3(2) = 14 \\quad \\checkmark$$\n$$c_{21} = 7(6) + 5(4) = 62 \\quad \\checkmark$$\n$$c_{22} = 7(8) + 5(2) = 66 \\quad \\checkmark$$\n\n**(c) Is Strassen preferable in practice?**\n\n| Factor | Effect |\n|---|---|\n| **Asymptotic gain** | $n^{2.81}$ vs $n^{3}$ — real, but the exponent gap is only $0.19$ |\n| **Overhead** | 18 additions/subtractions per level instead of 4, plus allocation of many temporary sub-matrices |\n| **Crossover size** | the hidden constant is large; typical implementations only beat the tuned $\\Theta(n^{3})$ kernel at roughly $n \\ge 128$ to $1000$ |\n| **Cache behaviour** | the standard blocked algorithm is highly cache- and SIMD-friendly; Strassen's scattered temporaries are not |\n| **Numerical stability** | subtractions cause **cancellation**, so Strassen is only *weakly* stable — the error bound is worse than for the conventional algorithm |\n| **Non-powers of 2** | matrices must be padded to a power of two, wasting work |\n\n**Evaluation.** Strassen's method is theoretically important — it broke the belief that $n^{3}$ was optimal and opened the search for lower exponents — but for everyday sizes the conventional blocked algorithm is faster and more accurate. In practice Strassen is used **hybrid**: recurse while $n$ is above the crossover threshold, then switch to the standard kernel.",
+      "key_points": [
+        "7 multiplications instead of 8: $T(n) = 7T(n/2) + \\Theta(n^{2})$",
+        "Master theorem Case 1 gives $\\Theta(n^{\\log_2 7}) = \\Theta(n^{2.81})$",
+        "$P_1..P_7 = 6, 8, 72, -10, 48, -12, -84$",
+        "Result $C = [[18, 14], [62, 66]]$, verified against the standard product",
+        "Large constants, padding and weak numerical stability push the crossover to large $n$"
+      ]
+    },
+    "C3": {
+      "question_number": "C3",
+      "solution": "**(a) The greedy method and the fractional knapsack problem**\n\nThe **greedy method** builds a solution in stages. At every stage it makes the choice that looks best *at that moment* by a fixed **selection criterion**, never reconsidering it. A greedy algorithm is optimal only when the problem has:\n\n1. the **greedy-choice property** — a globally optimal solution can be reached by locally optimal choices, and\n2. **optimal substructure** — an optimal solution contains optimal solutions of its sub-problems.\n\n**Fractional knapsack.** Given $n$ objects with profits $p_{i}$ and weights $w_{i}$, and a bag of capacity $M$, choose $x_{i} \\in [0, 1]$ to\n\n$$\\text{maximise} \\quad \\sum_{i=1}^{n} p_{i}x_{i}$$\n\n$$\\text{subject to} \\quad \\sum_{i=1}^{n} w_{i}x_{i} \\le M$$\n\nObjects **may be broken**, which is exactly what makes the greedy ratio rule optimal (unlike the 0/1 version).\n\n**(b) Solving the instance**\n\n$M = 15$. Compute the profit-to-weight ratios:\n\n| Object | $p_i$ | $w_i$ | $p_i/w_i$ | Rank |\n|---|---|---|---|---|\n| 1 | 10 | 2 | 5.00 | 2 |\n| 2 | 5 | 3 | 1.67 | 6 |\n| 3 | 15 | 5 | 3.00 | 4 |\n| 4 | 7 | 7 | 1.00 | 7 |\n| 5 | 6 | 1 | 6.00 | 1 |\n| 6 | 18 | 4 | 4.50 | 3 |\n| 7 | 3 | 1 | 3.00 | 5 |\n\n**Selection order:** 5, 1, 6, 3, 7, 2, 4\n\n| Step | Object | Weight taken | Capacity left | Profit gained | Total profit |\n|---|---|---|---|---|---|\n| 1 | 5 | 1 (full) | 14 | 6 | 6 |\n| 2 | 1 | 2 (full) | 12 | 10 | 16 |\n| 3 | 6 | 4 (full) | 8 | 18 | 34 |\n| 4 | 3 | 5 (full) | 3 | 15 | 49 |\n| 5 | 7 | 1 (full) | 2 | 3 | 52 |\n| 6 | 2 | 2 of 3 $\\Rightarrow x_2 = \\tfrac{2}{3}$ | 0 | $\\tfrac{2}{3}(5) = 3.33$ | **55.33** |\n| 7 | 4 | bag full $\\Rightarrow x_4 = 0$ | 0 | 0 | 55.33 |\n\n**Solution vector:**\n\n$$X = \\left(1,\\ \\tfrac{2}{3},\\ 1,\\ 0,\\ 1,\\ 1,\\ 1\\right)$$\n\n**Capacity check:**\n\n$$1 + 2 + 4 + 5 + 1 + 2 = 15 \\quad \\checkmark$$\n\n**Maximum profit:**\n\n$$6 + 10 + 18 + 15 + 3 + \\tfrac{10}{3} = \\mathbf{55.33}$$\n\n**(c) Complexity and justification**\n\n**Time complexity**\n\n| Stage | Cost |\n|---|---|\n| Compute $n$ ratios | $\\Theta(n)$ |\n| Sort by ratio | $O(n \\log n)$ |\n| Single greedy pass | $\\Theta(n)$ |\n| **Total** | $O(n \\log n)$ |\n\nSorting dominates. Space is $O(n)$ for the ratio array (or $O(1)$ extra if sorted in place). Using a linear-time median-of-medians selection instead of a full sort brings it down to $\\Theta(n)$.\n\n**Justification of the greedy choice (exchange argument)**\n\nLet the objects be in non-increasing ratio order and let $X$ be the greedy solution. Suppose some optimal solution $Y$ differs from $X$; take the first index $k$ where $y_{k} < x_{k}$.\n\nGreedy took as much of object $k$ as the capacity allowed, so $Y$ must compensate with some object $j > k$, which has ratio $p_{j}/w_{j} \\le p_{k}/w_{k}$. Move one unit of weight from $j$ to $k$ in $Y$:\n\n$$\\Delta P = \\frac{p_{k}}{w_{k}} - \\frac{p_{j}}{w_{j}} \\ge 0$$\n\nThe solution stays feasible (total weight unchanged) and the profit does not decrease. Repeating this exchange turns $Y$ into $X$ without ever losing profit, so $X$ is optimal. $\\blacksquare$\n\n**Important caveat:** this argument needs objects to be **divisible**. For the 0/1 knapsack the swap cannot be performed on a fraction of an item, the greedy-choice property fails, and dynamic programming or branch and bound is required.",
+      "key_points": [
+        "Greedy needs the greedy-choice property and optimal substructure",
+        "Select in non-increasing $p_i/w_i$ order: 5, 1, 6, 3, 7, 2, 4",
+        "$X = (1, \\tfrac{2}{3}, 1, 0, 1, 1, 1)$, weight exactly 15",
+        "**Maximum profit $= 55.33$**",
+        "$O(n \\log n)$ dominated by sorting; exchange argument proves optimality for the fractional case only"
+      ]
+    },
+    "C4": {
+      "question_number": "C4",
+      "solution": "**(a) Disjoint sets and the three operations**\n\nA **disjoint-set (union-find) structure** maintains a collection\n\n$$S = \\{S_{1}, S_{2}, \\ldots, S_{k}\\}$$\n\nof pairwise disjoint dynamic sets, i.e. $S_{i} \\cap S_{j} = \\emptyset$ for $i \\ne j$. Each set is identified by one of its members, its **representative**.\n\n| Operation | Meaning | Naive cost |\n|---|---|---|\n| **MAKE-SET($x$)** | create a new set $\\{x\\}$ with $x$ as representative; $p[x] \\leftarrow x$, $\\text{rank}[x] \\leftarrow 0$ | $O(1)$ |\n| **FIND($x$)** | return the representative of the set containing $x$ by walking parent pointers to the root | $O(h)$ |\n| **UNION($x$, $y$)** | merge the sets containing $x$ and $y$ and destroy the originals, by linking one root to the other | $O(h)$ |\n\nTwo elements are in the same set **iff** $\\text{FIND}(x) = \\text{FIND}(y)$.\n\n**Applications:** cycle detection in Kruskal's algorithm, connected components, and the \"next free slot\" lookup in job sequencing with deadlines.\n\n**(b) Union by rank and path compression**\n\nWithout heuristics a sequence of unions can build a single chain of height $n$, making FIND cost $O(n)$. Two heuristics fix this.\n\n#### Union by rank\n\nEach root stores a **rank**, an upper bound on its height. When linking, the root of **smaller rank becomes the child** of the root with larger rank; if the ranks are equal, either becomes the child and the new root's rank increases by 1.\n\nThis keeps the height $O(\\log n)$, because a tree of rank $r$ contains at least $2^{r}$ nodes.\n\n#### Path compression\n\nDuring FIND($x$), after the root is located, **every node on the search path is re-pointed directly to the root**. The path is traversed twice but the tree is flattened, so later FINDs on those nodes cost $O(1)$.\n\n#### Worked example — elements 1 to 6\n\n| Operation | Action | Resulting forest |\n|---|---|---|\n| MAKE-SET(1..6) | all $p[i] = i$, all ranks 0 | 6 singletons |\n| UNION(1, 2) | equal ranks $\\Rightarrow p[1] = 2$, rank[2] = 1 | $2 \\leftarrow 1$ |\n| UNION(3, 4) | equal ranks $\\Rightarrow p[3] = 4$, rank[4] = 1 | $4 \\leftarrow 3$ |\n| UNION(1, 3) | roots 2 and 4 both rank 1 $\\Rightarrow p[2] = 4$, rank[4] = 2 | $4 \\leftarrow \\{2 \\leftarrow 1,\\ 3\\}$ |\n| UNION(5, 6) | equal ranks $\\Rightarrow p[5] = 6$, rank[6] = 1 | $6 \\leftarrow 5$ |\n| UNION(1, 5) | rank[4] = 2 > rank[6] = 1 $\\Rightarrow p[6] = 4$ | $4 \\leftarrow \\{2 \\leftarrow 1,\\ 3,\\ 6 \\leftarrow 5\\}$ |\n\nNode 1 is now at depth 2 (path $1 \\to 2 \\to 4$).\n\n**FIND(1) with path compression:** walk $1 \\to 2 \\to 4$, find root 4, then set $p[1] \\leftarrow 4$ directly.\n\n**Arrays after compression**\n\n| Element | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| parent | 4 | 4 | 4 | 4 | 6 | 4 |\n| rank | 0 | 1 | 0 | **2** | 0 | 1 |\n\nRanks are **not** updated by path compression, so after compression a rank is only an upper bound on the true height.\n\n**Combined complexity.** With both heuristics, $m$ operations on $n$ elements cost\n\n$$O(m\\,\\alpha(n))$$\n\nwhere $\\alpha$ is the inverse Ackermann function, which is $\\le 4$ for every $n$ that can be written down — effectively linear.\n\n**(c) Naive string matching**\n\nGiven text $T[1..n]$ and pattern $P[1..m]$, try **every** shift $s = 0, 1, \\ldots, n-m$ and compare the $m$ characters one by one; report $s$ if all match.\n\n```\nNAIVE-STRING-MATCHER(T, P)\n  n <- length(T);  m <- length(P)\n  for s <- 0 to n - m\n      if P[1..m] == T[s+1 .. s+m]\n          print \"pattern occurs with shift\" s\n```\n\n#### Example\n\n$T = $ AABAACAADAABAABA ($n = 16$), $P = $ AABA ($m = 4$)\n\n| Shift | $T$ window | Match? |\n|---|---|---|\n| 0 | AABA | **yes** |\n| 1 | ABAA | no (position 2) |\n| 2 | BAAC | no (position 1) |\n| ... | ... | ... |\n| 9 | AABA | **yes** |\n| 12 | AABA | **yes** |\n\nOccurrences at shifts **0, 9 and 12**.\n\n#### Complexity\n\n$$T(n) = (n - m + 1)\\,m = O(nm)$$\n\n- **Worst case** $\\Theta(nm)$: $T = \\text{aaa}\\ldots\\text{a}$ and $P = \\text{aa}\\ldots\\text{ab}$ — every shift matches $m-1$ characters before failing\n- **Best case** $\\Theta(n)$: the first character mismatches at every shift\n- **Space:** $O(1)$\n\nThe fundamental flaw is that after a mismatch the text pointer **moves backwards** and already-compared characters are re-examined. KMP removes this by precomputing the prefix function, achieving $O(n + m)$.",
+      "key_points": [
+        "Disjoint sets support MAKE-SET, FIND and UNION on a forest of trees",
+        "Union by rank hangs the shorter tree under the taller one, keeping height $O(\\log n)$",
+        "Path compression re-points every node on a FIND path straight to the root",
+        "Together they give $O(m\\,\\alpha(n))$ — effectively linear",
+        "Naive matching is $O(nm)$ because the text pointer backs up after a mismatch"
+      ]
+    },
+    "C5": {
+      "question_number": "C5",
+      "solution": "**(a) Necessity of approximation algorithms and the performance ratio**\n\nMany problems of real importance — vertex cover, TSP, set cover, bin packing, 0/1 knapsack — are **NP-hard**. Unless P = NP, no polynomial-time algorithm can solve them exactly on every instance, and exact methods such as branch and bound take exponential time in the worst case.\n\nFor large inputs we must therefore relax one of three requirements: optimality, generality, or running time. **Approximation algorithms relax optimality**: they run in polynomial time, work on every instance, and return a solution with a *provable* quality guarantee. This distinguishes them from heuristics, which offer speed but no guarantee at all.\n\n**Performance (approximation) ratio.** An algorithm has ratio $\\rho(n)$ if for every input of size $n$\n\n$$\\max\\!\\left(\\frac{C}{C^{*}},\\ \\frac{C^{*}}{C}\\right) \\le \\rho(n)$$\n\nwhere $C$ is the cost returned and $C^{*}$ the optimum. For **minimisation** this reduces to $C \\le \\rho\\,C^{*}$; for **maximisation** to $C \\ge C^{*}/\\rho$. Always $\\rho \\ge 1$, and $\\rho = 1$ means the algorithm is exact.\n\n**(b) A 2-approximation for vertex cover**\n\n**Problem.** Given an undirected graph $G = (V, E)$, find a smallest $V' \\subseteq V$ such that every edge has at least one endpoint in $V'$. The decision version is NP-complete.\n\n#### Algorithm\n\n```\nAPPROX-VERTEX-COVER(G)\n  C <- empty set\n  E' <- E\n  while E' is not empty\n      pick an arbitrary edge (u, v) from E'\n      C <- C union {u, v}            // take BOTH endpoints\n      remove from E' every edge incident on u or v\n  return C\n```\n\n**Running time:** $O(V + E)$ using adjacency lists — each edge is examined and deleted once.\n\n#### Example\n\nFor a graph with edges $\\{(a,b), (b,c), (c,d), (d,e)\\}$: pick $(a,b)$ $\\Rightarrow C = \\{a, b\\}$, which also removes $(b,c)$; pick $(c,d)$ $\\Rightarrow C = \\{a,b,c,d\\}$, which removes $(d,e)$. Output size 4, optimum $\\{b, d\\}$ of size 2 — exactly the factor 2.\n\n#### Proof of the ratio\n\nLet $M$ be the set of edges **picked by the loop**.\n\n**Step 1 — $M$ is a matching.** When edge $(u, v)$ is chosen, every other edge touching $u$ or $v$ is deleted immediately, so no later picked edge can share an endpoint with it. Hence the edges in $M$ are pairwise non-adjacent.\n\n**Step 2 — any cover must contain one endpoint of each edge of $M$.** An optimal cover $C^{*}$ covers every edge, so for each $(u,v) \\in M$ it contains $u$ or $v$. Because the edges of $M$ share no endpoints, these are **distinct** vertices:\n\n$$|C^{*}| \\ge |M|$$\n\n**Step 3 — the algorithm takes exactly two vertices per picked edge:**\n\n$$|C| = 2|M|$$\n\n**Combining steps 2 and 3:**\n\n$$|C| = 2|M| \\le 2|C^{*}|$$\n\nSo $\\rho = 2$. $\\blacksquare$\n\nNote the proof never computes $C^{*}$ — it bounds it from below using the matching, which is the standard technique for proving approximation ratios.\n\n**(c) Choosing a scheme for the knapsack problem**\n\n| Scheme | Guarantee | Running time | Comment |\n|---|---|---|---|\n| **Constant factor** | fixed $\\rho$, e.g. 2 | fast, often $O(n \\log n)$ | greedy by density, keeping the better of the greedy set and the single most valuable item |\n| **PTAS** | $(1 - \\varepsilon)$ of optimum for any fixed $\\varepsilon$ | polynomial in $n$, but $\\varepsilon$ may sit **in the exponent**, e.g. $O(n^{1/\\varepsilon})$ | accuracy is tunable, but small $\\varepsilon$ is ruinous |\n| **FPTAS** | $(1 - \\varepsilon)$ of optimum | polynomial in **both** $n$ and $1/\\varepsilon$, e.g. $O(n^{3}/\\varepsilon)$ | the strongest practical guarantee |\n\n**How the knapsack FPTAS works.** The exact dynamic program over profits runs in $O(n^{2}p_{\\max})$ — pseudo-polynomial. Scaling every profit down,\n\n$$p_{i}' = \\left\\lfloor \\frac{p_{i}}{K} \\right\\rfloor, \\qquad K = \\frac{\\varepsilon\\,p_{\\max}}{n}$$\n\nand solving the DP on the scaled values loses at most a factor $(1 - \\varepsilon)$ while cutting the table to polynomial size.\n\n**Evaluation and recommendation**\n\n- Use the **constant-factor greedy** when $n$ is huge or the answer is needed in real time and a solution within a factor of 2 is acceptable.\n- Use the **FPTAS** whenever a specific accuracy is required: 0/1 knapsack admits one, so there is no reason to settle for a plain PTAS here.\n- A **PTAS** is the right target only for problems that admit no FPTAS.\n- **Important limitation:** an FPTAS cannot exist for every NP-hard problem. General TSP admits no constant-factor approximation at all unless P = NP, and vertex cover is not known to go below the factor 2 of part (b).",
+      "key_points": [
+        "NP-hard problems force a trade-off; approximation relaxes optimality but keeps a proof",
+        "Performance ratio: $C \\le \\rho C^{*}$ for minimisation, $\\rho \\ge 1$",
+        "APPROX-VERTEX-COVER takes both endpoints of a maximal matching: $|C| = 2|M| \\le 2|C^{*}|$",
+        "Knapsack has an FPTAS via profit scaling $p_i' = \\lfloor p_i / K \\rfloor$",
+        "FPTAS is polynomial in $n$ and $1/\\varepsilon$; PTAS may have $\\varepsilon$ in the exponent"
+      ]
+    }
+  }
+}
